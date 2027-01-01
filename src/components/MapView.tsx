@@ -180,14 +180,12 @@ export default function MapView({
     };
   }, []);
 
-  // Route and findings.
+  // Route segments: only when the result changes (they are the heaviest layer).
   useEffect(() => {
     const m = map.current;
     if (!m) return;
     const apply = () => {
-      const data = layersData(result, selectedId);
-      (m.getSource("segments") as GeoJSONSource | undefined)?.setData(data.segments);
-      (m.getSource("points") as GeoJSONSource | undefined)?.setData(data.points);
+      (m.getSource("segments") as GeoJSONSource | undefined)?.setData(layersData(result, null).segments);
       const coords = result?.route.geometry.coordinates;
       const key = coords
         ? `${coords.length}:${coords[0]?.join()}:${coords[coords.length - 1]?.join()}`
@@ -201,6 +199,16 @@ export default function MapView({
         m.fitBounds(bounds, { padding: 40, duration: 0, maxZoom: 16 });
       }
     };
+    if (ready.current) apply();
+    else m.once("qrc:ready", apply);
+  }, [result]);
+
+  // Finding points and the selection ring.
+  useEffect(() => {
+    const m = map.current;
+    if (!m) return;
+    const apply = () =>
+      (m.getSource("points") as GeoJSONSource | undefined)?.setData(layersData(result, selectedId).points);
     if (ready.current) apply();
     else m.once("qrc:ready", apply);
   }, [result, selectedId]);

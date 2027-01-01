@@ -168,6 +168,8 @@ test("has no critical or serious accessibility violations", async ({ page }) => 
 });
 
 test("result texts never call a route safe, legal, approved, compliant or verified", async ({ page }) => {
+  // Opens every finding of three scenarios (about 45), so it needs more than the default 30 s on slow CI.
+  test.setTimeout(120_000);
   await page.goto("/");
   await expect(overall(page)).toBeVisible();
   for (const id of ["logan-river-car", "logan-river-truck", "gold-coast-port-truck"]) {
