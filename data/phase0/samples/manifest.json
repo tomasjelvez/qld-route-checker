@@ -1,0 +1,267 @@
+[
+  {
+    "file": "bcc-road-height-restrictions.geojson",
+    "fetchedAt": "2027-01-01T02:32:25.835Z",
+    "sha256": "81f5bb629db1b8c2a189343a6cec7fb1136a4b29fab6cdde7d9fc7ca35726796",
+    "source": "Brisbane City Council open data (Opendatasoft export API)",
+    "url": "https://data.brisbane.qld.gov.au/api/explore/v2.1/catalog/datasets/road-restrictions/exports/geojson",
+    "licence": "CC BY 4.0",
+    "recordCount": 20
+  },
+  {
+    "file": "ckan-road-restrictions.json",
+    "fetchedAt": "2027-01-01T02:32:11.449Z",
+    "sha256": "d29eb1e4a1c6c371d4f2cb469b2c7bfeeac61cbe0876ea20a2a5621e0ac12a41",
+    "source": "Queensland Government open data portal (CKAN)",
+    "url": "https://www.data.qld.gov.au/api/3/action/package_show?id=road-restrictions",
+    "licence": "metadata"
+  },
+  {
+    "file": "ckan-structure-clearances-queensland.json",
+    "fetchedAt": "2027-01-01T02:32:11.347Z",
+    "sha256": "b3c4bffad6c12c84a880871edf74b14ff736f2e7a58768bbef44372de66622db",
+    "source": "Queensland Government open data portal (CKAN)",
+    "url": "https://www.data.qld.gov.au/api/3/action/package_show?id=structure-clearances-queensland",
+    "licence": "metadata"
+  },
+  {
+    "file": "osm-bridges-demo-area.json",
+    "fetchedAt": "2027-01-01T02:49:44.143Z",
+    "sha256": "a754d61c67818f0c320fe51244a8f842d28c3b72d40e156cf726fcff415cf2af",
+    "source": "OpenStreetMap via Overpass API",
+    "url": "https://overpass-api.de/api/interpreter",
+    "licence": "ODbL 1.0 (\u00a9 OpenStreetMap contributors)",
+    "recordCount": 6735,
+    "note": "highway and railway ways tagged bridge (not bridge=no) in the demo area"
+  },
+  {
+    "file": "osm-structure-context.json",
+    "fetchedAt": "2027-01-01T02:32:16.316Z",
+    "sha256": "eeef76f945bb607823b73a413e5f76c87a1e6dfe12c6738a334dd94cadcea712",
+    "source": "OpenStreetMap via Overpass API",
+    "url": "https://overpass-api.de/api/interpreter",
+    "licence": "ODbL 1.0 (\u00a9 OpenStreetMap contributors)",
+    "recordCount": 4183,
+    "note": "highway and railway ways within 60 m of each TMR structure reference point"
+  },
+  {
+    "file": "osm-tag-counts.json",
+    "fetchedAt": "2027-01-01T02:32:19.241Z",
+    "sha256": "e99014445d06537bbf130546c61afcdeaa58dd4b6dcffc24300fab3b0fdac960",
+    "source": "OpenStreetMap via Overpass API",
+    "url": "https://overpass-api.de/api/interpreter",
+    "licence": "ODbL 1.0 (\u00a9 OpenStreetMap contributors)",
+    "note": "counts in order: way maxheight, way maxheight:physical, way maxweight, node maxheight, way bridge"
+  },
+  {
+    "file": "tmr-layer-21-iteminfo.json",
+    "fetchedAt": "2027-01-01T02:43:13.889Z",
+    "sha256": "3002ccb420c66687ea90426d5e5aca200ba9ee8e5b1ed85da54aaaef682cd3a7",
+    "source": "TMR StateRoadInformation MapServer (item info)",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/21/iteminfo?f=pjson",
+    "licence": "CC BY 3.0 AU"
+  },
+  {
+    "file": "tmr-layer-21-meta.json",
+    "fetchedAt": "2027-01-01T02:43:13.799Z",
+    "sha256": "96531c35f212238ebe1cc8f2899f5d941c7d90ec569b299e7a106d0211279a90",
+    "source": "TMR StateRoadInformation MapServer",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/21?f=json",
+    "licence": "CC BY 3.0 AU"
+  },
+  {
+    "file": "tmr-layer-21.geojson",
+    "fetchedAt": "2027-01-01T02:43:14.267Z",
+    "sha256": "ca6288072df0e802f34b9ddf47446265f05c03f91b45dbcd0b691e9312d2325d",
+    "source": "TMR StateRoadInformation MapServer",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/21/query?where=1%3D1&geometry=%7B%22xmin%22%3A152.9%2C%22ymin%22%3A-28.2%2C%22xmax%22%3A153.6%2C%22ymax%22%3A-27.3%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&f=geojson",
+    "licence": "CC BY 3.0 AU",
+    "recordCount": 29,
+    "note": "returnCountOnly=29"
+  },
+  {
+    "file": "tmr-layer-22-iteminfo.json",
+    "fetchedAt": "2027-01-01T02:43:14.407Z",
+    "sha256": "3002ccb420c66687ea90426d5e5aca200ba9ee8e5b1ed85da54aaaef682cd3a7",
+    "source": "TMR StateRoadInformation MapServer (item info)",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/22/iteminfo?f=pjson",
+    "licence": "CC BY 3.0 AU"
+  },
+  {
+    "file": "tmr-layer-22-meta.json",
+    "fetchedAt": "2027-01-01T02:43:14.309Z",
+    "sha256": "0dc4733d0dbb64098152c5452897d93e3b15af8ce46781b2bc3fd9df7f773c9b",
+    "source": "TMR StateRoadInformation MapServer",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/22?f=json",
+    "licence": "CC BY 3.0 AU"
+  },
+  {
+    "file": "tmr-layer-22.geojson",
+    "fetchedAt": "2027-01-01T02:43:14.747Z",
+    "sha256": "7300c18b54724854bd1246236b7e7e1cba5ce7da6b8fdcde562ae4c9b5e22a6c",
+    "source": "TMR StateRoadInformation MapServer",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/22/query?where=1%3D1&geometry=%7B%22xmin%22%3A152.9%2C%22ymin%22%3A-28.2%2C%22xmax%22%3A153.6%2C%22ymax%22%3A-27.3%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&f=geojson",
+    "licence": "CC BY 3.0 AU",
+    "recordCount": 166,
+    "note": "returnCountOnly=166"
+  },
+  {
+    "file": "tmr-layer-23-iteminfo.json",
+    "fetchedAt": "2027-01-01T02:43:14.866Z",
+    "sha256": "3002ccb420c66687ea90426d5e5aca200ba9ee8e5b1ed85da54aaaef682cd3a7",
+    "source": "TMR StateRoadInformation MapServer (item info)",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/23/iteminfo?f=pjson",
+    "licence": "CC BY 3.0 AU"
+  },
+  {
+    "file": "tmr-layer-23-meta.json",
+    "fetchedAt": "2027-01-01T02:43:14.790Z",
+    "sha256": "9e90a9eb23692efd74f34fc7e567ca433580c3af4726601ca236c49cf9e6edcf",
+    "source": "TMR StateRoadInformation MapServer",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/23?f=json",
+    "licence": "CC BY 3.0 AU"
+  },
+  {
+    "file": "tmr-layer-23.geojson",
+    "fetchedAt": "2027-01-01T02:43:15.034Z",
+    "sha256": "ecb9c5b96f187af9ccac8348bee979a38dc773441a288da5409e8f30532a6353",
+    "source": "TMR StateRoadInformation MapServer",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/23/query?where=1%3D1&geometry=%7B%22xmin%22%3A152.9%2C%22ymin%22%3A-28.2%2C%22xmax%22%3A153.6%2C%22ymax%22%3A-27.3%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&f=geojson",
+    "licence": "CC BY 3.0 AU",
+    "recordCount": 145,
+    "note": "returnCountOnly=145"
+  },
+  {
+    "file": "tmr-layer-24-iteminfo.json",
+    "fetchedAt": "2027-01-01T02:43:15.256Z",
+    "sha256": "3002ccb420c66687ea90426d5e5aca200ba9ee8e5b1ed85da54aaaef682cd3a7",
+    "source": "TMR StateRoadInformation MapServer (item info)",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/24/iteminfo?f=pjson",
+    "licence": "CC BY 3.0 AU"
+  },
+  {
+    "file": "tmr-layer-24-meta.json",
+    "fetchedAt": "2027-01-01T02:43:15.089Z",
+    "sha256": "20a15defb7db1e031509283bd9bdcfd3c47d390cad752e691eb24df632e0342a",
+    "source": "TMR StateRoadInformation MapServer",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/24?f=json",
+    "licence": "CC BY 3.0 AU"
+  },
+  {
+    "file": "tmr-layer-24.geojson",
+    "fetchedAt": "2027-01-01T02:43:15.565Z",
+    "sha256": "ae09ac655bcd0756b2e63e341264af96bcb54f5ee37caec3b05443fb1e5dd966",
+    "source": "TMR StateRoadInformation MapServer",
+    "url": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Transportation/StateRoadInformation/MapServer/24/query?where=1%3D1&geometry=%7B%22xmin%22%3A152.9%2C%22ymin%22%3A-28.2%2C%22xmax%22%3A153.6%2C%22ymax%22%3A-27.3%2C%22spatialReference%22%3A%7B%22wkid%22%3A4326%7D%7D&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&outSR=4326&f=geojson",
+    "licence": "CC BY 3.0 AU",
+    "recordCount": 29,
+    "note": "returnCountOnly=29"
+  },
+  {
+    "file": "tmr-qspatial-metadata.xml",
+    "fetchedAt": "2027-01-01T02:43:16.813Z",
+    "sha256": "62e1b3cba7dac7d821e1e6458ba35edff9cd962c1b62b3c734d493c70e4ad92f",
+    "source": "Queensland Spatial Catalogue metadata record",
+    "url": "http://qldspatial.information.qld.gov.au/catalogueadmin/rest/document?id=%7B04978DDB-751B-4BF5-ADA4-EC69063BA631%7D",
+    "licence": "metadata"
+  },
+  {
+    "file": "valhalla-airportlink-auto.json",
+    "fetchedAt": "2027-01-01T02:39:43.363Z",
+    "sha256": "76fda54a829b2c11edb8d672441f8c310bd8ce9ba7d7750f302f2e09eace109a",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Airport Link tunnel under Br402 Sandgate Rd / East-West Arterial (OSM way 306317208), car profile; request={\"locations\":[{\"lon\":153.0635,\"lat\":-27.41138},{\"lon\":153.059203,\"lat\":-27.411028,\"type\":\"through\"},{\"lon\":153.05493,\"lat\":-27.41068}],\"costing\":\"auto\",\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-br402-link-truck.json",
+    "fetchedAt": "2027-01-01T02:39:41.443Z",
+    "sha256": "6d1d58087e90a1b7e70da06d3547cc37dd8b892f327b793de88b35afbf80dc3f",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Motorway link under Br402 Sandgate Rd / East-West Arterial (OSM way 29101327), truck profile; request={\"locations\":[{\"lon\":153.05631,\"lat\":-27.4116},{\"lon\":153.06255,\"lat\":-27.41026}],\"costing\":\"truck\",\"costing_options\":{\"truck\":{\"height\":4.3,\"width\":2.5,\"length\":26,\"weight\":60}},\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-darra-warrender-truck.json",
+    "fetchedAt": "2027-01-01T02:39:49.127Z",
+    "sha256": "cf38f9e87a34e2bba20991c96ff3eddc3568a52a6bfa8c6eecd5b8cb1e8f329b",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Warrender Street under Darra Rail, no clearance data (OSM way 343587108), truck profile; request={\"locations\":[{\"lon\":152.94828,\"lat\":-27.56903},{\"lon\":152.93973,\"lat\":-27.57149}],\"costing\":\"truck\",\"costing_options\":{\"truck\":{\"height\":4.3,\"width\":2.5,\"length\":26,\"weight\":60}},\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-gc-port-auto.json",
+    "fetchedAt": "2027-01-01T02:39:35.704Z",
+    "sha256": "e7c758a0c9d329da82970107253c5e8c6b625503da05f56fde2e9713c19df30e",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Southport (Gold Coast) to Port of Brisbane, car profile; request={\"locations\":[{\"lon\":153.4,\"lat\":-28},{\"lon\":153.17,\"lat\":-27.38}],\"costing\":\"auto\",\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-gc-port-truck.json",
+    "fetchedAt": "2027-01-01T02:39:33.418Z",
+    "sha256": "f6254e33418b837a8e2a6826cd7d6a67de95d0381749dfc4116e0b44c16e4e59",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Southport (Gold Coast) to Port of Brisbane, truck profile; request={\"locations\":[{\"lon\":153.4,\"lat\":-28},{\"lon\":153.17,\"lat\":-27.38}],\"costing\":\"truck\",\"costing_options\":{\"truck\":{\"height\":4.3,\"width\":2.5,\"length\":26,\"weight\":60}},\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-gchwy-underpass-auto.json",
+    "fetchedAt": "2027-01-01T02:39:45.314Z",
+    "sha256": "f8a863df9c512eb9ed867447efadbfc8a5f8b6c513d9d641334efbd791047af1",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Motorway link under the Pacific Hwy/Gold Coast Hwy Underpass (OSM way 1168248573), car profile; request={\"locations\":[{\"lon\":153.33049,\"lat\":-27.92258},{\"lon\":153.332779,\"lat\":-27.925708,\"type\":\"through\"},{\"lon\":153.33506,\"lat\":-27.92882}],\"costing\":\"auto\",\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-logan-pachwy-auto.json",
+    "fetchedAt": "2027-01-01T02:39:37.662Z",
+    "sha256": "78759924af156152ef3b05abd0136a7899dbbb6067b322046ff0d68d3fc79fc0",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Pacific Highway (local road) under the Logan River bridges, car profile (OSM way 156923204); request={\"locations\":[{\"lon\":153.19829,\"lat\":-27.69615},{\"lon\":153.19103,\"lat\":-27.69388}],\"costing\":\"auto\",\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-logan-pachwy-truck.json",
+    "fetchedAt": "2027-01-01T02:39:39.560Z",
+    "sha256": "9994ae826a1cb072056e99e5af43deeaa53bb3c75bc12ac2eda1fe6d0ca49f88",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Same endpoints as logan-pachwy-auto, truck profile; request={\"locations\":[{\"lon\":153.19829,\"lat\":-27.69615},{\"lon\":153.19103,\"lat\":-27.69388}],\"costing\":\"truck\",\"costing_options\":{\"truck\":{\"height\":4.3,\"width\":2.5,\"length\":26,\"weight\":60}},\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-oldnorthern-truck.json",
+    "fetchedAt": "2027-01-01T02:39:47.202Z",
+    "sha256": "e0d8b3141ed661c5db477941b68caf04f59bccb86979203be8476214b1a0ac88",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Road under Old Northern Road Roundabout Overpass, no clearance data (OSM way 10684544), truck profile; request={\"locations\":[{\"lon\":152.98815,\"lat\":-27.38629},{\"lon\":152.98158,\"lat\":-27.3859}],\"costing\":\"truck\",\"costing_options\":{\"truck\":{\"height\":4.3,\"width\":2.5,\"length\":26,\"weight\":60}},\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-paradise-truck.json",
+    "fetchedAt": "2027-01-01T02:39:53.177Z",
+    "sha256": "0a0d0e6006cf7695802b3834176e1a9b1a2200f6e9f4bc339d1f0587b6f89626",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Paradise Road under the Pacific Motorway (OSM way 24429589), truck profile; request={\"locations\":[{\"lon\":153.13534,\"lat\":-27.64054},{\"lon\":153.14041,\"lat\":-27.63545}],\"costing\":\"truck\",\"costing_options\":{\"truck\":{\"height\":4.3,\"width\":2.5,\"length\":26,\"weight\":60}},\"directions_options\":{\"units\":\"kilometers\"}}"
+  },
+  {
+    "file": "valhalla-witton-auto.json",
+    "fetchedAt": "2027-01-01T02:39:51.278Z",
+    "sha256": "5f0272da6004d3e5f9b585a59a0656d928a1f038d1ce418c61de5795119ff4c1",
+    "source": "Valhalla public server (FOSSGIS), OpenStreetMap data",
+    "url": "https://valhalla1.openstreetmap.de/route",
+    "licence": "ODbL 1.0 (route derived from OpenStreetMap)",
+    "note": "Witton Road under the Centenary Motorway (OSM way 981493932), car profile; request={\"locations\":[{\"lon\":152.95967,\"lat\":-27.50596},{\"lon\":152.96632,\"lat\":-27.50703}],\"costing\":\"auto\",\"directions_options\":{\"units\":\"kilometers\"}}"
+  }
+]

@@ -1,0 +1,23 @@
+{
+ "culture": "en-US",
+ "name": "",
+ "guid": "",
+ "catalogPath": "",
+ "snippet": "To reduce the likelihood of bridge strikes by providing road users with verified clearances for route planning and in-vehicle notifications.",
+ "description": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN><SPAN>This dataset shows vertical clearance between the road and structures over the Queensland road network.<\/SPAN><\/SPAN><\/P><P /><P><SPAN /><\/P><\/DIV><\/DIV><\/DIV>",
+ "summary": "To reduce the likelihood of bridge strikes by providing road users with verified clearances for route planning and in-vehicle notifications.",
+ "title": "tmr_structure_clearance",
+ "tags": [
+  "Bridge Clearance Road"
+ ],
+ "type": "",
+ "typeKeywords": [],
+ "thumbnail": "",
+ "url": "",
+ "minScale": 50000000,
+ "maxScale": 5000,
+ "spatialReference": "",
+ "accessInformation": "© State of Queensland (Transport and Main Roads), 2025",
+ "licenseInfo": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN>generally fit for purpose<\/SPAN><\/P><\/DIV><\/DIV><\/DIV>",
+ "portalUrl": ""
+}

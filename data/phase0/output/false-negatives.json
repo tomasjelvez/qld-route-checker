@@ -1,0 +1,193 @@
+{
+ "gc-port-truck": [
+  {
+   "objectid": 61,
+   "name": "Logan River  (Southbound)",
+   "distanceM": 26.6
+  },
+  {
+   "objectid": 86,
+   "name": "Paradise Road Underpass (Southbound)",
+   "distanceM": 24.7
+  },
+  {
+   "objectid": 99,
+   "name": "Main Street Overpass (Pacific Mwy S B)",
+   "distanceM": 31.9
+  },
+  {
+   "objectid": 292,
+   "name": "Logan River  (Southbound)",
+   "distanceM": 26.9
+  },
+  {
+   "objectid": 434,
+   "name": "Springwood Road Underpass (Southbound)",
+   "distanceM": 26.2
+  },
+  {
+   "objectid": 30,
+   "name": "Nb On Ramp Over Springwood Rd (Br05)",
+   "distanceM": 16.1
+  },
+  {
+   "objectid": 247,
+   "name": "Pacific Mwy N B On Ramp Over Western Service Rd",
+   "distanceM": 30.5
+  },
+  {
+   "objectid": 267,
+   "name": "Helensvale Rd Overpass (Pacific Mwy S B)",
+   "distanceM": 30.9
+  },
+  {
+   "objectid": 389,
+   "name": "Ramp 1 Bridge (Over U98 Cleveland Sub Arterial)",
+   "distanceM": 28.2
+  },
+  {
+   "objectid": 431,
+   "name": "Pacific Mwy Sb Off Ramp Over Fitzgerald Avenue",
+   "distanceM": 37.2
+  },
+  {
+   "objectid": 598,
+   "name": "Gateway Over Sth East Bwy Underpass",
+   "distanceM": 21.5
+  },
+  {
+   "objectid": 668,
+   "name": "Stapylton-Jacobs Well  Road (S B)",
+   "distanceM": 24.2
+  },
+  {
+   "objectid": 40,
+   "name": "Beenleigh North Interchange (Southbound)",
+   "distanceM": 26
+  },
+  {
+   "objectid": 501,
+   "name": "Millaroo Drive Overpass (Pacific Mwy S B)",
+   "distanceM": 33.1
+  },
+  {
+   "objectid": 671,
+   "name": "Albert River (Southbound)",
+   "distanceM": 29.5
+  }
+ ],
+ "gc-port-auto": [
+  {
+   "objectid": 61,
+   "name": "Logan River  (Southbound)",
+   "distanceM": 26.6
+  },
+  {
+   "objectid": 86,
+   "name": "Paradise Road Underpass (Southbound)",
+   "distanceM": 24.7
+  },
+  {
+   "objectid": 99,
+   "name": "Main Street Overpass (Pacific Mwy S B)",
+   "distanceM": 31.9
+  },
+  {
+   "objectid": 292,
+   "name": "Logan River  (Southbound)",
+   "distanceM": 26.9
+  },
+  {
+   "objectid": 434,
+   "name": "Springwood Road Underpass (Southbound)",
+   "distanceM": 26.2
+  },
+  {
+   "objectid": 30,
+   "name": "Nb On Ramp Over Springwood Rd (Br05)",
+   "distanceM": 16.1
+  },
+  {
+   "objectid": 247,
+   "name": "Pacific Mwy N B On Ramp Over Western Service Rd",
+   "distanceM": 30.5
+  },
+  {
+   "objectid": 267,
+   "name": "Helensvale Rd Overpass (Pacific Mwy S B)",
+   "distanceM": 30.9
+  },
+  {
+   "objectid": 389,
+   "name": "Ramp 1 Bridge (Over U98 Cleveland Sub Arterial)",
+   "distanceM": 28.2
+  },
+  {
+   "objectid": 431,
+   "name": "Pacific Mwy Sb Off Ramp Over Fitzgerald Avenue",
+   "distanceM": 37.2
+  },
+  {
+   "objectid": 598,
+   "name": "Gateway Over Sth East Bwy Underpass",
+   "distanceM": 21.5
+  },
+  {
+   "objectid": 668,
+   "name": "Stapylton-Jacobs Well  Road (S B)",
+   "distanceM": 24.2
+  },
+  {
+   "objectid": 40,
+   "name": "Beenleigh North Interchange (Southbound)",
+   "distanceM": 26
+  },
+  {
+   "objectid": 501,
+   "name": "Millaroo Drive Overpass (Pacific Mwy S B)",
+   "distanceM": 33.1
+  },
+  {
+   "objectid": 671,
+   "name": "Albert River (Southbound)",
+   "distanceM": 29.5
+  }
+ ],
+ "logan-pachwy-auto": [
+  {
+   "objectid": 292,
+   "name": "Logan River  (Southbound)",
+   "distanceM": 27.1
+  }
+ ],
+ "logan-pachwy-truck": [
+  {
+   "objectid": 61,
+   "name": "Logan River  (Southbound)",
+   "distanceM": 26.6
+  },
+  {
+   "objectid": 292,
+   "name": "Logan River  (Southbound)",
+   "distanceM": 26.9
+  },
+  {
+   "objectid": 131,
+   "name": "Pacific Mwy To Logan Mwy Overpass",
+   "distanceM": 33.3
+  }
+ ],
+ "br402-link-truck": [],
+ "airportlink-auto": [
+  {
+   "objectid": 331,
+   "name": "Airportlink/Gateway Mwy Interchange Overpass",
+   "distanceM": 24.7
+  }
+ ],
+ "gchwy-underpass-auto": [],
+ "oldnorthern-truck": [],
+ "darra-warrender-truck": [],
+ "witton-auto": [],
+ "paradise-truck": []
+}

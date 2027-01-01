@@ -1,0 +1,1130 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 14,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.01337922200003,
+      -27.322428206229944
+     ],
+     [
+      153.01330368300012,
+      -27.32290362422994
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8573",
+    "structure_name": "Bald Hills Rail (Southbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "GYMPIE ARTERIAL ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.322666,
+    "longitude": 153.013341,
+    "label": "Unknown",
+    "objectid": 14
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 44,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.34651709700006,
+      -27.960565490217974
+     ],
+     [
+      153.3460498170001,
+      -27.960359480217978
+     ],
+     [
+      153.34576307400005,
+      -27.96017556521801
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24219",
+    "structure_name": "Smith Street Northbound -  Rail Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SMITH STREET CONNECTION ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.960394,
+    "longitude": 153.346128,
+    "label": "Unknown",
+    "objectid": 44
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 65,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.44183108700008,
+      -28.11414595721514
+     ],
+     [
+      153.44211831100006,
+      -28.114233779215144
+     ],
+     [
+      153.44271046300003,
+      -28.11441910921517
+     ],
+     [
+      153.44323063800005,
+      -28.114565318215135
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "81",
+    "structure_name": "Tallebudgera Creek",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.114362,
+    "longitude": 153.442529,
+    "label": "Unknown",
+    "objectid": 65
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 188,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.4431579180001,
+      -28.114774315215147
+     ],
+     [
+      153.44174798000006,
+      -28.114411074215155
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "82",
+    "structure_name": "Tallebudgera Creek",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.114593,
+    "longitude": 153.442453,
+    "label": "Unknown",
+    "objectid": 188
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 201,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.98475320900002,
+      -27.387035409228695
+     ],
+     [
+      152.98474492900004,
+      -27.38688447922868
+     ],
+     [
+      152.984751049,
+      -27.3866444492287
+     ],
+     [
+      152.98474708900005,
+      -27.386454459228734
+     ],
+     [
+      152.98471900900006,
+      -27.386260419228684
+     ],
+     [
+      152.98464916900002,
+      -27.386016429228743
+     ],
+     [
+      152.98459516900004,
+      -27.385886469228705
+     ],
+     [
+      152.98455304900006,
+      -27.385807449228725
+     ],
+     [
+      152.9844022090001,
+      -27.38556642922876
+     ],
+     [
+      152.9841329290001,
+      -27.38525646922872
+     ],
+     [
+      152.9839021690001,
+      -27.38495145922875
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "22045",
+    "structure_name": "Old Northern Road  Roundabout Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "EVERTON PARK - ALBANY CREEK ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.385889,
+    "longitude": 152.984596,
+    "label": "Unknown",
+    "objectid": 201
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 251,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.93711204300007,
+      -27.580169281225018
+     ],
+     [
+      152.93778271200006,
+      -27.579807281225037
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41803",
+    "structure_name": "Bullockhead Creek Inbound (M101)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.579988,
+    "longitude": 152.937447,
+    "label": "Unknown",
+    "objectid": 251
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 256,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.98400512900002,
+      -27.384922479228724
+     ],
+     [
+      152.98407712900007,
+      -27.38502939922873
+     ],
+     [
+      152.98419304900005,
+      -27.385187439228755
+     ],
+     [
+      152.98431616900007,
+      -27.385324419228738
+     ],
+     [
+      152.98444000900008,
+      -27.38547039922875
+     ],
+     [
+      152.98455088900005,
+      -27.385616469228715
+     ],
+     [
+      152.98468300900004,
+      -27.385845429228727
+     ],
+     [
+      152.98474492900004,
+      -27.38599743922875
+     ],
+     [
+      152.98478092900007,
+      -27.38610246922872
+     ],
+     [
+      152.98481404900008,
+      -27.386239449228704
+     ],
+     [
+      152.9848360090001,
+      -27.386381469228702
+     ],
+     [
+      152.9848478890001,
+      -27.386578479228714
+     ],
+     [
+      152.98483996900006,
+      -27.386861439228717
+     ],
+     [
+      152.98485400900006,
+      -27.387023439228695
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "22045",
+    "structure_name": "Old Northern Road  Roundabout Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "EVERTON PARK - ALBANY CREEK ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.385870999999998,
+    "longitude": 152.984693,
+    "label": "Unknown",
+    "objectid": 256
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 277,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0131600940001,
+      -27.322776402229938
+     ],
+     [
+      153.01323897700001,
+      -27.322370995229928
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8574",
+    "structure_name": "Bald Hills Rail (Northbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "GYMPIE ARTERIAL ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.322574000000003,
+    "longitude": 153.0132,
+    "label": "Unknown",
+    "objectid": 277
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 423,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.44178880000004,
+      -28.11428775621513
+     ],
+     [
+      153.44319388100007,
+      -28.114659446215132
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "81",
+    "structure_name": "Tallebudgera Creek",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.114474,
+    "longitude": 153.442491,
+    "label": "Unknown",
+    "objectid": 423
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 445,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.02202857500004,
+      -27.47170381522708
+     ],
+     [
+      153.0216459940001,
+      -27.47132545422708
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.471515,
+    "longitude": 153.021837,
+    "label": "Unknown",
+    "objectid": 445
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 448,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.02637495300007,
+      -27.477172484227015
+     ],
+     [
+      153.024471994,
+      -27.47474347422705
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.475958,
+    "longitude": 153.025423,
+    "label": "Unknown",
+    "objectid": 448
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 455,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0216459940001,
+      -27.47132545422708
+     ],
+     [
+      153.02065213000003,
+      -27.470418935227094
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.470872,
+    "longitude": 153.02114899999998,
+    "label": "Unknown",
+    "objectid": 455
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 456,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.02038231200004,
+      -27.47022865522713
+     ],
+     [
+      153.0196821950001,
+      -27.46970545322713
+     ],
+     [
+      153.0194039150001,
+      -27.469482433227107
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.46986,
+    "longitude": 153.019889,
+    "label": "Unknown",
+    "objectid": 456
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 525,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.03031500300006,
+      -27.48225347422688
+     ],
+     [
+      153.03023199200004,
+      -27.482152455226874
+     ],
+     [
+      153.02737663800008,
+      -27.478461281226963
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "32492",
+    "structure_name": "Captain Cook Bridge (Inbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.480359,
+    "longitude": 153.028844,
+    "label": "Unknown",
+    "objectid": 525
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 527,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.02065213000003,
+      -27.470418935227094
+     ],
+     [
+      153.02038231200004,
+      -27.47022865522713
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.470324,
+    "longitude": 153.020517,
+    "label": "Unknown",
+    "objectid": 527
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 531,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.01888833100008,
+      -27.469045247227115
+     ],
+     [
+      153.01888191500007,
+      -27.46903945322717
+     ],
+     [
+      153.01846719500008,
+      -27.468616453227167
+     ],
+     [
+      153.01817991500002,
+      -27.468333403227167
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.468687,
+    "longitude": 153.01853599999998,
+    "label": "Unknown",
+    "objectid": 531
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 533,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.024471994,
+      -27.47474347422705
+     ],
+     [
+      153.02380995400006,
+      -27.473885414227073
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.474314,
+    "longitude": 153.02414100000001,
+    "label": "Unknown",
+    "objectid": 533
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 538,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0194039150001,
+      -27.469482433227107
+     ],
+     [
+      153.0190979150001,
+      -27.469234483227158
+     ],
+     [
+      153.01903802300012,
+      -27.469180405227153
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.469333,
+    "longitude": 153.01922000000002,
+    "label": "Unknown",
+    "objectid": 538
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 544,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.01817991500002,
+      -27.468333403227167
+     ],
+     [
+      153.01801395500001,
+      -27.468171403227178
+     ],
+     [
+      153.01766187500004,
+      -27.46789141322716
+     ],
+     [
+      153.01749087500002,
+      -27.467781433227177
+     ],
+     [
+      153.01718991500002,
+      -27.467647423227156
+     ],
+     [
+      153.01688499500005,
+      -27.467549413227182
+     ],
+     [
+      153.01653219500008,
+      -27.467467423227177
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.467756,
+    "longitude": 153.017433,
+    "label": "Unknown",
+    "objectid": 544
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 555,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.01903802300012,
+      -27.469180405227153
+     ],
+     [
+      153.01888833100008,
+      -27.469045247227115
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.469113,
+    "longitude": 153.018963,
+    "label": "Unknown",
+    "objectid": 555
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 558,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.02222892300006,
+      -27.47191999522708
+     ],
+     [
+      153.02211111400004,
+      -27.47178544422711
+     ],
+     [
+      153.02202857500004,
+      -27.47170381522708
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.471809,
+    "longitude": 153.022132,
+    "label": "Unknown",
+    "objectid": 558
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 575,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94408545200008,
+      -27.569686689225257
+     ],
+     [
+      152.94418197400012,
+      -27.570270222225247
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41678",
+    "structure_name": "Darra Rail (Southbound) C301",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.569978,
+    "longitude": 152.944134,
+    "label": "Unknown",
+    "objectid": 575
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 591,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94425800800002,
+      -27.56964312722523
+     ],
+     [
+      152.94435455600012,
+      -27.570214372225223
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41678",
+    "structure_name": "Darra Rail (Southbound) C301",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.569929000000002,
+    "longitude": 152.944306,
+    "label": "Unknown",
+    "objectid": 591
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 631,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.023017986,
+      -27.472860766227047
+     ],
+     [
+      153.02280015400004,
+      -27.47257240422706
+     ],
+     [
+      153.02222892300006,
+      -27.47191999522708
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.472382,
+    "longitude": 153.022634,
+    "label": "Unknown",
+    "objectid": 631
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 637,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0231435930001,
+      -27.47302704222705
+     ],
+     [
+      153.023017986,
+      -27.472860766227047
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.472944,
+    "longitude": 153.023081,
+    "label": "Unknown",
+    "objectid": 637
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 645,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.02380995400006,
+      -27.473885414227073
+     ],
+     [
+      153.02333799400003,
+      -27.473274404227094
+     ],
+     [
+      153.02319903400007,
+      -27.473100434227046
+     ],
+     [
+      153.0231435930001,
+      -27.47302704222705
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.473455,
+    "longitude": 153.023478,
+    "label": "Unknown",
+    "objectid": 645
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 650,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.02737663800008,
+      -27.478461281226963
+     ],
+     [
+      153.02637495300007,
+      -27.477172484227015
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8923",
+    "structure_name": "N B  C/Way (3) W Jolly Bridge To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.477816999999998,
+    "longitude": 153.02687600000002,
+    "label": "Unknown",
+    "objectid": 650
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 653,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.01920934100008,
+      -27.46911009222719
+     ],
+     [
+      153.01924119500006,
+      -27.469153483227135
+     ],
+     [
+      153.01937511500012,
+      -27.469290463227168
+     ],
+     [
+      153.0197181950001,
+      -27.469526443227128
+     ],
+     [
+      153.0200310350001,
+      -27.469723453227136
+     ],
+     [
+      153.02011304000007,
+      -27.469781662227113
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8919",
+    "structure_name": "S B C/Way (2) Tank St To Captain Cook Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.469472,
+    "longitude": 153.01963899999998,
+    "label": "Unknown",
+    "objectid": 653
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 664,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.21245602200008,
+      -27.722175455222377
+     ],
+     [
+      153.2125663170001,
+      -27.721658066222414
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23097",
+    "structure_name": "Beenleigh Connection Road Over Railway",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": null,
+    "on_roads": "BEENLEIGH CONNECTION ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.721917,
+    "longitude": 153.212511,
+    "label": "Unknown",
+    "objectid": 664
+   }
+  }
+ ]
+}

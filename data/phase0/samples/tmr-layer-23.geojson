@@ -1,0 +1,5766 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94790790800005,
+      -27.581373397225054
+     ],
+     [
+      152.9470208680001,
+      -27.581869477224995
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "40381",
+    "structure_name": "Boundary Rd Over Centenary Mwy",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.581621000000002,
+    "longitude": 152.947464,
+    "label": "6.1m",
+    "objectid": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 22,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.20926282300002,
+      -27.716143474222513
+     ],
+     [
+      153.20997094300003,
+      -27.71567745522254
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23094",
+    "structure_name": "George Street Distillery Road Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.2,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.71591,
+    "longitude": 153.209617,
+    "label": "6.2m",
+    "objectid": 22
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 29,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.47946289800007,
+      -28.145835455214556
+     ],
+     [
+      153.4798308180001,
+      -28.14575652521458
+     ],
+     [
+      153.4802638980001,
+      -28.14565545521455
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "34617",
+    "structure_name": "Stewart Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.7,
+    "on_roads": "TUGUN - CURRUMBIN ROAD",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518966000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.145749000000002,
+    "longitude": 153.47986400000002,
+    "label": "5.7m",
+    "objectid": 29
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 40,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.20295309100004,
+      -27.705238585222702
+     ],
+     [
+      153.20340678200012,
+      -27.70566586322271
+     ],
+     [
+      153.2037019920001,
+      -27.7059859322227
+     ],
+     [
+      153.20415257500008,
+      -27.706526632222683
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23088",
+    "structure_name": "Beenleigh North Interchange (Southbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.705856,
+    "longitude": 153.20358199999998,
+    "label": "5.4m",
+    "objectid": 40
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 45,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.91779894900003,
+      -27.605920444224598
+     ],
+     [
+      152.91797351600007,
+      -27.60574752822454
+     ],
+     [
+      152.9180617830001,
+      -27.605641948224573
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42930",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 4)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.605786,
+    "longitude": 152.917935,
+    "label": "5.9m",
+    "objectid": 45
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 46,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.48029593800004,
+      -28.14580251521456
+     ],
+     [
+      153.47948089800002,
+      -28.14597945521458
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "34617",
+    "structure_name": "Stewart Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.7,
+    "on_roads": "TUGUN - CURRUMBIN ROAD",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518966000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.145891000000002,
+    "longitude": 153.47988800000002,
+    "label": "5.7m",
+    "objectid": 46
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 50,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3085500740001,
+      -27.8577304962199
+     ],
+     [
+      153.30947995400004,
+      -27.857497486219852
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "51451",
+    "structure_name": "Foxwell Road Overpass Duplication Eb",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518969000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.857614,
+    "longitude": 153.309015,
+    "label": "5.8m",
+    "objectid": 50
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 52,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.91821608400005,
+      -27.60492569722455
+     ],
+     [
+      152.91806413400002,
+      -27.605114268224586
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42928",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 2)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.60502,
+    "longitude": 152.91814000000002,
+    "label": "5.9m",
+    "objectid": 52
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 55,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.96708904800005,
+      -27.492458278226696
+     ],
+     [
+      152.9666948780001,
+      -27.492420458226714
+     ],
+     [
+      152.96625095100012,
+      -27.492384636226685
+     ],
+     [
+      152.9661069980001,
+      -27.492369428226706
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "16233",
+    "structure_name": "Waverley Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.492413,
+    "longitude": 152.966598,
+    "label": "6.1m",
+    "objectid": 55
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 60,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.34130105400004,
+      -27.984772520217536
+     ],
+     [
+      153.34138889400003,
+      -27.98423351021755
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "14116",
+    "structure_name": "Southport-Nerang Road (Northbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTHPORT - NERANG ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.984503,
+    "longitude": 153.341345,
+    "label": "5.5m",
+    "objectid": 60
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 64,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.2892800610001,
+      -27.820307980220537
+     ],
+     [
+      153.28918172800002,
+      -27.82055250622055
+     ],
+     [
+      153.28911041600009,
+      -27.820723662220573
+     ],
+     [
+      153.28901494900003,
+      -27.820953077220544
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42",
+    "structure_name": "Yawalpah Road Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.6,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.820631,
+    "longitude": 153.28914899999998,
+    "label": "5.6m",
+    "objectid": 64
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 67,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.31547107000006,
+      -27.885282467219362
+     ],
+     [
+      153.31603303000009,
+      -27.885319457219367
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23895",
+    "structure_name": "Oxenford - Hope Island Road Interchange",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518964000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.885301000000002,
+    "longitude": 153.315752,
+    "label": "5.4m",
+    "objectid": 67
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 85,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.31494007000003,
+      -27.885259516219357
+     ],
+     [
+      153.31547107000006,
+      -27.885282467219362
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23895",
+    "structure_name": "Oxenford - Hope Island Road Interchange",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518964000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.885271,
+    "longitude": 153.31520600000002,
+    "label": "5.4m",
+    "objectid": 85
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 92,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.06579493800007,
+      -27.561008479225404
+     ],
+     [
+      153.06587017800007,
+      -27.560593489225433
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "45530",
+    "structure_name": "Mains Road Underpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "GRIFFITH ARTERIAL ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757591727000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.560801,
+    "longitude": 153.065833,
+    "label": "5.9m",
+    "objectid": 92
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 101,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.24173950400007,
+      -27.758360491221715
+     ],
+     [
+      153.24228506500003,
+      -27.757801423221753
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "70442",
+    "structure_name": "Exit 41 Interchange - Computer Rd Bridge North (Br02)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518970000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.758081,
+    "longitude": 153.242012,
+    "label": "5.9m",
+    "objectid": 101
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 107,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.17243915400002,
+      -27.66440247022347
+     ],
+     [
+      153.17280203400003,
+      -27.664229490223484
+     ],
+     [
+      153.17317001800006,
+      -27.66404340622348
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "19943",
+    "structure_name": "Bryants Road",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.7,
+    "on_roads": null,
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.664227,
+    "longitude": 153.172807,
+    "label": "5.7m",
+    "objectid": 107
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 109,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.31546603000004,
+      -27.885458507219344
+     ],
+     [
+      153.31494583000006,
+      -27.885438436219353
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23895",
+    "structure_name": "Oxenford - Hope Island Road Interchange",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518964000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.885448,
+    "longitude": 153.31520600000002,
+    "label": "5.4m",
+    "objectid": 109
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 114,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.12638280900012,
+      -27.44699971822757
+     ],
+     [
+      153.12664363500005,
+      -27.447654299227544
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "28116",
+    "structure_name": "Hemmant  & Tingalpa Rd Rail Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": null,
+    "over_roads": "PORT OF BRISBANE MOTORWAY",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.447326999999998,
+    "longitude": 153.126513,
+    "label": "6.0m",
+    "objectid": 114
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 122,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94026132800002,
+      -27.559300040225462
+     ],
+     [
+      152.93959318600002,
+      -27.55924306522546
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "67967",
+    "structure_name": "Sumners Road Overpass Westbound",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518970000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.559272,
+    "longitude": 152.93992699999998,
+    "label": "6.1m",
+    "objectid": 122
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 125,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.495446796,
+      -28.16015100021434
+     ],
+     [
+      153.49544266600003,
+      -28.16026343321429
+     ],
+     [
+      153.4953980150001,
+      -28.160559724214274
+     ],
+     [
+      153.49531405400012,
+      -28.160809477214322
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "39948",
+    "structure_name": "Boyd Street",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": null,
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518966000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.160486,
+    "longitude": 153.495409,
+    "label": "5.4m",
+    "objectid": 125
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 126,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.14845561800007,
+      -27.424897434227958
+     ],
+     [
+      153.14700225600006,
+      -27.424849286228003
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "46047",
+    "structure_name": "Pritchard St Overpass (Br61)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.5,
+    "on_roads": null,
+    "over_roads": "PORT OF BRISBANE MOTORWAY",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518969000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.424873,
+    "longitude": 153.147729,
+    "label": "6.5m",
+    "objectid": 126
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 127,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.14712351800006,
+      -27.424772605228
+     ],
+     [
+      153.14847157200006,
+      -27.424822356228017
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "46047",
+    "structure_name": "Pritchard St Overpass (Br61)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.5,
+    "on_roads": null,
+    "over_roads": "PORT OF BRISBANE MOTORWAY",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518969000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.424797,
+    "longitude": 153.147798,
+    "label": "6.5m",
+    "objectid": 127
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 133,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.33305068900006,
+      -27.925889705218623
+     ],
+     [
+      153.33286120500009,
+      -27.9259983542186
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24214",
+    "structure_name": "Westfield Helensvale Underpass/Gold Coast Hwy W B",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "GOLD COAST HIGHWAY (HELENSVALE - SOUTHPORT)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.925943999999998,
+    "longitude": 153.332956,
+    "label": "5.4m",
+    "objectid": 133
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 154,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.34971114500001,
+      -27.995777156217322
+     ],
+     [
+      153.3501042140001,
+      -27.995953673217336
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "118",
+    "structure_name": "Railway At Nerang",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "NERANG - BROADBEACH ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.995865,
+    "longitude": 153.349908,
+    "label": "5.5m",
+    "objectid": 154
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 156,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.91506411300008,
+      -27.66817810122341
+     ],
+     [
+      152.91535612400003,
+      -27.667854881223413
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24469",
+    "structure_name": "Springfield Parkway Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 7.7,
+    "on_roads": "CENTENARY MOTORWAY (YAMANTO - ELLEN GROVE)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.668015999999998,
+    "longitude": 152.91521,
+    "label": "7.7m",
+    "objectid": 156
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 157,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.10718900000006,
+      -27.45550399922741
+     ],
+     [
+      153.10707275100003,
+      -27.455600873227414
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8399",
+    "structure_name": "Lytton Rd Bridge Over Gateway M/Way",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "PORT OF BRISBANE ROAD",
+    "over_roads": "GATEWAY MOTORWAY (EIGHT MILE PLAINS - NUDGEE)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518960000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.455552,
+    "longitude": 153.107131,
+    "label": "5.9m",
+    "objectid": 157
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 160,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3399073160001,
+      -27.993375966217382
+     ],
+     [
+      153.34015085300007,
+      -27.99347444021734
+     ],
+     [
+      153.34044047700002,
+      -27.993572039217348
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24144",
+    "structure_name": "Nerang-Broadbeach Road Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.993481000000003,
+    "longitude": 153.340171,
+    "label": "5.5m",
+    "objectid": 160
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 162,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.48007409100012,
+      -28.13069092521484
+     ],
+     [
+      153.48141494100003,
+      -28.13174350621483
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "4",
+    "structure_name": "Currumbin Ck Estuary Bridge.",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 8.3,
+    "on_roads": "GOLD COAST HIGHWAY (BROADBEACH - COOLANGATTA)",
+    "over_roads": "CURRUMBIN CREEK ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.131217,
+    "longitude": 153.480745,
+    "label": "8.3m",
+    "objectid": 162
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 167,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.039374908,
+      -27.503804476226488
+     ],
+     [
+      153.03925286800006,
+      -27.50446444622649
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8491",
+    "structure_name": "Juliette Street",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.504134,
+    "longitude": 153.039314,
+    "label": "6.0m",
+    "objectid": 167
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 171,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.21260855800006,
+      -27.719634767222427
+     ],
+     [
+      153.21267025800012,
+      -27.719496677222413
+     ],
+     [
+      153.21274224,
+      -27.71936005722244
+     ],
+     [
+      153.2127833730001,
+      -27.719291012222463
+     ],
+     [
+      153.2128204290001,
+      -27.71923047922246
+     ],
+     [
+      153.2128641700001,
+      -27.719169082222432
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23091",
+    "structure_name": "Beenleigh South Interchange (Eastbound Flyover)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.719395000000002,
+    "longitude": 153.212724,
+    "label": "5.4m",
+    "objectid": 171
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 175,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.21404398200002,
+      -27.72012948522244
+     ],
+     [
+      153.21399898200002,
+      -27.7202484652224
+     ],
+     [
+      153.2139741420001,
+      -27.720301475222445
+     ],
+     [
+      153.21394498200004,
+      -27.720357455222405
+     ],
+     [
+      153.2139151020001,
+      -27.720410465222443
+     ],
+     [
+      153.21388090200003,
+      -27.720458435222415
+     ],
+     [
+      153.21380602200009,
+      -27.720552485222438
+     ],
+     [
+      153.21377319500004,
+      -27.7205869382224
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23092",
+    "structure_name": "Beenleigh South Interchange (Westbound Flyover)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.720374000000003,
+    "longitude": 153.213935,
+    "label": "5.4m",
+    "objectid": 175
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 183,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.33104502900005,
+      -27.926883066218586
+     ],
+     [
+      153.33093486300004,
+      -27.926930508218565
+     ],
+     [
+      153.3304978230001,
+      -27.926998458218577
+     ],
+     [
+      153.33022602300002,
+      -27.926989458218607
+     ],
+     [
+      153.32981202300004,
+      -27.926910438218627
+     ],
+     [
+      153.32954490300006,
+      -27.92681548821861
+     ],
+     [
+      153.3294383230001,
+      -27.926746954218583
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24180",
+    "structure_name": "Gold Coast Hwy Westbound Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.6,
+    "on_roads": "GOLD COAST HIGHWAY (HELENSVALE - SOUTHPORT)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.92699,
+    "longitude": 153.33022699999998,
+    "label": "5.6m",
+    "objectid": 183
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 184,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.30938707400003,
+      -27.85767946621988
+     ],
+     [
+      153.30860083400012,
+      -27.857884486219902
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23757",
+    "structure_name": "Foxwell Road Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.857782,
+    "longitude": 153.30899399999998,
+    "label": "5.4m",
+    "objectid": 184
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 185,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.34576307400005,
+      -27.96017556521801
+     ],
+     [
+      153.34552277700004,
+      -27.960021440218007
+     ],
+     [
+      153.34493705700004,
+      -27.959484500217997
+     ],
+     [
+      153.34463105700002,
+      -27.95910344021802
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24217",
+    "structure_name": "Smith Street - (Pacific Mwy N B Ramp Flyover)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": "SMITH STREET CONNECTION ROAD",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.959684000000003,
+    "longitude": 153.345155,
+    "label": "5.8m",
+    "objectid": 185
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 190,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3803868430001,
+      -28.0842039492157
+     ],
+     [
+      153.38053599700004,
+      -28.083742465215682
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "55",
+    "structure_name": "Robina Parkway Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": null,
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.083973,
+    "longitude": 153.380461,
+    "label": "6.0m",
+    "objectid": 190
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 205,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9185531490001,
+      -27.604868434224585
+     ],
+     [
+      152.91836594900008,
+      -27.605283424224616
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42927",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 1)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.605076,
+    "longitude": 152.91845999999998,
+    "label": "5.9m",
+    "objectid": 205
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 209,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.91814541600002,
+      -27.605663292224573
+     ],
+     [
+      152.91808522000008,
+      -27.605738938224555
+     ],
+     [
+      152.9180005180001,
+      -27.605827901224547
+     ],
+     [
+      152.91789504000008,
+      -27.60592485522456
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42930",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 4)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.6058,
+    "longitude": 152.918027,
+    "label": "5.9m",
+    "objectid": 209
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 213,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9149849270001,
+      -27.60669581222453
+     ],
+     [
+      152.91431672200008,
+      -27.60636707922454
+     ],
+     [
+      152.91379044200005,
+      -27.606098449224554
+     ],
+     [
+      152.9134960780001,
+      -27.605959057224545
+     ],
+     [
+      152.91342423800006,
+      -27.605928477224563
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42933",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 7)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY), CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.60631,
+    "longitude": 152.91420499999998,
+    "label": "5.9m",
+    "objectid": 213
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 219,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9597360680001,
+      -27.571487438225223
+     ],
+     [
+      152.95971194800006,
+      -27.572217428225215
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "19947",
+    "structure_name": "Harcourt Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": null,
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518962000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.571852,
+    "longitude": 152.959724,
+    "label": "5.5m",
+    "objectid": 219
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 222,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.1381054860001,
+      -27.44001467522772
+     ],
+     [
+      153.1379111980001,
+      -27.439961067227692
+     ],
+     [
+      153.13773600000002,
+      -27.439913999227677
+     ],
+     [
+      153.13753295300012,
+      -27.439857070227692
+     ],
+     [
+      153.1375220000001,
+      -27.43985399922772
+     ],
+     [
+      153.13749000000007,
+      -27.439845999227675
+     ],
+     [
+      153.13724200000001,
+      -27.43976599922771
+     ],
+     [
+      153.13721573400005,
+      -27.439755381227677
+     ],
+     [
+      153.137114708,
+      -27.439714540227694
+     ],
+     [
+      153.13706032000005,
+      -27.43969005622769
+     ],
+     [
+      153.13697000000002,
+      -27.439647999227724
+     ],
+     [
+      153.13687591600012,
+      -27.43959621022772
+     ],
+     [
+      153.136854738,
+      -27.439583842227727
+     ],
+     [
+      153.13674200000003,
+      -27.43950899922768
+     ],
+     [
+      153.13670142500007,
+      -27.439475075227698
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "28114",
+    "structure_name": "Lindum Road Overpass (Bridge Lin01)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.2,
+    "on_roads": "PORT OF BRISBANE MOTORWAY",
+    "over_roads": "PORT OF BRISBANE MOTORWAY",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.439809,
+    "longitude": 153.13737600000002,
+    "label": "6.2m",
+    "objectid": 222
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 228,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.10707275100003,
+      -27.455600873227414
+     ],
+     [
+      153.10693700000002,
+      -27.45571399922738
+     ],
+     [
+      153.1069241780001,
+      -27.45572476222742
+     ],
+     [
+      153.1068241490001,
+      -27.455808728227392
+     ],
+     [
+      153.10680000000002,
+      -27.455828999227382
+     ],
+     [
+      153.10673900000006,
+      -27.455879999227417
+     ],
+     [
+      153.10669310900005,
+      -27.45591757922739
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8399",
+    "structure_name": "Lytton Rd Bridge Over Gateway M/Way",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "PORT OF BRISBANE ROAD",
+    "over_roads": "GATEWAY MOTORWAY (EIGHT MILE PLAINS - NUDGEE)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518960000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.455759,
+    "longitude": 153.10688299999998,
+    "label": "5.9m",
+    "objectid": 228
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 230,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.20393971300007,
+      -27.70668511322271
+     ],
+     [
+      153.20364761100006,
+      -27.70630600222269
+     ],
+     [
+      153.20309603500004,
+      -27.70568916922273
+     ],
+     [
+      153.20273896300012,
+      -27.705354903222684
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23089",
+    "structure_name": "Beenleigh North Interchange (Northbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.705994,
+    "longitude": 153.203368,
+    "label": "5.4m",
+    "objectid": 230
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 242,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3501042140001,
+      -27.996081056217335
+     ],
+     [
+      153.34969476800006,
+      -27.995891801217322
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "118",
+    "structure_name": "Railway At Nerang",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "NERANG - BROADBEACH ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.995986,
+    "longitude": 153.349899,
+    "label": "5.5m",
+    "objectid": 242
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 243,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9153940550001,
+      -27.667885806223403
+     ],
+     [
+      152.91511328900003,
+      -27.66820025722339
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24469",
+    "structure_name": "Springfield Parkway Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 7.7,
+    "on_roads": "CENTENARY MOTORWAY (YAMANTO - ELLEN GROVE)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.668043,
+    "longitude": 152.915254,
+    "label": "7.7m",
+    "objectid": 243
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 250,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.47302475800007,
+      -28.13805120821473
+     ],
+     [
+      153.47332589600012,
+      -28.138428026214722
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "51",
+    "structure_name": "Currumbin Creek Road Overpass (N/B)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.6,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "CURRUMBIN CREEK ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.13824,
+    "longitude": 153.473175,
+    "label": "5.6m",
+    "objectid": 250
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 264,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.91752418200008,
+      -27.604901242224614
+     ],
+     [
+      152.91728405300012,
+      -27.605082069224608
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42929",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 3)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.604992,
+    "longitude": 152.91740399999998,
+    "label": "5.9m",
+    "objectid": 264
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 265,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.31614472500007,
+      -27.88549600721936
+     ],
+     [
+      153.31546603000004,
+      -27.885458507219344
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23895",
+    "structure_name": "Oxenford - Hope Island Road Interchange",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518964000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.885477,
+    "longitude": 153.31580499999998,
+    "label": "5.4m",
+    "objectid": 265
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 266,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.17718623200005,
+      -27.52269722422612
+     ],
+     [
+      153.17711593100012,
+      -27.522591450226148
+     ],
+     [
+      153.17697871100006,
+      -27.52237918622614
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8402",
+    "structure_name": "Mt Gravatt - Capalaba Road Underpass (Inbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "BRISBANE - REDLAND ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.522539000000002,
+    "longitude": 153.17708199999998,
+    "label": "5.5m",
+    "objectid": 266
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 279,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.08179679300008,
+      -27.43092612322784
+     ],
+     [
+      153.0816900330001,
+      -27.43074742922785
+     ],
+     [
+      153.08149794300004,
+      -27.430468398227873
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8532",
+    "structure_name": "Lamington Ave/Railway Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "SOUTHERN CROSS WAY",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.430694,
+    "longitude": 153.08165300000002,
+    "label": "5.4m",
+    "objectid": 279
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 287,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.4410984310001,
+      -28.113906872215164
+     ],
+     [
+      153.441430759,
+      -28.114023552215187
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "83",
+    "structure_name": "Tallebudgera Creek Road Overpass Southbound",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.7,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "TALLEBUDGERA CREEK ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.113965,
+    "longitude": 153.44126500000002,
+    "label": "5.7m",
+    "objectid": 287
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 289,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.10661104300004,
+      -27.45578948922741
+     ],
+     [
+      153.1066330000001,
+      -27.455770999227408
+     ],
+     [
+      153.10671000000002,
+      -27.455706999227402
+     ],
+     [
+      153.10673443400003,
+      -27.455686815227416
+     ],
+     [
+      153.1068344030001,
+      -27.45560423122738
+     ],
+     [
+      153.106848,
+      -27.455592999227413
+     ],
+     [
+      153.10698808000006,
+      -27.455476266227382
+     ],
+     [
+      153.10704600000008,
+      -27.455427999227425
+     ],
+     [
+      153.10710864400005,
+      -27.455380370227385
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8399",
+    "structure_name": "Lytton Rd Bridge Over Gateway M/Way",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "PORT OF BRISBANE ROAD",
+    "over_roads": "GATEWAY MOTORWAY (EIGHT MILE PLAINS - NUDGEE)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518960000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.455584,
+    "longitude": 153.106859,
+    "label": "5.9m",
+    "objectid": 289
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 291,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.34020786200006,
+      -27.9966931762173
+     ],
+     [
+      153.33973296200008,
+      -27.996673938217295
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24145",
+    "structure_name": "Grenfell Street Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.996684000000002,
+    "longitude": 153.33997,
+    "label": "5.5m",
+    "objectid": 291
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 298,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94466787300007,
+      -27.578446136225097
+     ],
+     [
+      152.94439718900003,
+      -27.57819441722509
+     ],
+     [
+      152.9442957010001,
+      -27.578078260225112
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41711",
+    "structure_name": "N/B To E/B Link Over S/B To W/B (L304)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY), CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.578267999999998,
+    "longitude": 152.944476,
+    "label": "5.9m",
+    "objectid": 298
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 302,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.44114395400004,
+      -28.114117173215135
+     ],
+     [
+      153.4414417480001,
+      -28.114195949215148
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "83",
+    "structure_name": "Tallebudgera Creek Road Overpass Southbound",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.7,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "TALLEBUDGERA CREEK ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.114157000000002,
+    "longitude": 153.441293,
+    "label": "5.7m",
+    "objectid": 302
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 303,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.14544400700004,
+      -27.64401515622386
+     ],
+     [
+      153.14579491200004,
+      -27.643491758223877
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "47058",
+    "structure_name": "Loganlea Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518969000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.643753,
+    "longitude": 153.145619,
+    "label": "6.0m",
+    "objectid": 303
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 308,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3404261940001,
+      -27.993691500217363
+     ],
+     [
+      153.33990066800004,
+      -27.99351225621737
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24144",
+    "structure_name": "Nerang-Broadbeach Road Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.993602,
+    "longitude": 153.34016300000002,
+    "label": "5.5m",
+    "objectid": 308
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 312,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3806418370001,
+      -28.0837735152157
+     ],
+     [
+      153.38050120600008,
+      -28.084221318215686
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "54",
+    "structure_name": "Robina Parkway Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.6,
+    "on_roads": null,
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.083997,
+    "longitude": 153.380572,
+    "label": "6.6m",
+    "objectid": 312
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 323,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.97208690000002,
+      -27.56796718222528
+     ],
+     [
+      152.9724631260001,
+      -27.56785321122525
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8584",
+    "structure_name": "Rudd Street Underpass (Ipswich Mwy E. B.)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.56791,
+    "longitude": 152.972275,
+    "label": "5.5m",
+    "objectid": 323
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 326,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.34530962600002,
+      -27.95730237021805
+     ],
+     [
+      153.34557677700002,
+      -27.95779646021801
+     ],
+     [
+      153.34617581700002,
+      -27.958532480218008
+     ],
+     [
+      153.34650249600008,
+      -27.958887160218005
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24220",
+    "structure_name": "Smith Street Southbound - Ramp & Rail Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": "SMITH STREET CONNECTION ROAD",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.958134,
+    "longitude": 153.345851,
+    "label": "5.8m",
+    "objectid": 326
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 330,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.03763838500004,
+      -27.698729388222805
+     ],
+     [
+      153.03877431800004,
+      -27.6984962242228
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "40502",
+    "structure_name": "Park Ridge Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "MOUNT LINDESAY HIGHWAY (BRISBANE - BEAUDESERT)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.698612999999998,
+    "longitude": 153.038206,
+    "label": "5.9m",
+    "objectid": 330
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 331,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0734158030001,
+      -27.411071928228232
+     ],
+     [
+      153.07400907600004,
+      -27.411197448228215
+     ],
+     [
+      153.07432911600006,
+      -27.41128843822825
+     ],
+     [
+      153.07489215600003,
+      -27.41141146922824
+     ],
+     [
+      153.07553511600008,
+      -27.411556459228205
+     ],
+     [
+      153.07593687600001,
+      -27.41164042922826
+     ],
+     [
+      153.0764099160001,
+      -27.41174941922825
+     ],
+     [
+      153.07678719600005,
+      -27.411831409228192
+     ],
+     [
+      153.0772760760001,
+      -27.411934459228217
+     ],
+     [
+      153.07771599600005,
+      -27.412021489228234
+     ],
+     [
+      153.07812891600008,
+      -27.41207944922823
+     ],
+     [
+      153.07942707600012,
+      -27.41224540922824
+     ],
+     [
+      153.0797739190001,
+      -27.412295560228216
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "43320",
+    "structure_name": "Airportlink/Gateway Mwy Interchange Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "EAST-WEST ARTERIAL ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757584413000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.411786,
+    "longitude": 153.07657600000002,
+    "label": "6.0m",
+    "objectid": 331
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 332,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94493261600007,
+      -27.578013514225102
+     ],
+     [
+      152.94479109200006,
+      -27.5776305242251
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41706",
+    "structure_name": "Centenary N/B Over S/B To W/B Slip (C306)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.577822,
+    "longitude": 152.944862,
+    "label": "6.1m",
+    "objectid": 332
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 337,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94822902700002,
+      -27.593832457224792
+     ],
+     [
+      152.94804290700006,
+      -27.593614477224786
+     ],
+     [
+      152.9476760670001,
+      -27.5932024572248
+     ],
+     [
+      152.94760910700006,
+      -27.593100397224795
+     ],
+     [
+      152.94747698700007,
+      -27.592817437224802
+     ],
+     [
+      152.9474251900001,
+      -27.592621749224847
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42920",
+    "structure_name": "Garden Road On Ramp Bridge (Br02)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.593277999999998,
+    "longitude": 152.947743,
+    "label": "5.4m",
+    "objectid": 337
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 338,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.07976292400008,
+      -27.412383637228192
+     ],
+     [
+      153.0787448760001,
+      -27.412262419228195
+     ],
+     [
+      153.0782970360001,
+      -27.41219743922821
+     ],
+     [
+      153.07777791600006,
+      -27.412117429228246
+     ],
+     [
+      153.077556156,
+      -27.412086469228218
+     ],
+     [
+      153.0772220760001,
+      -27.412004479228223
+     ],
+     [
+      153.07674903600002,
+      -27.411917449228252
+     ],
+     [
+      153.07572519600012,
+      -27.411688489228236
+     ],
+     [
+      153.07495695600005,
+      -27.411524419228254
+     ],
+     [
+      153.07460595600003,
+      -27.411452418228222
+     ],
+     [
+      153.07401411600006,
+      -27.411298428228218
+     ],
+     [
+      153.07347411600006,
+      -27.411180438228246
+     ],
+     [
+      153.0733899720001,
+      -27.411161123228215
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "43320",
+    "structure_name": "Airportlink/Gateway Mwy Interchange Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "EAST-WEST ARTERIAL ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757584413000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.411875,
+    "longitude": 153.076558,
+    "label": "6.0m",
+    "objectid": 338
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 339,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.99169004400005,
+      -27.418736470228072
+     ],
+     [
+      152.99160508400007,
+      -27.419231470228066
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8613",
+    "structure_name": "Pickering Street",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "WESTERN ARTERIAL ROAD (TOOWONG - EVERTON PARK)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.418984000000002,
+    "longitude": 152.991648,
+    "label": "5.5m",
+    "objectid": 339
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 340,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.06617509800003,
+      -27.560633449225424
+     ],
+     [
+      153.0661340580001,
+      -27.561063469225427
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "45530",
+    "structure_name": "Mains Road Underpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "GRIFFITH ARTERIAL ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757591727000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.560848,
+    "longitude": 153.066155,
+    "label": "5.9m",
+    "objectid": 340
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 341,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94455581300008,
+      -27.575851120225142
+     ],
+     [
+      152.9445633150001,
+      -27.57551156622516
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41708",
+    "structure_name": "Centenary N/B Over N/B To E/B Slip (C302)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.575681000000003,
+    "longitude": 152.94456,
+    "label": "6.1m",
+    "objectid": 341
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 342,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.98515387800012,
+      -27.47714647022701
+     ],
+     [
+      152.984973426,
+      -27.478012342226947
+     ],
+     [
+      152.98495128600007,
+      -27.47808924822695
+     ],
+     [
+      152.98492320700007,
+      -27.478143889226974
+     ],
+     [
+      152.9848803440001,
+      -27.478193682226983
+     ],
+     [
+      152.98481438800002,
+      -27.47824384522695
+     ],
+     [
+      152.98474978600007,
+      -27.478277397226943
+     ],
+     [
+      152.98467003700011,
+      -27.478294440226954
+     ],
+     [
+      152.98458506300005,
+      -27.478302726226985
+     ],
+     [
+      152.98449552700004,
+      -27.47829132622698
+     ],
+     [
+      152.98440083100002,
+      -27.478267581226955
+     ],
+     [
+      152.98428677700008,
+      -27.47825076022699
+     ],
+     [
+      152.98413734000007,
+      -27.478242063226986
+     ],
+     [
+      152.98396116100002,
+      -27.478242218227
+     ],
+     [
+      152.983776905,
+      -27.478257030226963
+     ],
+     [
+      152.9834909960001,
+      -27.478278144226948
+     ],
+     [
+      152.98340990500003,
+      -27.47828273422695
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8616",
+    "structure_name": "Frederick Street Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "WESTERN ARTERIAL ROAD (TOOWONG - EVERTON PARK)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.478288000000003,
+    "longitude": 152.9847,
+    "label": "5.5m",
+    "objectid": 342
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 346,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9446552720001,
+      -27.5771569992251
+     ],
+     [
+      152.9445649490001,
+      -27.576639397225108
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41707",
+    "structure_name": "Centenary N/B Over Ipswich Mwy (C304)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.576898,
+    "longitude": 152.94461,
+    "label": "5.9m",
+    "objectid": 346
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 347,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.99151895400007,
+      -27.419213044228062
+     ],
+     [
+      152.99155681800005,
+      -27.418712979228093
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8613",
+    "structure_name": "Pickering Street",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "WESTERN ARTERIAL ROAD (TOOWONG - EVERTON PARK)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.418963,
+    "longitude": 152.991538,
+    "label": "5.5m",
+    "objectid": 347
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 350,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.4646438630001,
+      -28.124221504214994
+     ],
+     [
+      153.46483394300003,
+      -28.12453047421498
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "56",
+    "structure_name": "Palm Beach Ave Sb",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.6,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.124376,
+    "longitude": 153.46473899999998,
+    "label": "5.6m",
+    "objectid": 350
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 353,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.91689247500005,
+      -27.605123274224617
+     ],
+     [
+      152.9172138350001,
+      -27.604905125224573
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42929",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 3)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.605014,
+    "longitude": 152.917053,
+    "label": "5.9m",
+    "objectid": 353
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 358,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.944941039,
+      -27.57520899522515
+     ],
+     [
+      152.94497766400002,
+      -27.57549304222512
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42493",
+    "structure_name": "Centenary Hwy Sb Over Ipswich Mwy Eb On-Ramp (C303)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.575350999999998,
+    "longitude": 152.94495899999998,
+    "label": "5.8m",
+    "objectid": 358
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 359,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.00801890500009,
+      -27.55627942322551
+     ],
+     [
+      153.00810890500009,
+      -27.556190413225504
+     ],
+     [
+      153.00820358600004,
+      -27.556072634225504
+     ],
+     [
+      153.00830210300012,
+      -27.55595008222551
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "36214",
+    "structure_name": "Granard Road Overpass Duplication",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "GRIFFITH ARTERIAL ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518966000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.55612,
+    "longitude": 153.00816600000002,
+    "label": "5.9m",
+    "objectid": 359
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 362,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.18889906900006,
+      -27.685710422223043
+     ],
+     [
+      153.18927461600003,
+      -27.685871672223062
+     ],
+     [
+      153.18964310700005,
+      -27.686071786223064
+     ],
+     [
+      153.1899308290001,
+      -27.686257442223045
+     ],
+     [
+      153.19017094900005,
+      -27.68646048222307
+     ],
+     [
+      153.19048095800008,
+      -27.68679903722304
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24437",
+    "structure_name": "Logan Motorway To Pacific Motorway Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.68615,
+    "longitude": 153.189764,
+    "label": "5.9m",
+    "objectid": 362
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 363,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94395244800012,
+      -27.577492283225098
+     ],
+     [
+      152.94391010900006,
+      -27.577354447225087
+     ],
+     [
+      152.94387698900005,
+      -27.57703746722511
+     ],
+     [
+      152.94388814900003,
+      -27.576764407225127
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41709",
+    "structure_name": "N/B To E/B Link Over Ipswich Mwy (L301)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY), CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.577132000000002,
+    "longitude": 152.94388700000002,
+    "label": "6.1m",
+    "objectid": 363
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 364,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.25625504900006,
+      -27.786796450221164
+     ],
+     [
+      153.2568029690001,
+      -27.7863955002212
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23520",
+    "structure_name": "Peachey Road",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.5,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.786596,
+    "longitude": 153.256529,
+    "label": "6.5m",
+    "objectid": 364
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 366,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9182550690001,
+      -27.60527442422457
+     ],
+     [
+      152.9184300290001,
+      -27.60492945422456
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42927",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 1)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.605102,
+    "longitude": 152.918343,
+    "label": "5.9m",
+    "objectid": 366
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 368,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3418079390001,
+      -27.951030440218133
+     ],
+     [
+      153.3422698180001,
+      -27.95090948021813
+     ],
+     [
+      153.3428598580001,
+      -27.950805440218137
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24216",
+    "structure_name": "Smith Street",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.2,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.950899,
+    "longitude": 153.34233,
+    "label": "6.2m",
+    "objectid": 368
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 377,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.1459359590001,
+      -27.64353749722385
+     ],
+     [
+      153.1455532340001,
+      -27.64410915622384
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "47058",
+    "structure_name": "Loganlea Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518969000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.643822999999998,
+    "longitude": 153.145745,
+    "label": "6.0m",
+    "objectid": 377
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 379,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.11467208500005,
+      -27.45135168022747
+     ],
+     [
+      153.11467600000003,
+      -27.45135999922749
+     ],
+     [
+      153.11470600000007,
+      -27.45144299922751
+     ],
+     [
+      153.1147162730001,
+      -27.451502709227462
+     ],
+     [
+      153.11472200000003,
+      -27.451535999227502
+     ],
+     [
+      153.11472600000002,
+      -27.45155899922749
+     ],
+     [
+      153.1147184020001,
+      -27.451685128227474
+     ],
+     [
+      153.11471600000004,
+      -27.45172499922747
+     ],
+     [
+      153.1146890000001,
+      -27.45182499922745
+     ],
+     [
+      153.11465600000008,
+      -27.451898999227474
+     ],
+     [
+      153.11463913900002,
+      -27.451927241227466
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "28041",
+    "structure_name": "Link Road Interchange North To West",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "PORT OF BRISBANE MOTORWAY",
+    "over_roads": "PORT OF BRISBANE MOTORWAY",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.451643,
+    "longitude": 153.114721,
+    "label": "5.9m",
+    "objectid": 379
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 380,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0314833430001,
+      -27.673142056223302
+     ],
+     [
+      153.03146100800006,
+      -27.673223446223297
+     ],
+     [
+      153.03141384800006,
+      -27.67332748622328
+     ],
+     [
+      153.03132384800006,
+      -27.6734604162233
+     ],
+     [
+      153.03118308800003,
+      -27.673589476223288
+     ],
+     [
+      153.03102504800006,
+      -27.673688476223273
+     ],
+     [
+      153.03090912800008,
+      -27.673742476223318
+     ],
+     [
+      153.0307320080001,
+      -27.67380340622331
+     ],
+     [
+      153.03050124600009,
+      -27.67386920722326
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "34549",
+    "structure_name": "Middle Road Westbound Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "MOUNT LINDESAY HIGHWAY (BRISBANE - BEAUDESERT)",
+    "over_roads": "MOUNT LINDESAY HIGHWAY (BRISBANE - BEAUDESERT)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.67364,
+    "longitude": 153.031102,
+    "label": "6.0m",
+    "objectid": 380
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 395,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9118532970001,
+      -27.608052886224502
+     ],
+     [
+      152.9122331420001,
+      -27.60788909822456
+     ],
+     [
+      152.91245181700003,
+      -27.607794807224522
+     ],
+     [
+      152.9126220500001,
+      -27.60773583922455
+     ],
+     [
+      152.91340553400005,
+      -27.60746916022458
+     ],
+     [
+      152.91396998900007,
+      -27.607263424224513
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42934",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 8)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.60764,
+    "longitude": 152.912904,
+    "label": "5.4m",
+    "objectid": 395
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 408,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.17714831700005,
+      -27.522301094226105
+     ],
+     [
+      153.17735169000002,
+      -27.522611512226142
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8403",
+    "structure_name": "Mt Gravatt - Capalaba Road Underpass (Outbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.2,
+    "on_roads": "BRISBANE - REDLAND ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.522456000000002,
+    "longitude": 153.17725,
+    "label": "6.2m",
+    "objectid": 408
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 429,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.97249781300002,
+      -27.56795510822529
+     ],
+     [
+      152.97213606800005,
+      -27.568071211225273
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8583",
+    "structure_name": "Rudd Street Underpass (Ipswich Mwy W. B. )",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.568013,
+    "longitude": 152.972317,
+    "label": "5.4m",
+    "objectid": 429
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 433,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.14468903700003,
+      -27.643959372223875
+     ],
+     [
+      153.1444735980001,
+      -27.64380998722384
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "47059",
+    "structure_name": "Western Service Road Underpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518969000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.643884999999997,
+    "longitude": 153.144581,
+    "label": "5.8m",
+    "objectid": 433
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 443,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9174090690001,
+      -27.605750434224568
+     ],
+     [
+      152.91739106900002,
+      -27.605857444224583
+     ],
+     [
+      152.9174141090001,
+      -27.605913424224596
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42931",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 5)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.605833999999998,
+    "longitude": 152.917395,
+    "label": "5.9m",
+    "objectid": 443
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 451,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.05988125300007,
+      -27.40508177722836
+     ],
+     [
+      153.0598437010001,
+      -27.404834972228343
+     ],
+     [
+      153.05985740800008,
+      -27.404691810228368
+     ],
+     [
+      153.0598792180001,
+      -27.404594704228376
+     ],
+     [
+      153.05992210500006,
+      -27.404500156228387
+     ],
+     [
+      153.0599825380001,
+      -27.40440073522838
+     ],
+     [
+      153.06009615900007,
+      -27.404243417228383
+     ],
+     [
+      153.06030913300003,
+      -27.40392422222835
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "25329",
+    "structure_name": "Nundah Bypass Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "SANDGATE SUB-ARTERIAL ROAD",
+    "over_roads": "SANDGATE SUB-ARTERIAL ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.404459,
+    "longitude": 153.059947,
+    "label": "5.5m",
+    "objectid": 451
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 464,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9444377540001,
+      -27.575948392225143
+     ],
+     [
+      152.94445654300011,
+      -27.575519828225154
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41708",
+    "structure_name": "Centenary N/B Over N/B To E/B Slip (C302)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.575734,
+    "longitude": 152.944447,
+    "label": "6.1m",
+    "objectid": 464
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 465,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.48134326000002,
+      -28.131808851214835
+     ],
+     [
+      153.4808041660001,
+      -28.131377456214814
+     ],
+     [
+      153.48001954500012,
+      -28.13075649121482
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "4",
+    "structure_name": "Currumbin Ck Estuary Bridge.",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 8.3,
+    "on_roads": "GOLD COAST HIGHWAY (BROADBEACH - COOLANGATTA)",
+    "over_roads": "CURRUMBIN CREEK ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518959000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.131281,
+    "longitude": 153.480683,
+    "label": "8.3m",
+    "objectid": 465
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 466,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.06333400100004,
+      -27.380977427228803
+     ],
+     [
+      153.06326812100008,
+      -27.381281447228837
+     ],
+     [
+      153.06317992100003,
+      -27.38150545722878
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8632",
+    "structure_name": "Toombul Arterial Interchange - Bridge 1",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "SANDGATE SUB-ARTERIAL ROAD",
+    "over_roads": "SANDGATE SUB-ARTERIAL ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.381247,
+    "longitude": 153.063276,
+    "label": "5.4m",
+    "objectid": 466
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 469,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.03043392100005,
+      -27.72541444722236
+     ],
+     [
+      153.02977296100005,
+      -27.725287456222365
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "33067",
+    "structure_name": "Stoney Camp/Granger Road Overbridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "MOUNT LINDESAY HIGHWAY (BRISBANE - BEAUDESERT)",
+    "over_roads": "MOUNT LINDESAY HIGHWAY (BRISBANE - BEAUDESERT)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.725351,
+    "longitude": 153.030103,
+    "label": "5.9m",
+    "objectid": 469
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 474,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9438446260001,
+      -27.57031681122521
+     ],
+     [
+      152.94376316500006,
+      -27.569737898225252
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "40865",
+    "structure_name": "Darra Rail Northbound (New)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 9,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.570027,
+    "longitude": 152.943804,
+    "label": "9.0m",
+    "objectid": 474
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 475,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.26613939300012,
+      -27.80573320422086
+     ],
+     [
+      153.26536549600007,
+      -27.806227775220822
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23523",
+    "structure_name": "Mirambeena Drive",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.80598,
+    "longitude": 153.26575200000002,
+    "label": "6.4m",
+    "objectid": 475
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 476,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9180808220001,
+      -27.604911587224564
+     ],
+     [
+      152.917892047,
+      -27.6051145302246
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42928",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 2)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.605013,
+    "longitude": 152.917986,
+    "label": "5.9m",
+    "objectid": 476
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 478,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94398914200008,
+      -27.570310140225203
+     ],
+     [
+      152.94388886600007,
+      -27.56970115622524
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "40865",
+    "structure_name": "Darra Rail Northbound (New)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 9,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.570006,
+    "longitude": 152.943939,
+    "label": "9.0m",
+    "objectid": 478
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 480,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94447002300012,
+      -27.577220998225116
+     ],
+     [
+      152.9444299490001,
+      -27.57669744722511
+     ],
+     [
+      152.9444299490001,
+      -27.57664457622514
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41710",
+    "structure_name": "Ipswich Mwy Slip Rd Centenary Nb Over Ipswich Mwy (L302)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG), CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757584307000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.576932999999997,
+    "longitude": 152.944448,
+    "label": "5.9m",
+    "objectid": 480
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 481,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.97944107700005,
+      -27.47839748322699
+     ],
+     [
+      152.9794706660001,
+      -27.478430866226944
+     ],
+     [
+      152.97949115100005,
+      -27.47848169922698
+     ],
+     [
+      152.97950025600005,
+      -27.47852418722694
+     ],
+     [
+      152.97952979800004,
+      -27.478553917226943
+     ],
+     [
+      152.97958143800008,
+      -27.478578055226958
+     ],
+     [
+      152.9797931170001,
+      -27.478613714226945
+     ],
+     [
+      152.97984927000005,
+      -27.478611386226962
+     ],
+     [
+      152.9799114750001,
+      -27.478581848226973
+     ],
+     [
+      152.97993423600008,
+      -27.478539362226993
+     ],
+     [
+      152.97993575400005,
+      -27.478490804226986
+     ],
+     [
+      152.97986783900012,
+      -27.47825309422698
+     ],
+     [
+      152.97973912400005,
+      -27.477785485226985
+     ],
+     [
+      152.97973831000002,
+      -27.477732533227016
+     ],
+     [
+      152.9797668220001,
+      -27.47767958022699
+     ],
+     [
+      152.97982339500004,
+      -27.477642455226984
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "40869",
+    "structure_name": "Canon Garland Overpass (Pedestrian Bridge)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": "CENTENARY MOTORWAY CYCLEWAY",
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.478378,
+    "longitude": 152.97990399999998,
+    "label": "6.1m",
+    "objectid": 481
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 485,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3428548180001,
+      -27.950898500218184
+     ],
+     [
+      153.34231301800003,
+      -27.95099147021815
+     ],
+     [
+      153.34179785900005,
+      -27.95111648021811
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24216",
+    "structure_name": "Smith Street",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.2,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.95099,
+    "longitude": 153.342323,
+    "label": "6.2m",
+    "objectid": 485
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 488,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.33263298200006,
+      -27.93018949921855
+     ],
+     [
+      153.33232482200003,
+      -27.92973643921853
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24198",
+    "structure_name": "Millaroo Drive Overpass (Pacific Mwy N B)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.929963,
+    "longitude": 153.332479,
+    "label": "5.8m",
+    "objectid": 488
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 491,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.33249363400012,
+      -27.930217296218533
+     ],
+     [
+      153.33238602200004,
+      -27.930084469218517
+     ],
+     [
+      153.33218876500007,
+      -27.92981917321852
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24198",
+    "structure_name": "Millaroo Drive Overpass (Pacific Mwy N B)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.93002,
+    "longitude": 153.332338,
+    "label": "5.8m",
+    "objectid": 491
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 497,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.08157656700007,
+      -27.430418920227872
+     ],
+     [
+      153.08174295300012,
+      -27.430653469227902
+     ],
+     [
+      153.08188059300005,
+      -27.430889235227834
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8532",
+    "structure_name": "Lamington Ave/Railway Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "SOUTHERN CROSS WAY",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.430647999999998,
+    "longitude": 153.081739,
+    "label": "5.4m",
+    "objectid": 497
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 500,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.3516451470001,
+      -27.961521057217954
+     ],
+     [
+      153.3516218960001,
+      -27.96126650121795
+     ],
+     [
+      153.35158388800005,
+      -27.961001047217962
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24218",
+    "structure_name": "Smith Street (Loop) Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": "SMITH STREET CONNECTION ROAD",
+    "over_roads": "SMITH STREET CONNECTION ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518965000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.961260000000003,
+    "longitude": 153.351621,
+    "label": "6.1m",
+    "objectid": 500
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 501,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.33260598200002,
+      -27.929541499218555
+     ],
+     [
+      153.33293610200008,
+      -27.930053509218524
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24197",
+    "structure_name": "Millaroo Drive Overpass (Pacific Mwy S B)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.3,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.929798,
+    "longitude": 153.33277099999998,
+    "label": "6.3m",
+    "objectid": 501
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 508,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.24258513400002,
+      -27.75793443822171
+     ],
+     [
+      153.24198878200002,
+      -27.758556352221706
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23519",
+    "structure_name": "Computer Road",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.758245,
+    "longitude": 153.242287,
+    "label": "5.4m",
+    "objectid": 508
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 509,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.5200978910001,
+      -28.16770950021415
+     ],
+     [
+      153.52004289100012,
+      -28.16770150021418
+     ],
+     [
+      153.51996589100008,
+      -28.167687500214154
+     ],
+     [
+      153.5199487010001,
+      -28.167683294214182
+     ],
+     [
+      153.5198718910001,
+      -28.16766450021416
+     ],
+     [
+      153.51979889100005,
+      -28.16764250021415
+     ],
+     [
+      153.51975731700009,
+      -28.167627855214192
+     ],
+     [
+      153.51971089100005,
+      -28.167611500214175
+     ],
+     [
+      153.51961289100007,
+      -28.167571500214166
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8917",
+    "structure_name": "Musgrave St Connection Over Gold Coast Hwy",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "GOLD COAST HIGHWAY (BROADBEACH - COOLANGATTA)",
+    "over_roads": "GOLD COAST HIGHWAY (BROADBEACH - COOLANGATTA)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.167658,
+    "longitude": 153.51985,
+    "label": "5.4m",
+    "objectid": 509
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 513,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94652339000004,
+      -27.59773567922474
+     ],
+     [
+      152.94642506700006,
+      -27.597730447224706
+     ],
+     [
+      152.94537890700008,
+      -27.597595447224705
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42921",
+    "structure_name": "Progress Road Overpass (Br03)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.597669,
+    "longitude": 152.945951,
+    "label": "5.4m",
+    "objectid": 513
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 514,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94553190700003,
+      -27.597460447224698
+     ],
+     [
+      152.94646718700005,
+      -27.597568447224717
+     ],
+     [
+      152.94656558500003,
+      -27.597573118224716
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42921",
+    "structure_name": "Progress Road Overpass (Br03)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.59752,
+    "longitude": 152.946048,
+    "label": "5.4m",
+    "objectid": 514
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 520,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.09607815900006,
+      -27.372540470228998
+     ],
+     [
+      153.09705807900002,
+      -27.372561440228974
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "63938",
+    "structure_name": "Nudgee Interchange Bridge Br01",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": null,
+    "over_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518969000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.372550999999998,
+    "longitude": 153.096568,
+    "label": "6.1m",
+    "objectid": 520
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 523,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.01662889700003,
+      -27.30163570023032
+     ],
+     [
+      153.01657289600007,
+      -27.301565472230354
+     ],
+     [
+      153.0164569760001,
+      -27.301322472230346
+     ],
+     [
+      153.01633709600003,
+      -27.300983442230336
+     ],
+     [
+      153.01627697600009,
+      -27.30074647223033
+     ],
+     [
+      153.0162488960001,
+      -27.300470442230335
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8562",
+    "structure_name": "Gateway Arterial Flyover",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "over_roads": "GYMPIE ARTERIAL ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.301076,
+    "longitude": 153.01637,
+    "label": "5.4m",
+    "objectid": 523
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 528,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.11069110800008,
+      -27.593664188224828
+     ],
+     [
+      153.11125657900004,
+      -27.593641634224827
+     ],
+     [
+      153.1115984050001,
+      -27.593658969224816
+     ],
+     [
+      153.11186253900007,
+      -27.59370683222478
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "68304",
+    "structure_name": "Motorway - Underwood Road Bridge",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518970000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.593643,
+    "longitude": 153.111279,
+    "label": "6.0m",
+    "objectid": 528
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 537,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0394845290001,
+      -27.501912946226504
+     ],
+     [
+      153.03955695000002,
+      -27.501516990226527
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8488",
+    "structure_name": "Cornwall Street",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.7,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.501715,
+    "longitude": 153.039521,
+    "label": "5.7m",
+    "objectid": 537
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 540,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.075441672,
+      -27.34043429522959
+     ],
+     [
+      153.0756539250001,
+      -27.340733478229556
+     ],
+     [
+      153.07568555400007,
+      -27.340781518229576
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8553",
+    "structure_name": "Boondall R/About O/Pass (Southbound)(Bridge#4)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "over_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.340607,
+    "longitude": 153.075564,
+    "label": "5.5m",
+    "objectid": 540
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 541,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0755404130001,
+      -27.340887616229583
+     ],
+     [
+      153.07528362800008,
+      -27.340537219229557
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8555",
+    "structure_name": "Boondall R/About O/Pass (Northbound)(Bridge#2)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "over_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.340712,
+    "longitude": 153.075412,
+    "label": "5.5m",
+    "objectid": 541
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 543,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.03978778200008,
+      -27.501563146226523
+     ],
+     [
+      153.03971749800007,
+      -27.50193709322654
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "41689",
+    "structure_name": "Cornwall Street (S/B Widening)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.7,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757584233000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.50175,
+    "longitude": 153.03975300000002,
+    "label": "5.7m",
+    "objectid": 543
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 547,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.05872105800006,
+      -27.33716684122961
+     ],
+     [
+      153.06033733300012,
+      -27.33705779322966
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8559",
+    "structure_name": "Sandgate Road Overpass (Gateway Mwy S/B)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.2,
+    "on_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "over_roads": "SANDGATE SUB-ARTERIAL ROAD",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.337112,
+    "longitude": 153.05952900000003,
+    "label": "6.2m",
+    "objectid": 547
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 553,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.039000148,
+      -27.504416476226478
+     ],
+     [
+      153.03912614800004,
+      -27.503761456226467
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8492",
+    "structure_name": "Juliette Street",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.7,
+    "on_roads": "SOUTH-EAST ARTERIAL ROAD (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.504089,
+    "longitude": 153.039063,
+    "label": "5.7m",
+    "objectid": 553
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 559,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9450498530001,
+      -27.575144923225164
+     ],
+     [
+      152.94509938200008,
+      -27.57545450322513
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42493",
+    "structure_name": "Centenary Hwy Sb Over Ipswich Mwy Eb On-Ramp (C303)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.5753,
+    "longitude": 152.945075,
+    "label": "5.8m",
+    "objectid": 559
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 560,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.91687132200002,
+      -27.605859573224578
+     ],
+     [
+      152.9166161170001,
+      -27.605988293224538
+     ],
+     [
+      152.9162697910001,
+      -27.606136465224562
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42932",
+    "structure_name": "Ipswich/Logan Interchange (Bridge 6)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.606006,
+    "longitude": 152.91657400000003,
+    "label": "5.9m",
+    "objectid": 560
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 561,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9452337030001,
+      -27.576378496225114
+     ],
+     [
+      152.94532643000002,
+      -27.576943911225094
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42494",
+    "structure_name": "Centenary Hwy Sb Over Ipswich Mwy (C305)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.576660999999998,
+    "longitude": 152.94528,
+    "label": "5.9m",
+    "objectid": 561
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 563,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94509089000007,
+      -27.576447201225108
+     ],
+     [
+      152.945104882,
+      -27.57670897322509
+     ],
+     [
+      152.9450912220001,
+      -27.577017085225105
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42492",
+    "structure_name": "Centenary Hwy Sb To Wb Over Ipswich Mwy (L303)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "over_roads": "CUNNINGHAM ARTERIAL ROAD (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.576732,
+    "longitude": 152.945104,
+    "label": "6.1m",
+    "objectid": 563
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 565,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.94814108100002,
+      -27.592701070224823
+     ],
+     [
+      152.94816920100004,
+      -27.59289980622484
+     ],
+     [
+      152.94819644200004,
+      -27.593005275224783
+     ],
+     [
+      152.9482499820001,
+      -27.593166289224794
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "42919",
+    "structure_name": "Garden Road Off Ramp Bridge (Br01)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757584350000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.592938,
+    "longitude": 152.948179,
+    "label": "5.9m",
+    "objectid": 565
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 570,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9417651450001,
+      -27.546866741225678
+     ],
+     [
+      152.94172735200004,
+      -27.547041327225696
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8599",
+    "structure_name": "Dandenong/Glen Ross R/About Overpass (North East Bridge)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.546954,
+    "longitude": 152.941746,
+    "label": "5.4m",
+    "objectid": 570
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 574,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9426702070001,
+      -27.62227957222426
+     ],
+     [
+      152.94272574100012,
+      -27.622490655224272
+     ],
+     [
+      152.94279302400003,
+      -27.622710397224285
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "26240",
+    "structure_name": "Julie Road Overpass (Centenary Hwy S/B)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.622495999999998,
+    "longitude": 152.942727,
+    "label": "5.4m",
+    "objectid": 574
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 578,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.03435505100003,
+      -27.44720537222758
+     ],
+     [
+      153.03399601400008,
+      -27.447147887227565
+     ],
+     [
+      153.03315282300002,
+      -27.44695278422756
+     ],
+     [
+      153.03259890100003,
+      -27.446807709227578
+     ],
+     [
+      153.032279624,
+      -27.44666310822754
+     ],
+     [
+      153.03210585800002,
+      -27.446537961227587
+     ],
+     [
+      153.03191048400004,
+      -27.446360593227556
+     ],
+     [
+      153.0317385180001,
+      -27.446136408227588
+     ],
+     [
+      153.03163588000007,
+      -27.445936532227577
+     ],
+     [
+      153.031572997,
+      -27.44567545422759
+     ],
+     [
+      153.03153844200006,
+      -27.445446123227573
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "44915",
+    "structure_name": "Br109 & Br114a - To N/B Airport Link",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "AIRPORT LINK (BOWEN HILLS - TOOMBUL)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757589676000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.446801,
+    "longitude": 153.032583,
+    "label": "5.4m",
+    "objectid": 578
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 580,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.03242392800007,
+      -27.444041320227594
+     ],
+     [
+      153.03243087700002,
+      -27.444064454227597
+     ],
+     [
+      153.03261519700004,
+      -27.44439844522764
+     ],
+     [
+      153.03284991700002,
+      -27.444784455227627
+     ],
+     [
+      153.0329910360001,
+      -27.44509945522762
+     ],
+     [
+      153.03302091600005,
+      -27.445307445227602
+     ],
+     [
+      153.0330929160001,
+      -27.445966425227546
+     ],
+     [
+      153.03317895600003,
+      -27.446251455227586
+     ],
+     [
+      153.03330207600004,
+      -27.446486445227553
+     ],
+     [
+      153.03343095600007,
+      -27.44664547522757
+     ],
+     [
+      153.03363615600006,
+      -27.446834475227554
+     ],
+     [
+      153.03388347200007,
+      -27.446984700227567
+     ],
+     [
+      153.03416482900002,
+      -27.447087395227566
+     ],
+     [
+      153.03437440900007,
+      -27.44711932622754
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "44795",
+    "structure_name": "Br 110 & Br114b - S/B Airportlink To Campbell St W/B",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.4,
+    "on_roads": "AIRPORT LINK (BOWEN HILLS - TOOMBUL)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757589587000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.445853,
+    "longitude": 153.03308099999998,
+    "label": "5.4m",
+    "objectid": 580
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 601,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.93958670000006,
+      -27.55902566422547
+     ],
+     [
+      152.9402517300001,
+      -27.55906981522547
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "67966",
+    "structure_name": "Sumners Road Overpass Eastbound",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.1,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518970000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.559048,
+    "longitude": 152.939919,
+    "label": "6.1m",
+    "objectid": 601
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 603,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.323280403,
+      -27.921695307218712
+     ],
+     [
+      153.32391702400002,
+      -27.921234498218716
+     ],
+     [
+      153.32363802400005,
+      -27.920910498218685
+     ],
+     [
+      153.324237465,
+      -27.920468866218712
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "19",
+    "structure_name": "Studio Village Pedestrian Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.921088,
+    "longitude": 153.323791,
+    "label": "5.9m",
+    "objectid": 603
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 604,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9474828550001,
+      -27.524147215226108
+     ],
+     [
+      152.94781267000008,
+      -27.524343175226093
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "15009",
+    "structure_name": "Kenmore Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 9.4,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.524245,
+    "longitude": 152.947648,
+    "label": "9.4m",
+    "objectid": 604
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 605,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.19005135400005,
+      -27.68866131522304
+     ],
+     [
+      153.19025302500006,
+      -27.688658870223037
+     ],
+     [
+      153.19044350600007,
+      -27.688638701222995
+     ],
+     [
+      153.19063398800006,
+      -27.688600605223026
+     ],
+     [
+      153.19080654200002,
+      -27.68854234022302
+     ],
+     [
+      153.1909735160001,
+      -27.688467578223026
+     ],
+     [
+      153.19113716000004,
+      -27.68837111722303
+     ],
+     [
+      153.1913274750001,
+      -27.68821841222303
+     ],
+     [
+      153.19147048600007,
+      -27.688069655223046
+     ],
+     [
+      153.19156249600007,
+      -27.687938269223018
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "24435",
+    "structure_name": "Logan M/Way Collector Pacific Mwy Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.688499,
+    "longitude": 153.190904,
+    "label": "5.9m",
+    "objectid": 605
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 606,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.41758097000002,
+      -28.114451127215112
+     ],
+     [
+      153.41750538300005,
+      -28.114656764215123
+     ],
+     [
+      153.4174658600001,
+      -28.114787645215156
+     ],
+     [
+      153.4174356540001,
+      -28.114912771215156
+     ],
+     [
+      153.4174299770001,
+      -28.114958471215143
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "79058",
+    "structure_name": "Exit 87 Overpass Northern (Br01)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.2,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.114701,
+    "longitude": 153.41749199999998,
+    "label": "6.2m",
+    "objectid": 606
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 607,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.41790280100008,
+      -28.11520472421513
+     ],
+     [
+      153.4179328470001,
+      -28.115123112215166
+     ],
+     [
+      153.41794987100002,
+      -28.11493098621517
+     ],
+     [
+      153.41795512800002,
+      -28.11481883621516
+     ],
+     [
+      153.4179523030001,
+      -28.11466833321511
+     ],
+     [
+      153.41794695600004,
+      -28.11457743121516
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "79059",
+    "structure_name": "Exit 87 Overpass Southern (Br02)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.114894,
+    "longitude": 153.417952,
+    "label": "6.0m",
+    "objectid": 607
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 609,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0215536170001,
+      -27.304041707230272
+     ],
+     [
+      153.0220930370001,
+      -27.30391062023027
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "8561",
+    "structure_name": "Wyampa Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.303976,
+    "longitude": 153.021823,
+    "label": "5.9m",
+    "objectid": 609
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 613,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.4178549400001,
+      -28.115199424215135
+     ],
+     [
+      153.41788080300012,
+      -28.115091205215116
+     ],
+     [
+      153.4178890710001,
+      -28.11493098621517
+     ],
+     [
+      153.41787765800007,
+      -28.114787509215116
+     ],
+     [
+      153.4178518320001,
+      -28.114635805215162
+     ],
+     [
+      153.41781280100008,
+      -28.114497897215166
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "79059",
+    "structure_name": "Exit 87 Overpass Southern (Br02)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.114846999999997,
+    "longitude": 153.417882,
+    "label": "6.0m",
+    "objectid": 613
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 614,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.41758097000002,
+      -28.114451127215112
+     ],
+     [
+      153.41749652900012,
+      -28.114556818215156
+     ],
+     [
+      153.41742181900008,
+      -28.114703472215155
+     ],
+     [
+      153.41733880700008,
+      -28.11485012621514
+     ],
+     [
+      153.417290384,
+      -28.114901316215157
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "79058",
+    "structure_name": "Exit 87 Overpass Northern (Br01)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.2,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518971000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -28.114676,
+    "longitude": 153.41743599999998,
+    "label": "6.2m",
+    "objectid": 614
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 626,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.95852215600007,
+      -27.511337468226348
+     ],
+     [
+      152.95816287600007,
+      -27.511183478226346
+     ],
+     [
+      152.9580181560001,
+      -27.511076468226324
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "16232",
+    "structure_name": "Jerrang Street Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 8.4,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (ELLEN GROVE - TOOWONG)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518961000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.511225,
+    "longitude": 152.95826,
+    "label": "8.4m",
+    "objectid": 626
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 628,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.05061186300009,
+      -27.32074931222997
+     ],
+     [
+      153.04982734300006,
+      -27.320618216229942
+     ],
+     [
+      153.04980634800006,
+      -27.320611569229992
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "19945",
+    "structure_name": "Barrett Street Pedestrian Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": null,
+    "over_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518962000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.320681999999998,
+    "longitude": 153.050209,
+    "label": "5.9m",
+    "objectid": 628
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 643,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.0507403590001,
+      -27.32609603522986
+     ],
+     [
+      153.0509476960001,
+      -27.325646069229872
+     ],
+     [
+      153.05142917000012,
+      -27.324857475229898
+     ],
+     [
+      153.05152882100003,
+      -27.32460593122987
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "66738",
+    "structure_name": "Deagon Deviation Northbound Exit Ramp",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "GATEWAY ARTERIAL ROAD (GATEWAY MOTORWAY - NORTH)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757591389000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.325347999999998,
+    "longitude": 153.05113,
+    "label": "5.9m",
+    "objectid": 643
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 651,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9919962670001,
+      -27.328321524229835
+     ],
+     [
+      152.99175112700004,
+      -27.328240242229842
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "34919",
+    "structure_name": "Haul Road Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.6,
+    "on_roads": "LINKFIELD CONNECTION ROAD",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518973000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.328281,
+    "longitude": 152.99187400000002,
+    "label": "5.6m",
+    "objectid": 651
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 656,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.92186910100008,
+      -27.66133839522354
+     ],
+     [
+      152.92130894100012,
+      -27.660191435223524
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "40870",
+    "structure_name": "Pedestrian Bridge Over 910",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.5,
+    "on_roads": null,
+    "over_roads": "CENTENARY MOTORWAY (YAMANTO - ELLEN GROVE)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518967000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.660764999999998,
+    "longitude": 152.921589,
+    "label": "5.5m",
+    "objectid": 656
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 657,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.22215010000002,
+      -27.7276904762223
+     ],
+     [
+      153.22198486000002,
+      -27.727487436222326
+     ],
+     [
+      153.22052398100004,
+      -27.725909466222326
+     ],
+     [
+      153.21978994100004,
+      -27.72521448622234
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23101",
+    "structure_name": "Albert River (Northbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.726424,
+    "longitude": 153.221,
+    "label": "6.0m",
+    "objectid": 657
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 663,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      152.9010251100001,
+      -27.608706393224526
+     ],
+     [
+      152.90101010900003,
+      -27.608877285224494
+     ],
+     [
+      152.9007911100001,
+      -27.608841393224527
+     ],
+     [
+      152.90056280700003,
+      -27.608786743224485
+     ],
+     [
+      152.9005050720001,
+      -27.60891989022453
+     ],
+     [
+      152.9004253160001,
+      -27.609076830224527
+     ],
+     [
+      152.900353278,
+      -27.609242774224487
+     ],
+     [
+      152.90033912800004,
+      -27.609435733224487
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "44857",
+    "structure_name": "Goodna Station Pedestrian Bridge (Br110)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6.5,
+    "on_roads": null,
+    "over_roads": "CUNNINGHAM HIGHWAY (IPSWICH MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518968000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.608818,
+    "longitude": 152.90054899999998,
+    "label": "6.5m",
+    "objectid": 663
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 666,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.31551402500008,
+      -27.89001003121929
+     ],
+     [
+      153.31407498900012,
+      -27.890274496219266
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23897",
+    "structure_name": "Oxenford Pedestrian Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 6,
+    "on_roads": null,
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.890142,
+    "longitude": 153.31479499999998,
+    "label": "6.0m",
+    "objectid": 666
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 667,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.2061923860001,
+      -27.709033851222642
+     ],
+     [
+      153.20531204500003,
+      -27.7094636692226
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23285",
+    "structure_name": "Logan Street Pedestrian Overpass",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.8,
+    "on_roads": null,
+    "over_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518963000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.709249,
+    "longitude": 153.20575200000002,
+    "label": "5.8m",
+    "objectid": 667
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 671,
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      153.220125821,
+      -27.725032506222362
+     ],
+     [
+      153.22075402100006,
+      -27.725670426222326
+     ],
+     [
+      153.2214931000001,
+      -27.726490506222287
+     ],
+     [
+      153.22237402000007,
+      -27.727517496222283
+     ]
+    ]
+   },
+   "properties": {
+    "structure_id": "23099",
+    "structure_name": "Albert River (Southbound)",
+    "structure_type": "Bridge",
+    "vertical_clearance_m": 5.9,
+    "on_roads": "PACIFIC HIGHWAY (PACIFIC MOTORWAY)",
+    "over_roads": null,
+    "structure_manager": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "record_source": "DEPARTMENT OF TRANSPORT AND MAIN ROADS",
+    "vertical_clearance_date": 1757518972000,
+    "tmr_pub_date": 1758499200000,
+    "latitude": -27.72625,
+    "longitude": 153.22127700000001,
+    "label": "5.9m",
+    "objectid": 671
+   }
+  }
+ ]
+}
