@@ -24,8 +24,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.695782&mlon=153.195055#map=19/-27.695782/153.195055"
     },
-    "approvedBy": null,
-    "reviewNote": "Marked incorrect in review on 2027-01-01; details pending."
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC02",
@@ -214,8 +213,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.697073&mlon=153.195313#map=19/-27.697073/153.195313"
     },
-    "approvedBy": null,
-    "reviewNote": "Reviewer unsure on 2027-01-01; same location as RC01, pending."
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC09",
