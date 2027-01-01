@@ -7,8 +7,11 @@ export const runtime = "nodejs";
 
 let valhalla: ValhallaProvider | undefined;
 
+const limit = Number(process.env.API_RATE_LIMIT_PER_MINUTE);
+
 export const POST = createCheckHandler({
   getPool,
+  ...(Number.isFinite(limit) && limit > 0 ? { rateLimitPerMinute: limit } : {}),
   providers: {
     get valhalla() {
       const url = process.env.VALHALLA_URL;

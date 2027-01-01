@@ -49,6 +49,8 @@ jobs:
       - run: pnpm test:coverage
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium
+      # Saved real samples only; no live service is called.
+      - run: pnpm db:seed-samples
       - run: pnpm test:e2e
       - uses: actions/upload-artifact@v7
         if: failure()
