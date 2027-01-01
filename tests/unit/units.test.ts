@@ -73,3 +73,14 @@ describe("metresToMm", () => {
     },
   );
 });
+
+describe("parser edge cases", () => {
+  it("rejects numbers too large to be exact", () => {
+    expect(parseOsmHeight("99999999999999999").kind).toBe("invalid");
+    expect(parseOsmWeight("99999999999999999 kg").kind).toBe("invalid");
+  });
+
+  it("rejects a kg value that is not a plain decimal", () => {
+    expect(parseOsmWeight("1e3 kg").kind).toBe("invalid");
+  });
+});

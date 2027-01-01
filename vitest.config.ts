@@ -11,6 +11,13 @@ try {
 export default defineConfig({
   resolve: { alias: { "@": path.resolve(import.meta.dirname, "src") } },
   test: {
+    coverage: {
+      provider: "v8",
+      include: ["src/domain/**/*.ts"],
+      reporter: ["text", "json-summary"],
+      // Plan Phase 3: at least 95 % branch coverage for the pure rules.
+      thresholds: { branches: 95 },
+    },
     projects: [
       {
         extends: true,

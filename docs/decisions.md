@@ -2,6 +2,50 @@
 
 Each entry gives the decision, the reason and where the evidence is. Newest first.
 
+## 2027-01-01: Phase 3 (rule engine)
+
+### D13. OpenStreetMap values can make a result worse, never better
+
+_Approved by the project owner on 2027-01-01._
+
+- Each height finding starts from the official status. A structure with no official record, or
+  with no usable official value, starts at `no_data`.
+- OSM values are then applied, and the worst status wins.
+- So OSM can turn `no_known_conflict` into `review` or `conflict`, or `no_data` into `conflict`. It
+  can never clear a structure on its own. Example: Darra Rail has no official value and OSM says
+  9.1 m; the finding stays `no_data` (RC07).
+- **Why:** OSM is volunteer data. Plan §6.2 asks for the more restrictive value, and plan §4.1
+  says "when in doubt, `review` or `no_data`".
+
+### D14. How records become findings
+
+- Lines of one `structure_id` within 100 m along the route are one pass of one structure. They
+  are merged, keeping every source and the most restrictive value.
+- The worst relation wins: if any line is `ambiguous`, the structure is at least `review`.
+- OSM limits and OSM bridges attach to an official structure when the stretch of route they cover
+  is within 30 m of it; otherwise they are findings of their own.
+- A structure the route only passes over or beside becomes one `excluded` entry with its reason.
+- The route is split into equal segments of at most 500 m. Each segment takes the worst status of
+  its findings; a segment with none is `no_known_conflict`.
+- Finding ids are the position plus the lowest record id, so they stay the same for any vehicle
+  size.
+
+### D15. Measured result proportions (vehicle 4.3 m, saved real routes)
+
+- Main route (Southport – Port of Brisbane, 85.8 km, truck profile): 35 height findings. Of these,
+  0 are `conflict`, 2 `review` (both because the relation is ambiguous), 5 `no_data` (the 5 OSM
+  bridges with no official record) and 28 `no_known_conflict`. 14 structures are excluded because
+  the route passes over or beside them. No weight limit applies to this route.
+- 2 `review` out of 35 findings (6 %) is acceptable. Helensvale Road (RC11) misses the 4 m deck
+  tolerance by 0.4 m. Oxenford has 2 of its 4 lines 10.5 m from the route. Both stay visible.
+
+### D16. ESLint 10 with peer warnings
+
+- `eslint-config-next` 16.5.3 brings plugins (`import`, `jsx-a11y`, `react`) that do not yet list
+  ESLint 10 as a peer.
+- ESLint 9 satisfies them but is no longer supported upstream, so ESLint 10.17.0 stays.
+- Lint and the `src/domain/` boundary tests pass with it.
+
 ## 2027-01-01: Phase 2 (data loading)
 
 ### D10. One ingest run loads every source together, or nothing

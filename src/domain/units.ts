@@ -31,11 +31,9 @@ export function parseOsmHeight(raw: string): HeightLimit {
   if (text === "default" || text === "below_default")
     return { kind: "unknown", reason: `value is '${text}'` };
 
-  let mm: number | null = null;
   const metric = /^(.+?)\s*m?$/.exec(text);
-  if (metric?.[1] && DECIMAL.test(metric[1])) {
-    mm = decimalToThousandths(metric[1]);
-  } else {
+  let mm = metric?.[1] ? decimalToThousandths(metric[1]) : null;
+  if (mm === null) {
     const imperial = FEET_INCHES.exec(text);
     if (imperial) {
       // 1 inch = 25.4 mm exactly; work in tenths of a millimetre to stay in integers.
@@ -53,14 +51,14 @@ export function parseOsmWeight(raw: string): WeightLimit {
   if (text === "") return { kind: "invalid", reason: "empty value" };
   if (text === "none") return { kind: "none" };
 
-  let kg: number | null = null;
-  const tonnes = /^(\S+?)\s*t?$/.exec(text);
   const kilograms = /^(\S+?)\s*kg$/.exec(text);
-  if (kilograms?.[1] && DECIMAL.test(kilograms[1])) {
+  const tonnes = /^(\S+?)\s*t?$/.exec(text);
+  let kg: number | null;
+  if (kilograms?.[1]) {
     const thousandths = decimalToThousandths(kilograms[1]);
     kg = thousandths === null ? null : Math.floor(thousandths / 1000);
-  } else if (tonnes?.[1] && DECIMAL.test(tonnes[1])) {
-    kg = decimalToThousandths(tonnes[1]); // t -> kg is also x1000
+  } else {
+    kg = tonnes?.[1] ? decimalToThousandths(tonnes[1]) : null; // t -> kg is also x1000
   }
   if (kg === null) return { kind: "invalid", reason: `unrecognised weight '${text}'` };
   if (kg <= 0) return { kind: "invalid", reason: `weight must be positive, got '${text}'` };
@@ -72,3 +70,6 @@ export function metresToMm(value: number | null): number | null {
   if (value === null || !Number.isFinite(value) || value <= 0) return null;
   return decimalToThousandths(String(value));
 }
+
+// Vehicle mass in tonnes -> integer kg, with the same rules as metresToMm.
+export const tonnesToKg = (value: number | null): number | null => metresToMm(value);
