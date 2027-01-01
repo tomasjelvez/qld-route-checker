@@ -1,0 +1,9 @@
+# Private planning notes (never commit)
+plan-qld-route-checker.md
+
+# Dependencies and local env
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
