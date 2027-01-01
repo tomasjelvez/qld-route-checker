@@ -275,7 +275,12 @@ export function findUnrecordedBridges(
     const names = [
       ...new Set(
         g.map(
-          (h) => h.way.tags.name ?? h.way.tags.ref ?? h.way.tags.highway ?? `railway ${h.way.tags.railway}`,
+          (h) =>
+            h.way.tags.name ??
+            h.way.tags.ref ??
+            (h.way.tags.highway
+              ? `Unnamed ${h.way.tags.highway.replace(/_/g, " ")} bridge`
+              : "Unnamed railway bridge"),
         ),
       ),
     ].sort();

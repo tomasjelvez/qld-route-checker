@@ -104,7 +104,7 @@ describe("unrecorded bridge details", () => {
       [],
     );
     expect(found[0]!.osmWays).toEqual([7, 8, 9]);
-    expect(found[0]!.names).toEqual(["M1", "footway", "railway rail"]);
+    expect(found[0]!.names).toEqual(["M1", "Unnamed footway bridge", "Unnamed railway bridge"]);
   });
 });
 
