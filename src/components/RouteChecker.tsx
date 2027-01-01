@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useId, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { CheckResponse } from "@/api/schema.ts";
 import { NO_KNOWN_CONFLICT_TEXT } from "@/domain/wording.ts";
 import {
@@ -120,6 +120,22 @@ export function RouteChecker({
   const [error, setError] = useState<ApiError | null>(initialError);
   const [loading, setLoading] = useState(false);
   const [selectedId, setSelectedId] = useState<string | null>(firstToShow(initialResult));
+  // The map only moves to a finding when the user picks one, so a new result always shows the whole route.
+  const [focusId, setFocusId] = useState<string | null>(null);
+  const [checks, setChecks] = useState(0);
+  const resultsHeading = useRef<HTMLHeadingElement>(null);
+
+  function selectFinding(id: string) {
+    setSelectedId(id);
+    setFocusId(id);
+  }
+
+  // After each check, move keyboard focus and the view to the result.
+  useEffect(() => {
+    if (checks === 0 || loading) return;
+    resultsHeading.current?.focus({ preventScroll: true });
+    resultsHeading.current?.scrollIntoView({ block: "start", behavior: "smooth" });
+  }, [checks, loading]);
 
   const selected = useMemo(
     () => [...(result?.findings ?? []), ...(result?.excluded ?? [])].find((f) => f.id === selectedId) ?? null,
@@ -157,6 +173,7 @@ export function RouteChecker({
   function show(body: CheckResponse) {
     setResult(body);
     setSelectedId(firstToShow(body));
+    setFocusId(null);
   }
 
   async function check() {
@@ -173,6 +190,7 @@ export function RouteChecker({
         if (!truck.ok) return setError(truck.error);
         setCompare({ car: car.body, truck: truck.body });
         show(car.body);
+        setChecks((n) => n + 1);
         return;
       }
       setCompare(null);
@@ -190,8 +208,10 @@ export function RouteChecker({
         route = { type: "geojson", geometry: { type: "LineString", coordinates: upload.coordinates } };
       }
       const out = await post(route);
-      if (out.ok) show(out.body);
-      else setError(out.error);
+      if (out.ok) {
+        show(out.body);
+        setChecks((n) => n + 1);
+      } else setError(out.error);
     } finally {
       setLoading(false);
     }
@@ -287,8 +307,9 @@ export function RouteChecker({
             compare={compare}
             onShowCompare={(which) => compare && show(compare[which])}
             selected={selected}
-            onSelect={setSelectedId}
+            onSelect={selectFinding}
             headingId={`${ids}-results`}
+            headingRef={resultsHeading}
           />
         )}
 
@@ -432,7 +453,13 @@ export function RouteChecker({
       <MapBoundary>
         <MapView
           result={result}
+          otherRoute={
+            compare && result
+              ? (result === compare.car ? compare.truck : compare.car).route.geometry.coordinates
+              : null
+          }
           selectedId={selectedId}
+          focusId={focusId}
           onSelect={setSelectedId}
           picking={mode === "points" ? picking : null}
           onPick={onPick}
@@ -451,6 +478,7 @@ function Results({
   selected,
   onSelect,
   headingId,
+  headingRef,
 }: {
   result: CheckResponse;
   compare: { car: CheckResponse; truck: CheckResponse } | null;
@@ -458,7 +486,28 @@ function Results({
   selected: FindingView | ExcludedView | null;
   onSelect: (id: string) => void;
   headingId: string;
+  headingRef: React.RefObject<HTMLHeadingElement | null>;
 }) {
+  const attention = result.findings.filter((f) => f.status !== "no_known_conflict");
+  const clear = result.findings.filter((f) => f.status === "no_known_conflict");
+  const [clearOpen, setClearOpen] = useState(false);
+  const selectedIsClear = clear.some((f) => f.id === selected?.id);
+  const item = (f: FindingView) => (
+    <li key={f.id}>
+      <button
+        type="button"
+        className={`finding${selected?.id === f.id ? " finding-selected" : ""}`}
+        aria-current={selected?.id === f.id ? "true" : undefined}
+        onClick={() => onSelect(f.id)}
+      >
+        <StatusBadge status={f.status} />
+        <span className="finding-name">{f.structureName ?? "Unnamed structure"}</span>
+        <span className="finding-headline">{findingHeadline(f)}</span>
+        <span className="hint">{distanceText(f.distanceAlongRouteM)}</span>
+      </button>
+      {selected?.id === f.id && <Evidence item={selected} />}
+    </li>
+  );
   const r = result.route;
   const routeSource =
     r.provider === "saved"
@@ -468,7 +517,9 @@ function Results({
         : `Routed by Valhalla (${r.profile} profile)${r.cached ? ", from cache" : ""}`;
   return (
     <section className="results" aria-labelledby={headingId}>
-      <h2 id={headingId}>Result</h2>
+      <h2 id={headingId} ref={headingRef} tabIndex={-1}>
+        Result
+      </h2>
       <div className="summary">
         <StatusBadge status={result.overallStatus} large />
         <p className="summary-meaning">
@@ -502,6 +553,9 @@ function Results({
               <span className="hint">{(compare[which].route.distanceM / 1000).toFixed(1)} km</span>
             </button>
           ))}
+          <p className="hint compare-note">
+            Both routes are drawn on the map: the selected one in colour, the other as a dashed grey line.
+          </p>
         </div>
       )}
 
@@ -509,24 +563,25 @@ function Results({
       {result.findings.length === 0 ? (
         <p className="empty">No structures or limits were found near this route in the data we loaded.</p>
       ) : (
-        <ol className="findings">
-          {result.findings.map((f) => (
-            <li key={f.id}>
-              <button
-                type="button"
-                className={`finding${selected?.id === f.id ? " finding-selected" : ""}`}
-                aria-current={selected?.id === f.id ? "true" : undefined}
-                onClick={() => onSelect(f.id)}
-              >
-                <StatusBadge status={f.status} />
-                <span className="finding-name">{f.structureName ?? "Unnamed structure"}</span>
-                <span className="finding-headline">{findingHeadline(f)}</span>
-                <span className="hint">{distanceText(f.distanceAlongRouteM)}</span>
-              </button>
-              {selected?.id === f.id && <Evidence item={selected} />}
-            </li>
-          ))}
-        </ol>
+        <>
+          {attention.length > 0 ? (
+            <ol className="findings">{attention.map(item)}</ol>
+          ) : (
+            <p className="empty">No finding needs attention. {NO_KNOWN_CONFLICT_TEXT}.</p>
+          )}
+          {clear.length > 0 && (
+            <details
+              className="nkc-group"
+              open={clearOpen || selectedIsClear}
+              onToggle={(e) => setClearOpen(e.currentTarget.open)}
+            >
+              <summary>
+                {clear.length} {clear.length === 1 ? "structure" : "structures"} with no known conflict
+              </summary>
+              <ol className="findings findings-nested">{clear.map(item)}</ol>
+            </details>
+          )}
+        </>
       )}
 
       {selected && !("status" in selected) && <Evidence item={selected} />}
@@ -550,6 +605,23 @@ function Results({
       <p className="hint attribution-inline">{result.attribution.join(" · ")}</p>
     </section>
   );
+}
+
+type SourceView = FindingView["sources"][number];
+
+// One entry per record URL: an OSM way tagged with both maxheight and maxheight:physical is one source.
+function groupSources(sources: SourceView[]) {
+  const byUrl = new Map<string, SourceView[]>();
+  for (const s of sources) byUrl.set(s.url, [...(byUrl.get(s.url) ?? []), s]);
+  return [...byUrl.values()].map((group) => ({
+    first: group[0]!,
+    values: [
+      ...new Set(group.filter((s) => s.value).map((s) => `${s.value!.value.toFixed(1)} ${s.value!.unit}`)),
+    ],
+    tags: group
+      .filter((s) => s.rawValue !== null)
+      .map((s) => `${s.recordId.split(":").slice(2).join(":") || "value"}=${s.rawValue}`),
+  }));
 }
 
 function Evidence({ item }: { item: FindingView | ExcludedView }) {
@@ -599,13 +671,13 @@ function Evidence({ item }: { item: FindingView | ExcludedView }) {
       </dl>
       <h4>Sources</h4>
       <ul className="sources">
-        {item.sources.map((s) => (
-          <li key={s.recordId}>
+        {groupSources(item.sources).map(({ first: s, tags, values }) => (
+          <li key={s.url}>
             <a href={s.url} target="_blank" rel="noreferrer">
               {s.name}
             </a>
-            {s.value ? ` — ${s.value.value.toFixed(1)} ${s.value.unit}` : " — no usable value"}
-            {s.rawValue ? ` (tagged “${s.rawValue}”)` : ""}
+            {values.length ? ` — ${values.join(" / ")}` : " — no usable value"}
+            {tags.length ? ` (tagged ${tags.join(", ")})` : ""}
             <br />
             <span className="hint">
               Record date: {formatDate(s.recordDate)} · Downloaded: {formatDate(s.fetchedAt)} · {s.licence}

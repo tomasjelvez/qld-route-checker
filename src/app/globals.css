@@ -99,6 +99,20 @@ select {
   color: var(--muted);
 }
 
+.prose {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1rem 1rem calc(var(--footer-h) + 3rem);
+}
+
+.prose li {
+  margin: 0.25rem 0;
+}
+
+.site-footer a {
+  color: inherit;
+}
+
 .app {
   display: grid;
   grid-template-columns: minmax(340px, 440px) 1fr;
@@ -364,6 +378,26 @@ a {
 
 .compare-title {
   font-weight: 600;
+}
+
+.findings-nested {
+  margin-top: 0.5rem;
+}
+
+.nkc-group {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.nkc-group > summary {
+  cursor: pointer;
+  color: var(--nkc);
+  font-weight: 600;
+}
+
+.compare-note {
+  grid-column: 1 / -1;
+  margin: 0;
 }
 
 .findings {
