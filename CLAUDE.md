@@ -88,7 +88,7 @@ pnpm ingest           # download and load TMR + OSM data as new snapshots (live 
 pnpm dev
 pnpm lint && pnpm format:check && pnpm typecheck
 pnpm test             # unit + integration (needs the database)
-pnpm build && CI=1 pnpm test:e2e
+pnpm db:seed-samples && pnpm build && CI=1 pnpm test:e2e
 ```
 
 ## Working rules

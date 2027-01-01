@@ -5,7 +5,7 @@ shows what could be checked, what could not, and the source.
 
 > **Demo only. Not for real navigation. Always follow road signs, permits and NHVR requirements.**
 
-**Status:** project foundation. The route checker itself is not built yet.
+**Status:** working demo, not deployed yet. It opens with a real scenario already checked.
 
 ## Limitations
 
@@ -33,6 +33,7 @@ cp .env.example .env
 pnpm db:up                 # starts PostGIS on localhost:54329
 pnpm db:migrate
 pnpm ingest                # downloads TMR and OpenStreetMap data for the demo area (about 20 s)
+                           # (or `pnpm db:seed-samples` to load the saved samples without internet)
 pnpm dev                   # http://localhost:3000
 ```
 
@@ -107,7 +108,8 @@ pnpm typecheck
 pnpm test                  # unit + integration; needs the database from `pnpm db:up`
 pnpm build
 pnpm exec playwright install chromium
-CI=1 pnpm test:e2e         # runs against the production build
+pnpm db:seed-samples       # e2e tests expect the saved samples in the database
+CI=1 pnpm test:e2e         # runs against the production build; Valhalla is deliberately unreachable
 ```
 
 ## Data and attribution

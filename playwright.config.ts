@@ -13,7 +13,12 @@ export default defineConfig({
     // CI runs `pnpm build` first and tests the production server.
     command: process.env.CI ? `pnpm start --port ${port}` : `pnpm dev --port ${port}`,
     url: `http://localhost:${port}`,
-    reuseExistingServer: !process.env.CI,
+    reuseExistingServer: false,
     timeout: 120_000,
+    env: {
+      // Nothing listens here: e2e tests never call the public Valhalla server, and "routing down" is testable.
+      VALHALLA_URL: "http://127.0.0.1:9/route",
+      API_RATE_LIMIT_PER_MINUTE: "1000",
+    },
   },
 });

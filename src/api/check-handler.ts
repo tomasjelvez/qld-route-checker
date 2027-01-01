@@ -7,7 +7,13 @@ import { CheckError } from "../matching/errors.ts";
 import { findScenario } from "../routing/scenarios.ts";
 import { RoutingError, type LonLat, type Profile, type RouteProvider } from "../routing/types.ts";
 import { clientKeyFrom, hitRateLimit } from "./rate-limit.ts";
-import { checkRequestSchema, MAX_BODY_BYTES, type ApiErrorCode, type CheckResponse } from "./schema.ts";
+import {
+  checkRequestSchema,
+  MAX_BODY_BYTES,
+  type ApiErrorCode,
+  type CheckRequest,
+  type CheckResponse,
+} from "./schema.ts";
 
 export type CheckHandlerDeps = {
   getPool: () => pg.Pool;
@@ -105,6 +111,76 @@ function toResponse(route: ResolvedRoute, result: CheckResult): CheckResponse {
   };
 }
 
+export type CheckOutcome =
+  { ok: true; body: CheckResponse } | { ok: false; code: ApiErrorCode; message: string };
+
+const DATA_UNAVAILABLE_MESSAGE =
+  "The reference data is not available right now, so the route cannot be checked.";
+
+// Resolves the route and checks it. Shared by the API handler and the page's first render.
+export async function runCheck(
+  pool: pg.Pool,
+  providers: { valhalla: RouteProvider },
+  request: CheckRequest,
+  log: (message: string, error?: unknown) => void = (m, e) => console.error(m, e),
+): Promise<CheckOutcome> {
+  const { route: r, vehicle } = request;
+  try {
+    let route: ResolvedRoute;
+    if (r.type === "scenario") {
+      const s = findScenario(r.id);
+      if (!s) return { ok: false, code: "INVALID_INPUT", message: `Unknown scenario '${r.id}'.` };
+      route = {
+        coordinates: s.coordinates,
+        provider: "saved",
+        profile: s.profile,
+        cached: false,
+        savedAt: s.savedAt,
+        scenarioId: s.id,
+      };
+    } else if (r.type === "geojson") {
+      route = {
+        coordinates: r.geometry.coordinates,
+        provider: "geojson",
+        profile: null,
+        cached: false,
+        savedAt: null,
+        scenarioId: null,
+      };
+    } else {
+      if (!inArea(r.origin) || !inArea(r.destination)) {
+        return {
+          ok: false,
+          code: "OUT_OF_AREA",
+          message: "Origin and destination must be inside the area with loaded data.",
+        };
+      }
+      const p = await providers.valhalla.route({
+        origin: r.origin,
+        destination: r.destination,
+        profile: r.profile,
+        vehicle,
+      });
+      route = {
+        coordinates: p.coordinates,
+        provider: "valhalla",
+        profile: r.profile,
+        cached: p.cached,
+        savedAt: null,
+        scenarioId: null,
+      };
+    }
+    const result = await checkRoute(pool, { coordinates: route.coordinates, vehicle });
+    return { ok: true, body: toResponse(route, result) };
+  } catch (err) {
+    if (err instanceof RoutingError || err instanceof CheckError)
+      return { ok: false, code: err.code, message: err.message };
+    // Anything else (database errors included) must never look like a clean route.
+    log("check: unexpected error", err);
+    return { ok: false, code: "DATA_UNAVAILABLE", message: DATA_UNAVAILABLE_MESSAGE };
+  }
+}
+
 export function createCheckHandler(deps: CheckHandlerDeps) {
   const { getPool, providers, rateLimitPerMinute = 30, log = (m, e) => console.error(m, e) } = deps;
 
@@ -117,10 +193,7 @@ export function createCheckHandler(deps: CheckHandlerDeps) {
       }
     } catch (err) {
       log("check: database unavailable", err);
-      return errorResponse(
-        "DATA_UNAVAILABLE",
-        "The reference data is not available right now, so the route cannot be checked.",
-      );
+      return errorResponse("DATA_UNAVAILABLE", DATA_UNAVAILABLE_MESSAGE);
     }
 
     const text = await readBody(request);
@@ -137,63 +210,9 @@ export function createCheckHandler(deps: CheckHandlerDeps) {
       const where = issue.path.join(".");
       return errorResponse("INVALID_INPUT", `${where ? `${where}: ` : ""}${issue.message}`);
     }
-    const { route: r, vehicle } = parsed.data;
-
-    try {
-      let route: ResolvedRoute;
-      if (r.type === "scenario") {
-        const s = findScenario(r.id);
-        if (!s) return errorResponse("INVALID_INPUT", `Unknown scenario '${r.id}'.`);
-        route = {
-          coordinates: s.coordinates,
-          provider: "saved",
-          profile: s.profile,
-          cached: false,
-          savedAt: s.savedAt,
-          scenarioId: s.id,
-        };
-      } else if (r.type === "geojson") {
-        route = {
-          coordinates: r.geometry.coordinates,
-          provider: "geojson",
-          profile: null,
-          cached: false,
-          savedAt: null,
-          scenarioId: null,
-        };
-      } else {
-        if (!inArea(r.origin) || !inArea(r.destination)) {
-          return errorResponse(
-            "OUT_OF_AREA",
-            "Origin and destination must be inside the area with loaded data.",
-          );
-        }
-        const p = await providers.valhalla.route({
-          origin: r.origin,
-          destination: r.destination,
-          profile: r.profile,
-          vehicle,
-        });
-        route = {
-          coordinates: p.coordinates,
-          provider: "valhalla",
-          profile: r.profile,
-          cached: p.cached,
-          savedAt: null,
-          scenarioId: null,
-        };
-      }
-      const result = await checkRoute(pool, { coordinates: route.coordinates, vehicle });
-      return Response.json(toResponse(route, result), { headers: { "Cache-Control": "no-store" } });
-    } catch (err) {
-      if (err instanceof RoutingError || err instanceof CheckError)
-        return errorResponse(err.code, err.message);
-      // Anything else (database errors included) must never look like a clean route.
-      log("check: unexpected error", err);
-      return errorResponse(
-        "DATA_UNAVAILABLE",
-        "The reference data is not available right now, so the route cannot be checked.",
-      );
-    }
+    const outcome = await runCheck(pool, providers, parsed.data, log);
+    return outcome.ok
+      ? Response.json(outcome.body, { headers: { "Cache-Control": "no-store" } })
+      : errorResponse(outcome.code, outcome.message);
   };
 }

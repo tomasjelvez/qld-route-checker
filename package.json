@@ -26,9 +26,11 @@
     "ingest": "node --env-file-if-exists=.env src/ingest/cli.ts",
     "test:coverage": "vitest run --project unit --coverage",
     "scenarios:build": "node scripts/build-scenarios.ts",
-    "test:valhalla-live": "node --env-file-if-exists=.env scripts/valhalla-live.ts"
+    "test:valhalla-live": "node --env-file-if-exists=.env scripts/valhalla-live.ts",
+    "db:seed-samples": "node --env-file-if-exists=.env scripts/seed-from-samples.ts"
   },
   "dependencies": {
+    "maplibre-gl": "5.24.2",
     "next": "16.5.3",
     "pg": "8.23.1",
     "react": "19.1.10",
@@ -36,7 +38,9 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.66.1",
+    "@types/geojson": "7946.0.16",
     "@types/node": "26.6.12",
     "@types/pg": "8.23.1",
     "@types/react": "19.3.4",

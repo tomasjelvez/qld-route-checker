@@ -2,6 +2,33 @@
 
 Each entry gives the decision, the reason and where the evidence is. Newest first.
 
+## 2027-01-01: Phase 5 (interface)
+
+### D20. What the first screen shows
+
+- The server checks the "Logan River bridges: car route" scenario before the page is sent, so the
+  first screen already has a result.
+- Results come before the form, and the first finding's evidence is open. Among the most severe
+  findings, the first one opened is one backed by an official record.
+- A comparison option checks the same Logan River trip with the car and truck profiles, and the
+  user can switch which one the map shows.
+
+### D21. How statuses and structures are presented
+
+- Each status always has text, an icon and a colour: Conflict ✕, Needs review !, No data ?, No
+  known conflict ○. No checkmark is used, so a result never looks "approved".
+- Finding headlines are plain sentences, e.g. "Does not fit: 3.6 m clearance, vehicle 4.3 m", and
+  never show internal status names.
+- OSM bridges with no name are called "Unnamed cycleway bridge" and so on, not by their raw tag.
+- The demo notice is sticky at the top. The data and map attribution is fixed at the bottom.
+
+### D22. End-to-end tests run offline except for map tiles
+
+- CI loads the saved samples into PostgreSQL (`pnpm db:seed-samples`).
+- The app is started with `VALHALLA_URL` pointing to a closed port. So the public Valhalla server
+  is never called, and the "routing down" state is tested for real.
+- OpenFreeMap tiles are still loaded over the internet.
+
 ## 2027-01-01: Phase 4 (routing and API)
 
 ### D17. Routes come from providers; the check never knows which
