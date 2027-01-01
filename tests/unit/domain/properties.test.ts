@@ -29,7 +29,9 @@ describe("properties", () => {
       const reviewMarginMm = Math.floor(rand() * 500);
       const a = heightStatus({ clearanceMm, vehicleHeightMm: h1, relation, reviewMarginMm }).status;
       const b = heightStatus({ clearanceMm, vehicleHeightMm: h2, relation, reviewMarginMm }).status;
-      expect(rank(b), JSON.stringify({ clearanceMm, relation, h1, h2, reviewMarginMm })).toBeLessThanOrEqual(rank(a));
+      expect(rank(b), JSON.stringify({ clearanceMm, relation, h1, h2, reviewMarginMm })).toBeLessThanOrEqual(
+        rank(a),
+      );
     }
   });
 
@@ -44,9 +46,16 @@ describe("properties", () => {
         [cx, cy],
         [cx + Math.cos(angle) * len, cy + Math.sin(angle) * len],
       ];
-      const route: XY[] = Array.from({ length: 2 + Math.floor(rand() * 6) }, () => [rand() * 500, rand() * 500]);
-      const forward = relate(structure, route, []).map((r) => r.relation).sort();
-      const backward = relate(structure, [...route].reverse(), []).map((r) => r.relation).sort();
+      const route: XY[] = Array.from({ length: 2 + Math.floor(rand() * 6) }, () => [
+        rand() * 500,
+        rand() * 500,
+      ]);
+      const forward = relate(structure, route, [])
+        .map((r) => r.relation)
+        .sort();
+      const backward = relate(structure, [...route].reverse(), [])
+        .map((r) => r.relation)
+        .sort();
       expect(backward, JSON.stringify({ structure, route })).toEqual(forward);
     }
   });

@@ -28,7 +28,12 @@ describe("relate (decision D1)", () => {
       [-200, 1],
       [260, 1],
     ];
-    const osm = [way(11, { highway: "motorway", bridge: "yes", layer: "1" }, [[0, 0.5], [60, 0.5]])];
+    const osm = [
+      way(11, { highway: "motorway", bridge: "yes", layer: "1" }, [
+        [0, 0.5],
+        [60, 0.5],
+      ]),
+    ];
     const [r] = relate(synthetic_deck, route, osm);
     expect(r).toMatchObject({ relation: "over", osmEvidence: [11] });
     expect(r!.reason).toMatch(/bridge deck/);
@@ -39,7 +44,12 @@ describe("relate (decision D1)", () => {
       [-200, 1],
       [260, 1],
     ];
-    const osm = [way(12, { highway: "busway", tunnel: "yes", layer: "-1" }, [[30, -20], [30, 20]])];
+    const osm = [
+      way(12, { highway: "busway", tunnel: "yes", layer: "-1" }, [
+        [30, -20],
+        [30, 20],
+      ]),
+    ];
     expect(relate(synthetic_deck, route, osm)[0]).toMatchObject({ relation: "over", osmEvidence: [12] });
   });
 
@@ -56,7 +66,12 @@ describe("relate (decision D1)", () => {
       [30, -200],
       [30, 200],
     ];
-    const osm = [way(13, { highway: "primary", bridge: "yes" }, [[30, -20], [30, 20]])];
+    const osm = [
+      way(13, { highway: "primary", bridge: "yes" }, [
+        [30, -20],
+        [30, 20],
+      ]),
+    ];
     expect(relate(synthetic_deck, route, osm)[0]).toMatchObject({ relation: "ambiguous", osmEvidence: [13] });
   });
 
@@ -109,9 +124,27 @@ describe("relate (decision D1)", () => {
   });
 
   it.each([
-    ["under", [[30, -200], [30, 200]]],
-    ["adjacent", [[-200, 10], [260, 10]]],
-    ["ambiguous", [[-200, 1], [260, 1]]],
+    [
+      "under",
+      [
+        [30, -200],
+        [30, 200],
+      ],
+    ],
+    [
+      "adjacent",
+      [
+        [-200, 10],
+        [260, 10],
+      ],
+    ],
+    [
+      "ambiguous",
+      [
+        [-200, 1],
+        [260, 1],
+      ],
+    ],
   ] as [string, XY[]][])("%s does not depend on the route direction", (relation, route) => {
     expect(relate(synthetic_deck, reversed(route), []).map((r) => r.relation)).toEqual([relation]);
   });
@@ -122,7 +155,10 @@ describe("findUnrecordedBridges (decision D3)", () => {
     [0, 0],
     [1000, 0],
   ];
-  const bridge = way(1, { highway: "secondary", bridge: "yes", layer: "1" }, [[500, -20], [500, 20]]);
+  const bridge = way(1, { highway: "secondary", bridge: "yes", layer: "1" }, [
+    [500, -20],
+    [500, 20],
+  ]);
 
   it("reports an OSM bridge over the route with no official line nearby", () => {
     const found = findUnrecordedBridges(route, [bridge], []);
@@ -132,21 +168,41 @@ describe("findUnrecordedBridges (decision D3)", () => {
   });
 
   it("skips it when an official structure line is within 30 m", () => {
-    expect(findUnrecordedBridges(route, [bridge], [[[510, -15], [510, 15]]])).toEqual([]);
+    expect(
+      findUnrecordedBridges(
+        route,
+        [bridge],
+        [
+          [
+            [510, -15],
+            [510, 15],
+          ],
+        ],
+      ),
+    ).toEqual([]);
   });
 
   it("ignores the deck the route itself runs on", () => {
-    const deck = way(2, { highway: "motorway", bridge: "yes" }, [[400, 1], [600, 1]]);
+    const deck = way(2, { highway: "motorway", bridge: "yes" }, [
+      [400, 1],
+      [600, 1],
+    ]);
     expect(findUnrecordedBridges(route, [deck], [])).toEqual([]);
   });
 
   it("marks it ambiguous when the route is elevated at the crossing", () => {
-    const routeDeck = way(3, { highway: "motorway", bridge: "yes", layer: "2" }, [[450, 0], [550, 0]]);
+    const routeDeck = way(3, { highway: "motorway", bridge: "yes", layer: "2" }, [
+      [450, 0],
+      [550, 0],
+    ]);
     expect(findUnrecordedBridges(route, [bridge, routeDeck], [])[0]).toMatchObject({ relation: "ambiguous" });
   });
 
   it("merges ways that cross within 40 m of each other into one structure", () => {
-    const footway = way(4, { highway: "footway", bridge: "yes" }, [[520, -20], [520, 20]]);
+    const footway = way(4, { highway: "footway", bridge: "yes" }, [
+      [520, -20],
+      [520, 20],
+    ]);
     const found = findUnrecordedBridges(route, [bridge, footway], []);
     expect(found).toHaveLength(1);
     expect(found[0]!.osmWays).toEqual([1, 4]);
