@@ -119,6 +119,14 @@ select {
   background: var(--surface);
 }
 
+.map-unavailable {
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--muted);
+}
+
 .map-loading {
   display: grid;
   place-items: center;

@@ -2,9 +2,10 @@
 
 import maplibregl, { type GeoJSONSource, type LngLatLike } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { CheckResponse } from "@/api/schema.ts";
 import { DEMO_AREA } from "@/domain/area.ts";
+import { MapUnavailable } from "./MapBoundary.tsx";
 
 export type LonLat = [number, number];
 
@@ -40,6 +41,16 @@ type Props = {
   origin: LonLat | null;
   destination: LonLat | null;
 };
+
+// MapLibre needs WebGL; without it the constructor throws.
+function webglAvailable(): boolean {
+  try {
+    const canvas = document.createElement("canvas");
+    return Boolean(canvas.getContext("webgl2") ?? canvas.getContext("webgl"));
+  } catch {
+    return false;
+  }
+}
 
 const empty: GeoJSON.FeatureCollection = { type: "FeatureCollection", features: [] };
 
@@ -92,6 +103,7 @@ export default function MapView({
   origin,
   destination,
 }: Props) {
+  const [hasWebgl] = useState(webglAvailable);
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<maplibregl.Map | null>(null);
   const ready = useRef(false);
@@ -103,7 +115,7 @@ export default function MapView({
   const fittedRoute = useRef<string | null>(null);
 
   useEffect(() => {
-    if (!container.current) return;
+    if (!container.current || !hasWebgl) return;
     const m = new maplibregl.Map({
       container: container.current,
       style: STYLE_URL,
@@ -178,7 +190,7 @@ export default function MapView({
       m.remove();
       map.current = null;
     };
-  }, []);
+  }, [hasWebgl]);
 
   // Route segments: only when the result changes (they are the heaviest layer).
   useEffect(() => {
@@ -241,6 +253,8 @@ export default function MapView({
   useEffect(() => {
     if (map.current) map.current.getCanvas().style.cursor = picking ? "crosshair" : "";
   }, [picking]);
+
+  if (!hasWebgl) return <MapUnavailable reason="WebGL is not available" />;
 
   return (
     <div

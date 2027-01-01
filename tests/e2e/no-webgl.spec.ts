@@ -3,11 +3,11 @@ import { expect, test } from "@playwright/test";
 // Regression: without WebGL, MapLibre threw during start-up and the whole page failed to load.
 test("without WebGL the results still work and the map explains it is unavailable", async ({ page }) => {
   await page.addInitScript(() => {
-    const original = HTMLCanvasElement.prototype.getContext;
-    // @ts-expect-error -- narrowing the overloads is not useful for this stub
-    HTMLCanvasElement.prototype.getContext = function (type: string, ...rest: unknown[]) {
-      if (/webgl/i.test(String(type))) return null;
-      // @ts-expect-error -- pass through to the real implementation
+    type GetContext = (this: HTMLCanvasElement, type: string, ...rest: unknown[]) => unknown;
+    const proto = HTMLCanvasElement.prototype as unknown as { getContext: GetContext };
+    const original = proto.getContext;
+    proto.getContext = function (type, ...rest) {
+      if (/webgl/i.test(type)) return null;
       return original.call(this, type, ...rest);
     };
   });

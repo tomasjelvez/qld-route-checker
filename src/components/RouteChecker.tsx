@@ -14,6 +14,7 @@ import {
   type FindingView,
 } from "./format.ts";
 import type { LonLat } from "./MapView.tsx";
+import { MapBoundary } from "./MapBoundary.tsx";
 import { StatusBadge } from "./StatusBadge.tsx";
 
 const MapView = dynamic(() => import("./MapView.tsx"), {
@@ -428,15 +429,17 @@ export function RouteChecker({
         <NotChecked />
       </section>
 
-      <MapView
-        result={result}
-        selectedId={selectedId}
-        onSelect={setSelectedId}
-        picking={mode === "points" ? picking : null}
-        onPick={onPick}
-        origin={mode === "points" ? origin : null}
-        destination={mode === "points" ? destination : null}
-      />
+      <MapBoundary>
+        <MapView
+          result={result}
+          selectedId={selectedId}
+          onSelect={setSelectedId}
+          picking={mode === "points" ? picking : null}
+          onPick={onPick}
+          origin={mode === "points" ? origin : null}
+          destination={mode === "points" ? destination : null}
+        />
+      </MapBoundary>
     </div>
   );
 }
