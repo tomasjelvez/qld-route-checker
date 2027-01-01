@@ -42,6 +42,9 @@ verification layer that does not depend on the routing provider.
 - The route–structure relation uses geometry plus OSM bridge, tunnel and layer evidence (decision
   D1). Street names and `on_roads` / `over_roads` never decide it.
 - The review margin (200 mm) is a configurable demo assumption, not a standard.
+- OpenStreetMap values can make a result worse, never better (decision D13). A structure without a
+  usable official value is at best `no_data`.
+- `src/domain/` must keep at least 95 % branch coverage: `pnpm test:coverage`.
 
 ## Architecture
 
