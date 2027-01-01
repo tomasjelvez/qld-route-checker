@@ -47,6 +47,57 @@ records, values that could not be used, and whether the reference structures are
 report, including every rejected record, is stored in the `ingest_run` table. If any download or
 check fails, nothing is loaded and the previous data stays active.
 
+## API
+
+`POST /api/check` checks a route and a vehicle. The route can come from two points (routed with
+Valhalla), an uploaded GeoJSON `LineString` (at most 1 MB and 20,000 points), or a saved scenario.
+
+```json
+{
+  "route": {
+    "type": "points",
+    "origin": [153.4, -28.0],
+    "destination": [153.17, -27.38],
+    "profile": "truck"
+  },
+  "vehicle": { "heightM": 4.3, "widthM": 2.5, "lengthM": 26, "massT": 60 }
+}
+```
+
+Other route forms:
+
+- `{ "type": "geojson", "geometry": { "type": "LineString", "coordinates": [[lon, lat], ...] } }`
+- `{ "type": "scenario", "id": "logan-river-car" }`, or `logan-river-truck` or `gold-coast-port-truck`.
+
+Coordinates are always `[longitude, latitude]`. The response gives:
+
+- the overall status
+- 500 m segments
+- every finding, with its reason and source
+- excluded structures, with the reason they were excluded
+- `coverage` (what was and was not checked), the disclaimer, notices and attribution
+
+The Zod schema in `src/api/schema.ts` is the contract.
+
+Saved scenarios never call the routing service, so they keep working when it is down. Each one
+shows the date its route was saved.
+
+Errors always have the form `{ "error": { "code", "message" } }`, and messages never include
+internal details:
+
+| Code                  | HTTP | Meaning                                                            |
+| --------------------- | ---- | ------------------------------------------------------------------ |
+| `INVALID_INPUT`       | 400  | The request is malformed or out of range (413 if larger than 1 MB) |
+| `OUT_OF_AREA`         | 422  | Part of the route is outside the area with loaded data             |
+| `ROUTE_NOT_FOUND`     | 422  | The routing engine found no route between the points               |
+| `ROUTING_UNAVAILABLE` | 503  | The routing engine failed, timed out (10 s) or is busy             |
+| `DATA_UNAVAILABLE`    | 503  | The database or the reference data is not available                |
+| `RATE_LIMITED`        | 429  | Too many requests from this client (30 per minute)                 |
+
+Requests to the public Valhalla server are cached for 24 hours. They are also spaced at least 1
+second apart across all server instances, using a row in PostgreSQL. CI never calls the public
+server; `pnpm test:valhalla-live` runs a manual check against it.
+
 ## Checks
 
 ```sh

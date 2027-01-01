@@ -24,7 +24,9 @@
     "test:integration": "vitest run --project integration",
     "test:e2e": "playwright test",
     "ingest": "node --env-file-if-exists=.env src/ingest/cli.ts",
-    "test:coverage": "vitest run --project unit --coverage"
+    "test:coverage": "vitest run --project unit --coverage",
+    "scenarios:build": "node scripts/build-scenarios.ts",
+    "test:valhalla-live": "node --env-file-if-exists=.env scripts/valhalla-live.ts"
   },
   "dependencies": {
     "next": "16.5.3",

@@ -2,6 +2,30 @@
 
 Each entry gives the decision, the reason and where the evidence is. Newest first.
 
+## 2027-01-01: Phase 4 (routing and API)
+
+### D17. Routes come from providers; the check never knows which
+
+- `RouteProvider` (in `src/routing/`) turns two points into coordinates.
+- ESLint stops `src/domain/` and `src/matching/` from importing `routing/` or `api/`, so adding a
+  provider cannot touch them. This is tested in `tests/unit/domain-boundary.test.ts`.
+- The API also accepts `{ "type": "scenario", "id": ... }` alongside the plan's `points` and
+  `geojson`. Saved scenarios never call the routing service.
+
+### D18. Error mapping
+
+- Valhalla's "no path" codes (154, 170, 171, 440–443) become `ROUTE_NOT_FOUND`.
+- Everything else from Valhalla becomes `ROUTING_UNAVAILABLE`: other 4xx, 429, 5xx, a timeout after
+  10 s, or an invalid body. A Valhalla 429 is not the user's fault, so it is not `RATE_LIMITED`.
+- Unexpected errors, database failures included, become `DATA_UNAVAILABLE`, never a clean route.
+
+### D19. Rate limits live in PostgreSQL
+
+- Valhalla pacing is one row per provider, updated only when at least 1 second has passed. A
+  request waits up to 3 s for a slot, then answers `ROUTING_UNAVAILABLE`.
+- The per-client API limit (30 per minute) counts per minute in `api_rate_limit`, keyed by a hash of
+  the client address. No raw IP address is stored.
+
 ## 2027-01-01: Phase 3 (rule engine)
 
 ### D13. OpenStreetMap values can make a result worse, never better
