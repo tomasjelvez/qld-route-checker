@@ -2,6 +2,32 @@
 
 Each entry gives the decision, the reason and where the evidence is. Newest first.
 
+## 2027-01-01: Phase 2 (data loading)
+
+### D10. One ingest run loads every source together, or nothing
+
+- `pnpm ingest` downloads the TMR layers and the three OSM datasets first. It then loads them as
+  new snapshots and activates all of them in a single transaction.
+- Any download, count or validation failure leaves the previous snapshots active.
+- One previous snapshot per source is kept for rollback.
+- **Why:** OSM context and bridges are evidence for the official structures, so mixing versions
+  from different runs would make findings hard to explain.
+
+### D11. Every run stores its report, including rejected records
+
+- Each run is stored in the `ingest_run` table with status, error, per-layer counts and every
+  rejected record (with its reasons and raw data). This happens even when the run fails.
+- Each structure row stores a `record_url` that returns exactly that record from the TMR service.
+
+### D12. How OSM values are read
+
+- `parse_status` is one of `value`, `none` (explicitly no restriction), `unknown` (`default`,
+  `below_default`: a structure with no usable number) or `invalid` (unrecognised text, e.g.
+  `maxweight=inf`, which is in the demo area but is not a documented OSM value).
+- Only `value` rows carry a number.
+- Decimal text is converted with integer arithmetic. Extra precision is rounded down, which is the
+  conservative side for a limit.
+
 ## 2027-01-01: Phase 0 outcomes
 
 ### D1. The route–structure relation is decided by geometry plus OSM evidence

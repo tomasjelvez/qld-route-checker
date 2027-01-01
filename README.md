@@ -32,6 +32,7 @@ pnpm install
 cp .env.example .env
 pnpm db:up                 # starts PostGIS on localhost:54329
 pnpm db:migrate
+pnpm ingest                # downloads TMR and OpenStreetMap data for the demo area (about 20 s)
 pnpm dev                   # http://localhost:3000
 ```
 
@@ -40,6 +41,11 @@ the database and PostGIS all work, and `503` otherwise.
 
 On Apple Silicon, the official PostGIS image runs through emulation, so the first start takes
 longer.
+
+`pnpm ingest` prints a report per source: the service count, downloaded, loaded and rejected
+records, values that could not be used, and whether the reference structures are present. The full
+report, including every rejected record, is stored in the `ingest_run` table. If any download or
+check fails, nothing is loaded and the previous data stays active.
 
 ## Checks
 
