@@ -174,6 +174,15 @@ Requests to the public Valhalla server are cached for 24 hours. They are also sp
 second apart across all server instances, using a row in PostgreSQL. CI never calls the public
 server; `pnpm test:valhalla-live` runs a manual check against it.
 
+## Deploy (Vercel + Neon)
+
+1. Create a Neon project with PostgreSQL 17 (PostGIS is enabled by the first migration).
+2. Using Neon's **direct** connection string (`sslmode=verify-full`), run:
+   `DATABASE_URL=... pnpm db:migrate` and `DATABASE_URL=... pnpm ingest`.
+3. In Vercel, set `DATABASE_URL` to Neon's **pooled** connection string. `vercel.json` runs the
+   functions in Sydney (`syd1`).
+4. After deploying, run `pnpm test:smoke https://<deployment>`.
+
 ## Checks
 
 ```sh
