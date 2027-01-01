@@ -20,7 +20,7 @@
     "skipLibCheck": true,
     "jsx": "react-jsx",
     "incremental": true,
-    "types": ["node"],
+    "types": ["node", "geojson"],
     "plugins": [
       {
         "name": "next"
