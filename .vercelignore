@@ -1,0 +1,11 @@
+# Never upload private or local files to Vercel.
+plan-qld-route-checker.md
+.env
+.env.*
+!.env.example
+node_modules
+scripts/phase0/node_modules
+.next
+coverage
+test-results
+playwright-report

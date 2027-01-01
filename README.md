@@ -5,7 +5,7 @@ what could be checked, what could not, and the source.
 
 > **Demo only. Not for real navigation. Always follow road signs, permits and NHVR requirements.**
 
-**Live demo:** the link will be added after deployment.
+**Live demo:** <https://qld-route-checker.vercel.app>
 
 ![The demo showing a car route under the Logan River bridges, with a height conflict explained](docs/images/screenshot.png)
 
