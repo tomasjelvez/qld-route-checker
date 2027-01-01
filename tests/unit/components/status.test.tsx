@@ -53,7 +53,13 @@ describe("findingHeadline", () => {
   };
 
   it("never calls a margin of at least 200 mm small", () => {
-    const h = findingHeadline({ ...base, status: "review", relation: "under", limit: { value: 5.4, unit: "m" }, marginM: 1.1 });
+    const h = findingHeadline({
+      ...base,
+      status: "review",
+      relation: "under",
+      limit: { value: 5.4, unit: "m" },
+      marginM: 1.1,
+    });
     expect(h).not.toMatch(/Small margin/);
   });
 
