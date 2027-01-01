@@ -65,9 +65,9 @@ test("groups findings with no known conflict under one collapsed entry", async (
   await expect(group.locator("summary")).toHaveText(/28 structures with no known conflict/);
   await expect(group).not.toHaveAttribute("open", "");
   // Only findings that need attention are listed at the top level.
-  const topLevel = page.locator(".findings > li .status-badge");
+  const topLevel = page.locator(".results > ol.findings > li > .finding");
   await expect(topLevel).toHaveCount(7);
-  await expect(page.locator(".findings > li", { hasText: "No known conflict" })).toHaveCount(0);
+  await expect(topLevel.filter({ hasText: "No known conflict" })).toHaveCount(0);
   await group.locator("summary").click();
   await expect(group.locator(".finding")).toHaveCount(28);
 });
@@ -81,7 +81,9 @@ test("lists each source once in the evidence", async ({ page }) => {
   const hrefs = await links.evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
   expect(hrefs.length).toBeGreaterThan(1);
   expect(new Set(hrefs).size).toBe(hrefs.length);
-  await expect(page.getByRole("region", { name: /^Evidence for/ })).toContainText("maxheight=3.6, maxheight:physical=3.6");
+  await expect(page.getByRole("region", { name: /^Evidence for/ })).toContainText(
+    "maxheight=3.6, maxheight:physical=3.6",
+  );
 });
 
 test("shows the author, the GitHub repository and a How it works page", async ({ page }) => {

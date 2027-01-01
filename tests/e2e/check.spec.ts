@@ -51,7 +51,7 @@ test("changing the vehicle height updates the result", async ({ page }) => {
   await page.getByLabel(/Height/).fill("3.0");
   await page.getByRole("button", { name: "Check route" }).click();
   await expect(overall(page)).not.toHaveText(/Conflict/);
-  await expect(page.locator(".findings")).not.toContainText("Does not fit");
+  await expect(page.locator(".results")).not.toContainText("Does not fit");
   await page.getByLabel(/Height/).fill("4.3");
   await page.getByRole("button", { name: "Check route" }).click();
   await expect(overall(page)).toHaveText(/Conflict/);
@@ -97,7 +97,7 @@ test("uploads a valid GeoJSON route and rejects an invalid one", async ({ page }
   await page.getByRole("button", { name: "Check route" }).click();
   await expect(page.getByText("Uploaded GeoJSON route", { exact: false })).toBeVisible();
   await expect(overall(page)).toHaveText(/Conflict/);
-  await expect(page.locator(".findings")).toContainText("Witton Road");
+  await expect(page.locator(".results")).toContainText("Witton Road");
 });
 
 test("explains when the routing engine is down and offers the saved scenarios", async ({ page }) => {
@@ -180,6 +180,9 @@ test("result texts never call a route safe, legal, approved, compliant or verifi
     const text = await page.locator(".results").innerText();
     const bad = text.split("\n").filter((line) => FORBIDDEN.test(line) && !/are not checked/.test(line));
     expect(bad, id).toEqual([]);
+    // Open the group of findings with no known conflict so every finding can be checked.
+    for (const summary of await page.locator("details.nkc-group:not([open]) > summary").all())
+      await summary.click();
     for (const f of await page.locator(".finding").all()) {
       await f.click();
       const ev = await evidence(page).innerText();
