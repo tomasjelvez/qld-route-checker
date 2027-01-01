@@ -11,8 +11,12 @@ describe("weight rule", () => {
   });
 
   it("gives no_known_conflict at or under the limit", () => {
-    expect(weightStatus({ parse: "value", limitKg: 60_000, vehicleKg: 60_000 }).status).toBe("no_known_conflict");
-    expect(weightStatus({ parse: "value", limitKg: 66_000, vehicleKg: 60_000 }).status).toBe("no_known_conflict");
+    expect(weightStatus({ parse: "value", limitKg: 60_000, vehicleKg: 60_000 }).status).toBe(
+      "no_known_conflict",
+    );
+    expect(weightStatus({ parse: "value", limitKg: 66_000, vehicleKg: 60_000 }).status).toBe(
+      "no_known_conflict",
+    );
   });
 
   it.each(["unknown", "invalid"] as const)("gives no_data for a value it cannot read (%s)", (parse) => {

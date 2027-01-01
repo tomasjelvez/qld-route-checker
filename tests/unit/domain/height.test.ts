@@ -19,19 +19,31 @@ describe("height rule table", () => {
     [4.3, null, "ambiguous", "no_data"],
     [4.3, 4.2, "over", "excluded"],
   ])("vehicle %d m, clearance %s m, %s -> %s", (vehicle, clearance, relation, expected) => {
-    const r = heightStatus({ clearanceMm: mm(clearance), vehicleHeightMm: mm(vehicle)!, relation, reviewMarginMm: 200 });
+    const r = heightStatus({
+      clearanceMm: mm(clearance),
+      vehicleHeightMm: mm(vehicle)!,
+      relation,
+      reviewMarginMm: 200,
+    });
     expect(r.status).toBe(expected);
     expect(r.reason.length).toBeGreaterThan(10);
   });
 
   it("excludes adjacent structures too, with a reason", () => {
-    const r = heightStatus({ clearanceMm: 3600, vehicleHeightMm: 4300, relation: "adjacent", reviewMarginMm: 200 });
+    const r = heightStatus({
+      clearanceMm: 3600,
+      vehicleHeightMm: 4300,
+      relation: "adjacent",
+      reviewMarginMm: 200,
+    });
     expect(r.status).toBe("excluded");
     expect(r.reason).toMatch(/does not pass under/);
   });
 
   it("treats a negative clearance as no data", () => {
-    expect(heightStatus({ clearanceMm: -100, vehicleHeightMm: 4300, relation: "under" }).status).toBe("no_data");
+    expect(heightStatus({ clearanceMm: -100, vehicleHeightMm: 4300, relation: "under" }).status).toBe(
+      "no_data",
+    );
   });
 
   it("uses 200 mm as the default review margin and lets it be configured", () => {
