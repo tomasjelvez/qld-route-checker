@@ -52,6 +52,8 @@ export type CheckResult = CheckResultCore & {
   coverage: Coverage;
   // Where each finding / excluded structure sits on the route, for the map.
   positions: Record<string, LonLat>;
+  // The stretch of input route each segment covers, in the same order as segments.
+  segmentCoordinates: LonLat[][];
   dataFetchedAt: Record<string, string>;
 };
 
@@ -79,6 +81,12 @@ function positionAt(coordinates: LonLat[], cum: number[], alongM: number): LonLa
   const t = (alongM - cum[i - 1]!) / (cum[i]! - cum[i - 1]! || 1);
   const [a, b] = [coordinates[i - 1]!, coordinates[i]!];
   return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+}
+
+// Part of the input route between two distances along it.
+function sliceRoute(coordinates: LonLat[], cum: number[], fromM: number, toM: number): LonLat[] {
+  const inner = coordinates.filter((_, i) => cum[i]! > fromM && cum[i]! < toM);
+  return [positionAt(coordinates, cum, fromM), ...inner, positionAt(coordinates, cum, toM)];
 }
 
 const near = (ways: WayRecord[], line: XY[], radiusM: number) => {
@@ -234,6 +242,7 @@ export async function checkRoute(pool: pg.Pool, input: CheckInput): Promise<Chec
     routeLengthM: Math.round(routeLengthM),
     coverage: COVERAGE,
     positions,
+    segmentCoordinates: core.segments.map((s) => sliceRoute(input.coordinates, cum, s.fromM, s.toM)),
     dataFetchedAt: Object.fromEntries([...snapshots.values()].map((s) => [s.source, s.fetchedAt])),
   };
 }

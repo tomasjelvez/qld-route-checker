@@ -10,7 +10,7 @@ const domainBoundary = {
       {
         patterns: [
           {
-            regex: "^(\\.\\./)+(app|components|routing|matching|ingest|db)(/|$)",
+            regex: "^(\\.\\./)+(app|components|routing|matching|ingest|db|api)(/|$)",
             message: "src/domain/ must not import from other layers.",
           },
           {
@@ -24,6 +24,28 @@ const domainBoundary = {
           {
             regex: "^node:(http|https|net|dgram|dns|fs|child_process)(/|$)",
             message: "src/domain/ must not do I/O.",
+          },
+        ],
+      },
+    ],
+  },
+};
+
+// The check must not depend on where a route came from: adding a routing provider never touches matching/.
+const matchingBoundary = {
+  files: ["src/matching/**/*.{ts,tsx}"],
+  rules: {
+    "no-restricted-imports": [
+      "error",
+      {
+        patterns: [
+          {
+            regex: "^(\\.\\./)+(routing|api|app|components)(/|$)",
+            message: "src/matching/ must not depend on routing providers, the API or the UI.",
+          },
+          {
+            regex: "^@/(routing|api|app|components)(/|$)",
+            message: "src/matching/ must not depend on routing providers, the API or the UI.",
           },
         ],
       },
@@ -46,6 +68,7 @@ const config = [
   ...nextVitals,
   ...nextTs,
   domainBoundary,
+  matchingBoundary,
 ];
 
 export default config;

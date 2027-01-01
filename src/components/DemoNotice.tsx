@@ -1,5 +1,6 @@
-export const DEMO_NOTICE =
-  "Demo only. Not for real navigation. Always follow road signs, permits and NHVR requirements.";
+import { DEMO_NOTICE } from "@/domain/wording.ts";
+
+export { DEMO_NOTICE };
 
 export function DemoNotice() {
   return (

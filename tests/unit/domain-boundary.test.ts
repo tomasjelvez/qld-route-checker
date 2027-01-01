@@ -26,6 +26,13 @@ describe("src/domain/ import boundary", () => {
     expect(await lint("src/domain/synthetic_rule.ts", code)).toHaveLength(0);
   });
 
+  it.each([
+    'import { ValhallaProvider } from "../routing/valhalla.ts";',
+    'import { x } from "@/api/check-handler.ts";',
+  ])("keeps src/matching/ independent of routing providers: rejects %s", async (code) => {
+    expect(await lint("src/matching/synthetic_query.ts", `${code}\nexport {};\n`)).toHaveLength(1);
+  });
+
   it("does not restrict other layers", async () => {
     expect(
       await lint("src/matching/synthetic_query.ts", 'import pg from "pg";\nexport { pg };\n'),
