@@ -52,6 +52,11 @@ describe("findingHeadline", () => {
     position: [153, -27.5],
   };
 
+  it("never calls a margin of at least 200 mm small", () => {
+    const h = findingHeadline({ ...base, status: "review", relation: "under", limit: { value: 5.4, unit: "m" }, marginM: 1.1 });
+    expect(h).not.toMatch(/Small margin/);
+  });
+
   it.each<[Partial<FindingView>, RegExp]>([
     [{}, /Does not fit: 3\.6 m clearance, vehicle 4\.3 m/],
     [{ limit: { value: 4.3, unit: "m" }, marginM: 0 }, /equals the vehicle height/],

@@ -53,6 +53,68 @@ describe("assembleResult", () => {
     expect(f.sources).toHaveLength(2);
   });
 
+  // Regression: Oxenford (2 lines under, 2 ambiguous) said relation "under" with an ambiguous reason.
+  it("attaches an OSM limit that covers two structures to both of them", () => {
+    const res = run([
+      tmr({ alongM: 443, clearanceMm: 4100, groupKey: "a" }),
+      tmr({ alongM: 453, clearanceMm: 4200, groupKey: "b" }),
+      osm({ alongM: 450, clearanceMm: 4100, spanM: [400, 500] }),
+    ]);
+    expect(res.findings).toHaveLength(2);
+    for (const f of res.findings) {
+      expect(f.limit?.value).toBe(4.1);
+      expect(f.sources.some((s) => s.kind === "osm_restriction")).toBe(true);
+    }
+  });
+
+  it("does not chain OSM limits through each other onto a structure", () => {
+    const res = run([
+      tmr({ alongM: 500, clearanceMm: 5000, groupKey: "a" }),
+      osm({ alongM: 495, clearanceMm: 5000, spanM: [470, 520], source: { ...src("osm-near", "osm_restriction") } }),
+      osm({ alongM: 600, clearanceMm: 3000, spanM: [540, 700], source: { ...src("osm-far", "osm_restriction") } }),
+    ]);
+    const official = res.findings.find((f) => f.sources.some((s) => s.kind === "tmr_structure"))!;
+    expect(official.sources.map((s) => s.recordId)).not.toContain("osm-far");
+    expect(official.status).toBe("no_known_conflict");
+    // The far limit is its own OSM-only finding.
+    expect(res.findings.find((f) => f.sources.every((s) => s.recordId === "osm-far"))?.status).toBe("conflict");
+  });
+
+  it("gives the same findings whatever order the records arrive in", () => {
+    const records = [
+      tmr({ alongM: 2185, clearanceMm: 3600, groupKey: "sb" }),
+      tmr({ alongM: 2214, clearanceMm: 3600, groupKey: "nb" }),
+      { ...osm({ alongM: 2149 }), origin: "osm_no_value" as const, source: src("bridge", "osm_bridge") },
+      osm({ alongM: 2234, clearanceMm: 3600, spanM: [2122, 2347], source: src("road", "osm_restriction") }),
+      osm({ alongM: 1992, clearanceMm: 3600, spanM: [1858, 2126], source: src("phys", "osm_restriction") }),
+    ];
+    const key = (r: ReturnType<typeof run>) =>
+      r.findings.map((f) => `${f.status}|${f.limit?.value}|${f.sources.map((s) => s.recordId).sort().join(",")}`).sort();
+    expect(key(run([...records].reverse()))).toEqual(key(run(records)));
+  });
+
+  it("takes the relation from the record that decides the status when merging lines", () => {
+    const res = run([
+      tmr({ alongM: 500, clearanceMm: 5400, relation: "under" }),
+      tmr({ alongM: 505, clearanceMm: 5400, relation: "ambiguous", relationReason: "The route passes 10.5 m from the structure line." }),
+      tmr({ alongM: 510, clearanceMm: 5400, relation: "under" }),
+    ]);
+    expect(res.findings).toHaveLength(1);
+    const f = res.findings[0]!;
+    expect(f.status).toBe("review");
+    expect(f.relation).toBe("ambiguous");
+    expect(f.reason).toMatch(/not clear whether the route passes under/);
+  });
+
+  it("reports under when an under record decides the status", () => {
+    const f = run([
+      tmr({ alongM: 500, clearanceMm: 4000, relation: "under" }),
+      tmr({ alongM: 505, clearanceMm: 5400, relation: "ambiguous" }),
+    ]).findings[0]!;
+    expect(f).toMatchObject({ status: "conflict", relation: "under" });
+    expect(f.reason).not.toMatch(/not clear/);
+  });
+
   it("keeps two passes under the same structure as two findings", () => {
     const res = run([tmr({ alongM: 300, clearanceMm: 4000 }), tmr({ alongM: 1500, clearanceMm: 4000 })]);
     expect(res.findings.map((f) => f.distanceAlongRouteM)).toEqual([300, 1500]);
