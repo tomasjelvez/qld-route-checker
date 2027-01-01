@@ -1,0 +1,327 @@
+[
+  {
+    "id": "RC01",
+    "caseType": "conflict",
+    "routeId": "logan-pachwy-auto",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 21,
+      "objectid": 61,
+      "structureId": "14",
+      "name": "Logan River  (Southbound)",
+      "clearanceM": 3.6,
+      "lonLat": [
+        153.195055,
+        -27.695782
+      ]
+    },
+    "expected": {
+      "relation": "under",
+      "status": "conflict"
+    },
+    "reason": "Car-profile route on the local Pacific Highway passes under the Logan River (Southbound) bridge: 3.6 m clearance vs 4.3 m vehicle. OSM also tags this road maxheight=3.6.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.695782&mlon=153.195055#map=19/-27.695782/153.195055"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC02",
+    "caseType": "conflict (exact limit)",
+    "routeId": "gchwy-underpass-auto",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 21,
+      "objectid": 31,
+      "structureId": "24215",
+      "name": "Pacific Hwy/Gold Coast Hwy Underpass",
+      "clearanceM": 4.3,
+      "lonLat": [
+        153.332819,
+        -27.925744
+      ]
+    },
+    "expected": {
+      "relation": "under",
+      "status": "conflict"
+    },
+    "reason": "Car-profile route on the motorway link under the Pacific Hwy/Gold Coast Hwy Underpass: 4.3 m clearance equals the 4.3 m vehicle, margin 0 mm, so the rule gives conflict.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.925744&mlon=153.332819#map=19/-27.925744/153.332819"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC03",
+    "caseType": "small margin",
+    "routeId": "airportlink-auto",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 21,
+      "objectid": 446,
+      "structureId": "45358",
+      "name": "Br402 - Sangate Rd & East-West Arterial Rd I/Sect",
+      "clearanceM": 4.4,
+      "lonLat": [
+        153.059309,
+        -27.410933
+      ]
+    },
+    "expected": {
+      "relation": "under",
+      "status": "review"
+    },
+    "reason": "Airport Link (M7, tunnel) passes under Br402: 4.4 m clearance, margin 100 mm < 200 mm review margin. OSM says maxheight=4.6 for the tunnel; TMR is more restrictive.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.410933&mlon=153.059309#map=19/-27.410933/153.059309"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC04",
+    "caseType": "no conflict (exact review margin)",
+    "routeId": "paradise-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 21,
+      "objectid": 232,
+      "structureId": "8435",
+      "name": "Paradise Road Underpass (Northbound)",
+      "clearanceM": 4.5,
+      "lonLat": [
+        153.137994,
+        -27.637967
+      ]
+    },
+    "expected": {
+      "relation": "under",
+      "status": "no_known_conflict"
+    },
+    "reason": "Paradise Road passes under the Pacific Motorway (Northbound): 4.5 m clearance, margin exactly 200 mm, so no_known_conflict. OSM maxheight=4.5 agrees.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.637967&mlon=153.137994#map=19/-27.637967/153.137994"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC05",
+    "caseType": "no conflict",
+    "routeId": "gc-port-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 23,
+      "objectid": 107,
+      "structureId": "19943",
+      "name": "Bryants Road",
+      "clearanceM": 5.7,
+      "lonLat": [
+        153.172807,
+        -27.664227
+      ]
+    },
+    "expected": {
+      "relation": "under",
+      "status": "no_known_conflict"
+    },
+    "reason": "Main corridor route on the M1 passes under Bryants Road: 5.7 m clearance, margin 1400 mm. OSM tags the motorway underneath maxheight=5.3 (0.4 m lower than TMR); with the more restrictive value the margin is still 1000 mm.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.664227&mlon=153.172807#map=19/-27.664227/153.172807"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC06",
+    "caseType": "no data",
+    "routeId": "oldnorthern-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 24,
+      "objectid": 201,
+      "structureId": "22045",
+      "name": "Old Northern Road  Roundabout Overpass",
+      "clearanceM": null,
+      "lonLat": [
+        152.984596,
+        -27.385889
+      ]
+    },
+    "expected": {
+      "relation": "under",
+      "status": "no_data"
+    },
+    "reason": "Route passes under the Old Northern Road Roundabout Overpass, which is in layer 24 (no clearance data).",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.385889&mlon=152.984596#map=19/-27.385889/152.984596"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC07",
+    "caseType": "no data",
+    "routeId": "darra-warrender-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 24,
+      "objectid": 591,
+      "structureId": "41678",
+      "name": "Darra Rail (Southbound) C301",
+      "clearanceM": null,
+      "lonLat": [
+        152.944306,
+        -27.569929
+      ]
+    },
+    "expected": {
+      "relation": "under",
+      "status": "no_data"
+    },
+    "reason": "Warrender Street passes under Darra Rail (Southbound), layer 24. OSM has maxheight=9.1 here; the official record has no value.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.569929&mlon=152.944306#map=19/-27.569929/152.944306"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC08",
+    "caseType": "route over the structure",
+    "routeId": "gc-port-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 21,
+      "objectid": 416,
+      "structureId": "15",
+      "name": "Logan River (Northbound)",
+      "clearanceM": 3.6,
+      "lonLat": [
+        153.195313,
+        -27.697073
+      ]
+    },
+    "expected": {
+      "relation": "over",
+      "status": "excluded"
+    },
+    "reason": "Route on the M1 Northbound runs along the Logan River (Northbound) bridge deck (OSM bridge way 156923189). The 3.6 m clearance is for the local road underneath, so a naive 15 m buffer would raise a false conflict.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.697073&mlon=153.195313#map=19/-27.697073/153.195313"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC09",
+    "caseType": "route over the structure (OSM tunnel evidence)",
+    "routeId": "gc-port-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 22,
+      "objectid": 260,
+      "structureId": "58757",
+      "name": "Gateway Over Sth East Bwy Underpass",
+      "clearanceM": 4.6,
+      "lonLat": [
+        153.10353,
+        -27.580554
+      ]
+    },
+    "expected": {
+      "relation": "over",
+      "status": "excluded"
+    },
+    "reason": "Route on the Gateway Motorway runs along the structure line; OSM maps the South East Busway underneath as a tunnel (way 435078126).",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.580554&mlon=153.10353#map=19/-27.580554/153.10353"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC10",
+    "caseType": "adjacent",
+    "routeId": "gc-port-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 23,
+      "objectid": 491,
+      "structureId": "24198",
+      "name": "Millaroo Drive Overpass (Pacific Mwy N B)",
+      "clearanceM": 5.8,
+      "lonLat": [
+        153.332338,
+        -27.93002
+      ]
+    },
+    "expected": {
+      "relation": "adjacent",
+      "status": "excluded"
+    },
+    "reason": "Structure line follows a parallel ramp deck (OSM way 180806851) 13.7 m from the route; the route never crosses it.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.93002&mlon=153.332338#map=19/-27.93002/153.332338"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC11",
+    "caseType": "ambiguous",
+    "routeId": "gc-port-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "tmr",
+      "layer": 22,
+      "objectid": 321,
+      "structureId": "24153",
+      "name": "Helensvale Road Overpass (Pacific Mwy N B)",
+      "clearanceM": 5.2,
+      "lonLat": [
+        153.317223,
+        -27.907609
+      ]
+    },
+    "expected": {
+      "relation": "ambiguous",
+      "status": "review"
+    },
+    "reason": "Route runs along the Helensvale Road Overpass (Pacific Mwy N B) line, but the OSM bridge way is 4.4 m away (> 4 m tolerance), so the relation cannot be confirmed and stays in review.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.907609&mlon=153.317223#map=19/-27.907609/153.317223"
+    },
+    "approvedBy": null
+  },
+  {
+    "id": "RC12",
+    "caseType": "structure with no official record",
+    "routeId": "gc-port-truck",
+    "vehicleHeightM": 4.3,
+    "structure": {
+      "source": "osm",
+      "osmWays": [
+        17157443,
+        1215352590
+      ],
+      "name": "Meadowlands Road bridge over the Gateway Motorway",
+      "clearanceM": null,
+      "lonLat": [
+        153.124975,
+        -27.493308
+      ]
+    },
+    "expected": {
+      "relation": "under",
+      "status": "no_data"
+    },
+    "reason": "OSM maps Meadowlands Road (way 17157443, bridge, layer 1) crossing over the Gateway Motorway at 78\u00b0; the nearest TMR structure line is 1.1 km away, so there is no official clearance for it.",
+    "reviewLinks": {
+      "osm": "https://www.openstreetmap.org/?mlat=-27.493308&mlon=153.124975#map=19/-27.493308/153.124975"
+    },
+    "approvedBy": null
+  }
+]
