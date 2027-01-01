@@ -100,17 +100,26 @@ function gap(a: Placed, b: Placed): number {
   return Math.max(0, a0 - b1, b0 - a1);
 }
 
+// Connected components of "within maxGapM along the route": the same groups whatever order the
+// records arrive in (route direction included).
 function groupByDistance<T extends Placed>(items: T[], maxGapM: number, sameGroup?: (a: T, b: T) => boolean) {
-  const groups: T[][] = [];
-  for (const item of [...items].sort(byAlong)) {
-    const group = groups.find((g) =>
-      g.some((m) => gap(m, item) <= maxGapM && (sameGroup?.(m, item) ?? true)),
-    );
-    if (group) group.push(item);
-    else groups.push([item]);
+  const parent = items.map((_, i) => i);
+  const find = (i: number): number => (parent[i] === i ? i : (parent[i] = find(parent[i]!)));
+  for (let i = 0; i < items.length; i++) {
+    for (let j = i + 1; j < items.length; j++) {
+      const [a, b] = [items[i]!, items[j]!];
+      if (gap(a, b) <= maxGapM && (sameGroup?.(a, b) ?? true)) parent[find(i)] = find(j);
+    }
   }
-  return groups;
+  const groups = new Map<number, T[]>();
+  items.forEach((item, i) => groups.set(find(i), [...(groups.get(find(i)) ?? []), item]));
+  return [...groups.values()].map((g) => g.sort(byAlong)).sort((a, b) => a[0]!.alongM - b[0]!.alongM);
 }
+
+const byRecordId = <T extends { source: SourceRef }>(a: T, b: T) =>
+  a.source.recordId.localeCompare(b.source.recordId);
+const kindRank = (o: { source: SourceRef }) =>
+  o.source.kind === "tmr_structure" ? 0 : o.source.kind === "osm_bridge" ? 1 : 2;
 
 function heightFinding(
   members: HeightObservation[],
@@ -167,11 +176,16 @@ function heightFinding(
   const status = worst([officialStatus, ...osmValues.map((e) => e.r.status as Status)]);
 
   const withValue = applicable.filter((e) => e.m.clearanceMm !== null && e.m.clearanceMm > 0);
-  const tightest = withValue.sort((a, b) => a.m.clearanceMm! - b.m.clearanceMm!)[0];
+  const tightest = withValue.sort((a, b) => a.m.clearanceMm! - b.m.clearanceMm! || byRecordId(a.m, b.m))[0];
+  // The record that decides the status also decides the relation and the reason shown.
   const deciding =
     applicable
       .filter((e) => e.r.status === status)
-      .sort((a, b) => (a.m.clearanceMm ?? Infinity) - (b.m.clearanceMm ?? Infinity))[0] ?? applicable[0]!;
+      .sort(
+        (a, b) => (a.m.clearanceMm ?? Infinity) - (b.m.clearanceMm ?? Infinity) || byRecordId(a.m, b.m),
+      )[0] ??
+    official[0] ??
+    applicable[0]!;
 
   const notes: string[] = [];
   if (official.length === 0) {
@@ -214,7 +228,7 @@ function heightFinding(
     check: "height",
     distanceAlongRouteM: Math.round(alongM),
     structureName: first.name,
-    relation: applicable.some((e) => e.m.relation === "under") ? "under" : "ambiguous",
+    relation: deciding.m.relation,
     limit: tightest ? { value: tightest.m.clearanceMm! / 1000, unit: "m" } : null,
     vehicle: { value: vehicleHeightMm / 1000, unit: "m" },
     marginM: tightest ? (tightest.m.clearanceMm! - vehicleHeightMm) / 1000 : null,
@@ -290,21 +304,33 @@ export function assembleResult(input: {
   const tmr = input.height.filter((o) => o.origin === "tmr");
   const osm = input.height.filter((o) => o.origin !== "tmr");
 
-  const groups = groupByDistance(tmr, FINDING_PARAMS.sameStructurePassM, (a, b) => a.groupKey === b.groupKey);
+  // Structures: official records (one group per structure and pass) and OSM bridges with no record.
+  const official = groupByDistance(
+    tmr,
+    FINDING_PARAMS.sameStructurePassM,
+    (a, b) => a.groupKey === b.groupKey,
+  );
+  const bridges = osm.filter((o) => o.source.kind === "osm_bridge").map((o) => [o]);
+  const limits = osm.filter((o) => o.source.kind !== "osm_bridge");
   const applies = (g: HeightObservation[]) =>
     g.some((m) => m.relation === "under" || m.relation === "ambiguous");
+  const anchors = [...official.filter(applies), ...bridges];
 
+  // An OSM limit is evidence for every structure whose position its stretch of route covers (within
+  // 30 m). Distances are measured to the structure's own records only, never through other OSM
+  // limits, so the result does not depend on processing order or route direction.
+  const structureRecords = anchors.map((g) => [...g]);
   const loose: HeightObservation[] = [];
-  for (const o of osm) {
-    const target = groups
-      .filter(applies)
-      .map((g) => ({ g, gap: Math.min(...g.map((m) => gap(m, o))) }))
-      .filter((x) => x.gap <= FINDING_PARAMS.attachOsmM)
-      .sort((a, b) => a.gap - b.gap)[0];
-    if (target) target.g.push(o);
-    else loose.push(o);
+  for (const o of limits) {
+    const covered = anchors.filter(
+      (_, i) => Math.min(...structureRecords[i]!.map((m) => gap(m, o))) <= FINDING_PARAMS.attachOsmM,
+    );
+    if (covered.length === 0) loose.push(o);
+    for (const g of covered) g.push(o);
   }
-  groups.push(...groupByDistance(loose, FINDING_PARAMS.attachOsmM));
+  const groups = [...official, ...bridges, ...groupByDistance(loose, FINDING_PARAMS.attachOsmM)].map((g) =>
+    [...g].sort((a, b) => kindRank(a) - kindRank(b) || byRecordId(a, b)),
+  );
 
   const findings: Finding[] = [];
   const excluded: Excluded[] = [];

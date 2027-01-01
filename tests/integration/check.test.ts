@@ -123,18 +123,34 @@ describe("checkRoute with real data", () => {
 
   // Regression: OSM limits used to attach to different structures depending on direction
   // (the Loganholme cycleway bridge had 3.6 m one way and no data the other).
-  it.each(["logan-pachwy-auto", "logan-pachwy-truck", "gc-port-truck", "witton-auto", "airportlink-auto", "darra-warrender-truck"])(
-    "%s reversed gives the same findings, statuses and limits",
-    async (id) => {
-      const summary = (r: CheckResult) =>
-        [...r.findings.map((f) => ({ f, status: f.status as string })), ...r.excluded.map((f) => ({ f, status: "excluded" }))]
-          .map(({ f, status }) => `${status} ${"limit" in f ? (f.limit?.value ?? "-") : "-"} ${f.sources.map((s) => s.recordId).sort().join(",")}`)
-          .sort();
-      const forward = await checkRoute(db.pool, { coordinates: savedRoute(id), vehicle: truck });
-      const backward = await checkRoute(db.pool, { coordinates: [...savedRoute(id)].reverse(), vehicle: truck });
-      expect(summary(backward)).toEqual(summary(forward));
-    },
-  );
+  it.each([
+    "logan-pachwy-auto",
+    "logan-pachwy-truck",
+    "gc-port-truck",
+    "witton-auto",
+    "airportlink-auto",
+    "darra-warrender-truck",
+  ])("%s reversed gives the same findings, statuses and limits", async (id) => {
+    const summary = (r: CheckResult) =>
+      [
+        ...r.findings.map((f) => ({ f, status: f.status as string })),
+        ...r.excluded.map((f) => ({ f, status: "excluded" })),
+      ]
+        .map(
+          ({ f, status }) =>
+            `${status} ${"limit" in f ? (f.limit?.value ?? "-") : "-"} ${f.sources
+              .map((s) => s.recordId)
+              .sort()
+              .join(",")}`,
+        )
+        .sort();
+    const forward = await checkRoute(db.pool, { coordinates: savedRoute(id), vehicle: truck });
+    const backward = await checkRoute(db.pool, {
+      coordinates: [...savedRoute(id)].reverse(),
+      vehicle: truck,
+    });
+    expect(summary(backward)).toEqual(summary(forward));
+  });
 
   it("a taller vehicle never gets a better result on a real route", async () => {
     const coordinates = savedRoute("gc-port-truck");
