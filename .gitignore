@@ -15,3 +15,6 @@ next-env.d.ts
 playwright-report/
 test-results/
 coverage/
+
+# Vercel CLI link (project and team ids)
+.vercel/

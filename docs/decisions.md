@@ -2,6 +2,34 @@
 
 Each entry gives the decision, the reason and where the evidence is. Newest first.
 
+## 2027-01-01: Phase 6 (review and deployment prep)
+
+### D23. Hosting setup
+
+- **Neon:** project in the owner's personal organisation, in Sydney (`aws-ap-southeast-2`), with
+  PostgreSQL 17.12 and PostGIS 3.5.7. That matches the `postgis/postgis:17-3.5` image used locally
+  and in CI.
+- **Which connection for what:** the app uses the pooled connection string. Migrations and ingest
+  use the direct one, because the migration lock is a session-level advisory lock, which a
+  transaction-mode pooler does not keep.
+- **SSL:** connection strings use `sslmode=verify-full`, which is the current `pg` behaviour stated
+  explicitly. Plain `require` will mean less in the next major version of `pg`.
+- **Vercel:** functions run in `syd1`, next to the database. `DATABASE_URL` is a sensitive
+  variable for Production and Preview.
+- The Vercel project is **not connected to GitHub** until the owner approves deployment, so a push
+  cannot deploy by accident.
+
+### D24. Security review findings
+
+- `pnpm audit` flagged a critical advisory in pnpm itself (GHSA-jg5c-8mvg-5wph, pnpm 12.0–12.9).
+  The project now pins pnpm 12.30.1; the app dependencies had no advisories.
+- gitleaks over the full git history found one match: a public Mapillary id in an OSM tag. It is
+  listed in `.gitleaksignore`. CI now runs this scan on every push.
+- Every SQL statement passes external values as parameters. The only interpolated strings are code
+  constants and a table name from a closed type.
+- CSP: `script-src` allows `'unsafe-inline'` because Next.js inlines bootstrap scripts and nonces
+  are not set up. Everything else is limited to this site and the map tiles.
+
 ## 2027-01-01: Phase 5 (interface)
 
 ### D20. What the first screen shows
