@@ -75,10 +75,11 @@ describe("migrations", () => {
     );
     await expect(
       pool.query(
-        `INSERT INTO structure (snapshot_id, source_layer, source_object_id, structure_id, clearance_mm, raw, geom)
-         VALUES ($1, 21, 1, 'synthetic-1', 0, '{}', ST_GeomFromText('LINESTRING(500000 6960000, 500010 6960000)', 7856))`,
+        `INSERT INTO structure (snapshot_id, source_layer, source_object_id, structure_id, clearance_mm, record_url, raw, geom)
+         VALUES ($1, 21, 1, 'synthetic-1', 0, 'https://example.invalid/synthetic', '{}',
+                 ST_GeomFromText('LINESTRING(500000 6960000, 500010 6960000)', 7856))`,
         [rows[0]!.id],
       ),
-    ).rejects.toThrow(/check constraint/);
+    ).rejects.toThrow(/violates check constraint "structure_clearance_mm_check"/);
   });
 });

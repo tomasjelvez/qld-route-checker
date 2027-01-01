@@ -63,6 +63,11 @@ scripts/phase0/  frozen data spike with saved samples (not imported by the app)
   `src/db/migrations/`. Never edit a migration that has been applied; the runner rejects changed
   checksums.
 - External input (requests, downloaded data) is validated with Zod.
+- Ingest downloads everything first and loads all sources in one transaction. A new snapshot
+  becomes active only if everything succeeds. A record that fails validation is rejected and
+  listed in the stored report, never dropped silently.
+- Tests never call live services. They use the saved samples in `data/phase0/samples/` and
+  `tests/fixtures/`.
 
 ## External services
 
@@ -76,6 +81,7 @@ scripts/phase0/  frozen data spike with saved samples (not imported by the app)
 pnpm install
 pnpm db:up            # PostGIS in Docker (port 54329)
 pnpm db:migrate       # apply migrations (safe to repeat)
+pnpm ingest           # download and load TMR + OSM data as new snapshots (live services)
 pnpm dev
 pnpm lint && pnpm format:check && pnpm typecheck
 pnpm test             # unit + integration (needs the database)

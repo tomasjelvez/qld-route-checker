@@ -22,7 +22,8 @@
     "test": "vitest run",
     "test:unit": "vitest run --project unit",
     "test:integration": "vitest run --project integration",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "ingest": "node --env-file-if-exists=.env src/ingest/cli.ts"
   },
   "dependencies": {
     "next": "16.5.3",
