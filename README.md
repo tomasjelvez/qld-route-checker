@@ -221,7 +221,6 @@ around the AI's work were:
 
 ## Next steps
 
-- Deploy and add the live link.
 - Check the published clearance against signs on site for a sample of structures.
 - Add other official sources, such as council and rail bridge datasets, with the same evidence
   model.
