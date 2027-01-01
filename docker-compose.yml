@@ -1,0 +1,22 @@
+services:
+  db:
+    # The official image is amd64 only; Apple Silicon runs it through emulation.
+    image: postgis/postgis:17-3.5
+    platform: linux/amd64
+    environment:
+      POSTGRES_USER: qrc
+      POSTGRES_PASSWORD: qrc_local_only
+      POSTGRES_DB: qrc
+    ports:
+      - "54329:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      # TCP, not the socket: during first-run init only the socket is up.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U qrc -d qrc"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+
+volumes:
+  pgdata:
