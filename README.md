@@ -5,7 +5,7 @@ what could be checked, what could not, and the source.
 
 > **Demo only. Not for real navigation. Always follow road signs, permits and NHVR requirements.**
 
-**Live demo:** the link will be added after deployment.
+**Live demo:** <https://qld-route-checker.vercel.app>
 
 ![The demo showing a car route under the Logan River bridges, with a height conflict explained](docs/images/screenshot.png)
 
@@ -221,7 +221,6 @@ around the AI's work were:
 
 ## Next steps
 
-- Deploy and add the live link.
 - Check the published clearance against signs on site for a sample of structures.
 - Add other official sources, such as council and rail bridge datasets, with the same evidence
   model.
