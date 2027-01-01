@@ -2,9 +2,10 @@
 
 import maplibregl, { type GeoJSONSource, type LngLatLike } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { CheckResponse } from "@/api/schema.ts";
 import { DEMO_AREA } from "@/domain/area.ts";
+import { MapUnavailable } from "./MapBoundary.tsx";
 
 export type LonLat = [number, number];
 
@@ -33,13 +34,27 @@ const statusColor = [
 
 type Props = {
   result: CheckResponse | null;
+  // The other route of a car/truck comparison, drawn as a dashed line.
+  otherRoute: LonLat[] | null;
   selectedId: string | null;
+  // Set only when the user picks a finding; the map then moves to it.
+  focusId: string | null;
   onSelect: (id: string) => void;
   picking: "origin" | "destination" | null;
   onPick: (point: LonLat) => void;
   origin: LonLat | null;
   destination: LonLat | null;
 };
+
+// MapLibre needs WebGL; without it the constructor throws.
+function webglAvailable(): boolean {
+  try {
+    const canvas = document.createElement("canvas");
+    return Boolean(canvas.getContext("webgl2") ?? canvas.getContext("webgl"));
+  } catch {
+    return false;
+  }
+}
 
 const empty: GeoJSON.FeatureCollection = { type: "FeatureCollection", features: [] };
 
@@ -85,13 +100,16 @@ const areaOutline: GeoJSON.Feature = {
 
 export default function MapView({
   result,
+  otherRoute,
   selectedId,
+  focusId,
   onSelect,
   picking,
   onPick,
   origin,
   destination,
 }: Props) {
+  const [hasWebgl] = useState(webglAvailable);
   const container = useRef<HTMLDivElement>(null);
   const map = useRef<maplibregl.Map | null>(null);
   const ready = useRef(false);
@@ -103,7 +121,7 @@ export default function MapView({
   const fittedRoute = useRef<string | null>(null);
 
   useEffect(() => {
-    if (!container.current) return;
+    if (!container.current || !hasWebgl) return;
     const m = new maplibregl.Map({
       container: container.current,
       style: STYLE_URL,
@@ -120,6 +138,19 @@ export default function MapView({
         type: "line",
         source: "area",
         paint: { "line-color": "#1d4ed8", "line-width": 1.5, "line-dasharray": [3, 2], "line-opacity": 0.6 },
+      });
+      m.addSource("other-route", { type: "geojson", data: empty });
+      m.addLayer({
+        id: "other-route",
+        type: "line",
+        source: "other-route",
+        layout: { "line-cap": "round", "line-join": "round" },
+        paint: {
+          "line-color": "#6b7280",
+          "line-width": 4,
+          "line-dasharray": [1.5, 1.5],
+          "line-opacity": 0.9,
+        },
       });
       m.addSource("segments", { type: "geojson", data: empty });
       m.addLayer({
@@ -168,40 +199,56 @@ export default function MapView({
       m.on("mouseleave", "points", () => (m.getCanvas().style.cursor = ""));
       ready.current = true;
       m.fire("qrc:ready");
+      writeView();
     });
     m.on("click", (e) => {
       if (latest.current.picking) latest.current.onPick([e.lngLat.lng, e.lngLat.lat]);
     });
+    // The visible bounds ("west,south,east,north"), readable by tests without reaching into the library.
+    function writeView() {
+      const b = m.getBounds();
+      if (container.current) {
+        container.current.dataset.view = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]
+          .map((v) => v.toFixed(5))
+          .join(",");
+      }
+    }
+    m.on("moveend", writeView);
     map.current = m;
     return () => {
       ready.current = false;
       m.remove();
       map.current = null;
     };
-  }, []);
+  }, [hasWebgl]);
 
-  // Route segments: only when the result changes (they are the heaviest layer).
+  // Route segments and the comparison route: refit the view to show every route in full.
   useEffect(() => {
     const m = map.current;
     if (!m) return;
     const apply = () => {
       (m.getSource("segments") as GeoJSONSource | undefined)?.setData(layersData(result, null).segments);
-      const coords = result?.route.geometry.coordinates;
-      const key = coords
-        ? `${coords.length}:${coords[0]?.join()}:${coords[coords.length - 1]?.join()}`
-        : null;
-      if (coords && key !== fittedRoute.current) {
+      (m.getSource("other-route") as GeoJSONSource | undefined)?.setData(
+        otherRoute
+          ? { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: otherRoute } }
+          : empty,
+      );
+      if (container.current)
+        container.current.dataset.routeCount = String((result ? 1 : 0) + (otherRoute ? 1 : 0));
+      const all = [...(result?.route.geometry.coordinates ?? []), ...(otherRoute ?? [])];
+      const key = all.length ? `${all.length}:${all[0]?.join()}:${all[all.length - 1]?.join()}` : null;
+      if (all.length && key !== fittedRoute.current) {
         fittedRoute.current = key;
-        const bounds = coords.reduce(
-          (b, c) => b.extend(c as LngLatLike),
-          new maplibregl.LngLatBounds(coords[0]!, coords[0]!),
+        const bounds = all.reduce(
+          (acc, c) => acc.extend(c as LngLatLike),
+          new maplibregl.LngLatBounds(all[0]!, all[0]!),
         );
         m.fitBounds(bounds, { padding: 40, duration: 0, maxZoom: 16 });
       }
     };
     if (ready.current) apply();
     else m.once("qrc:ready", apply);
-  }, [result]);
+  }, [result, otherRoute]);
 
   // Finding points and the selection ring.
   useEffect(() => {
@@ -213,16 +260,16 @@ export default function MapView({
     else m.once("qrc:ready", apply);
   }, [result, selectedId]);
 
-  // Centre the map on the selected finding.
+  // Centre the map on a finding only when the user picks one.
   useEffect(() => {
     const m = map.current;
-    if (!m || !result || !selectedId) return;
-    const item = [...result.findings, ...result.excluded].find((f) => f.id === selectedId);
+    if (!m || !result || !focusId) return;
+    const item = [...result.findings, ...result.excluded].find((f) => f.id === focusId);
     if (!item) return;
     const go = () => m.easeTo({ center: item.position, zoom: Math.max(m.getZoom(), 15), duration: 600 });
     if (ready.current) go();
     else m.once("qrc:ready", go);
-  }, [selectedId, result]);
+  }, [focusId, result]);
 
   // Origin / destination markers.
   useEffect(() => {
@@ -241,6 +288,8 @@ export default function MapView({
   useEffect(() => {
     if (map.current) map.current.getCanvas().style.cursor = picking ? "crosshair" : "";
   }, [picking]);
+
+  if (!hasWebgl) return <MapUnavailable reason="WebGL is not available" />;
 
   return (
     <div

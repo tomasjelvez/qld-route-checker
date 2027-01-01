@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { DemoNotice } from "@/components/DemoNotice.tsx";
 import { ATTRIBUTION } from "@/domain/wording.ts";
@@ -19,7 +20,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <DemoNotice />
         <main id="main">{children}</main>
         <footer className="site-footer">
-          Data: {ATTRIBUTION.join(" · ")} · Map: OpenFreeMap, © OpenStreetMap contributors
+          <span>
+            By Tomás Jélvez · <a href="https://github.com/tomasjelvez/qld-route-checker">GitHub</a> ·{" "}
+            <Link href="/how-it-works">How it works</Link>
+          </span>{" "}
+          <span>· Data: {ATTRIBUTION.join(" · ")} · Map: OpenFreeMap, © OpenStreetMap contributors</span>
         </footer>
       </body>
     </html>

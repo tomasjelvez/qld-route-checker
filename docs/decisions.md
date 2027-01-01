@@ -2,6 +2,52 @@
 
 Each entry gives the decision, the reason and where the evidence is. Newest first.
 
+## 2027-01-01: Fixes after review
+
+### D25. OSM limits attach to every structure they cover
+
+- **Bug:** results changed with route direction. The Loganholme cycleway bridge had 3.6 m one way and
+  `no_data` the other, and the second Witton Road structure changed between 4.2 m and 4.1 m.
+- **Causes:**
+  - An OSM limit covering two structures went to "the first" one, and which one is first depends on
+    direction.
+  - Distances were measured to any record already in a group, including OSM limits attached earlier,
+    so limits chained along a road in processing order.
+- **Fix:**
+  - Groups are connected components.
+  - An OSM limit is evidence for every structure whose position its stretch of route covers (within
+    30 m), measured to the structure's own records only.
+  - Ties break on record id.
+- **Tests:** every saved route, reversed, gives the same findings, statuses and limits. A unit test
+  also feeds the same records in reverse order.
+- **Effect:** OSM limits that cover no structure are now findings of their own. For example, OSM tags
+  part of the local Pacific Highway at Loganholme `maxheight:physical=3.6`. Under D13 that is a
+  conflict with no official record, and it is now shown instead of being folded into a nearby bridge.
+
+### D26. A merged finding takes its relation from the record that decides its status
+
+- **Bug:** Oxenford (2 lines under, 2 ambiguous) reported relation `under` with status `review` and
+  an "unclear" reason, and the headline called an 1100 mm margin "small".
+- **Fix:**
+  - The relation and reason come from the record that decides the status.
+  - Headlines only say "small margin" below 200 mm.
+
+### D27. The map is isolated from the results
+
+- **Bug:** without WebGL, MapLibre threw during start-up and the whole page failed.
+- **Fix:**
+  - The map checks for WebGL first, and runs inside an error boundary.
+  - When it cannot start, a notice replaces it, and the results, findings and evidence keep working.
+
+### D28. Interface changes after review
+
+- After "Check route", focus and the view move to the result.
+- The map frames the whole route and only moves to a finding when the user picks one.
+- The car/truck comparison draws both routes (the other one dashed).
+- Findings with no known conflict are grouped in one collapsed entry.
+- The evidence lists each source once.
+- The footer links the author, GitHub and a "How it works" page.
+
 ## 2027-01-01: Phase 6 (review and deployment prep)
 
 ### D23. Hosting setup

@@ -68,9 +68,12 @@ export function findingHeadline(f: FindingView): string {
         ? `Clearance ${m(f.limit.value)} equals the vehicle height: no margin`
         : `Does not fit: ${m(f.limit.value)} clearance, vehicle ${m(f.vehicle.value)}`;
     case "review":
-      return f.relation === "ambiguous"
-        ? `Unclear if the route passes under: ${m(f.limit.value)} clearance`
-        : `Small margin: ${mm(margin)} under a ${m(f.limit.value)} clearance`;
+      if (f.relation === "ambiguous")
+        return `Unclear if the route passes under: ${m(f.limit.value)} clearance`;
+      // "Small" only below the default 200 mm review margin.
+      return margin < 0.2
+        ? `Small margin: ${mm(margin)} under a ${m(f.limit.value)} clearance`
+        : `Needs review: ${m(f.limit.value)} clearance, margin ${mm(margin)}`;
     case "no_data":
       return `${m(f.limit.value)} mapped by OpenStreetMap only, no official record`;
     default:
