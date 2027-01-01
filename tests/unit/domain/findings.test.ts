@@ -17,7 +17,9 @@ const src = (recordId: string, kind: SourceRef["kind"] = "tmr_structure"): Sourc
   rawValue: null,
 });
 
-const tmr = (o: Partial<HeightObservation> & { alongM: number; clearanceMm: number | null }): HeightObservation => ({
+const tmr = (
+  o: Partial<HeightObservation> & { alongM: number; clearanceMm: number | null },
+): HeightObservation => ({
   origin: "tmr",
   groupKey: "synthetic-1",
   name: "synthetic structure",
@@ -86,7 +88,8 @@ describe("assembleResult", () => {
       name: "Meadowlands Road",
       alongM: 900,
       relation: "under",
-      relationReason: "OpenStreetMap maps a bridge crossing the route; no official clearance record exists within 30 m.",
+      relationReason:
+        "OpenStreetMap maps a bridge crossing the route; no official clearance record exists within 30 m.",
       clearanceMm: null,
       source: src("osm-bridge-1", "osm_bridge"),
     };
@@ -108,7 +111,10 @@ describe("assembleResult", () => {
 
   it("splits the route into segments of at most 500 m, each with the worst status in it", () => {
     const res = run(
-      [tmr({ alongM: 600, clearanceMm: 4000, groupKey: "a" }), tmr({ alongM: 700, clearanceMm: 4400, groupKey: "b" })],
+      [
+        tmr({ alongM: 600, clearanceMm: 4000, groupKey: "a" }),
+        tmr({ alongM: 700, clearanceMm: 4400, groupKey: "b" }),
+      ],
       [],
       1250,
     );
@@ -148,7 +154,12 @@ describe("assembleResult", () => {
       source: src("osm-w-1", "osm_restriction"),
     };
     const f = run([], [w]).findings[0]!;
-    expect(f).toMatchObject({ check: "weight", status: "review", limit: { value: 42.5, unit: "t" }, vehicle: { value: 60, unit: "t" } });
+    expect(f).toMatchObject({
+      check: "weight",
+      status: "review",
+      limit: { value: 42.5, unit: "t" },
+      vehicle: { value: 60, unit: "t" },
+    });
   });
 
   it("gives every finding a reason and a source with a URL and download date", () => {
