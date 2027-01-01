@@ -2,8 +2,8 @@
 
 Logged so they are not lost. None of these are planned.
 
-- **Queensland Rail low-clearance bridges.** Brisbane City Council publishes *Road height
-  restrictions — Queensland Rail* (106 records, CC BY 4.0, signed clearances, points) on
+- **Queensland Rail low-clearance bridges.** Brisbane City Council publishes _Road height
+  restrictions — Queensland Rail_ (106 records, CC BY 4.0, signed clearances, points) on
   `data.brisbane.qld.gov.au` (`road-restrictions-qr`). It could fill gaps for rail bridges over
   local roads. Found in Phase 0.
 - **Valhalla `trace_attributes`.** It returns per-edge `bridge` / `tunnel` flags, which could

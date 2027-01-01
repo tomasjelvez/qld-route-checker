@@ -21,15 +21,15 @@ pnpm test             # 22 tests: schema, determinism, rules, reference cases
 
 ## TL;DR
 
-1. **The TMR line is drawn along the deck of the structure**, i.e. along the road carried *on* the
-   bridge. The clearance applies to traffic that *crosses under* that line. 308 of 369 lines (83 %)
+1. **The TMR line is drawn along the deck of the structure**, i.e. along the road carried _on_ the
+   bridge. The clearance applies to traffic that _crosses under_ that line. 308 of 369 lines (83 %)
    lie within 3 m of an OSM way tagged `bridge=*`.
 2. So the decisive signal is geometric: a route that **runs along** the line is on top of the
    structure (`over`); a route that **crosses** it at a steep angle passes under it (`under`).
 3. `on_roads` / `over_roads` are not reliable enough to decide the relation (examples below). Street
    names from the routing engine are not needed and are dropped from the rule.
 4. A naive "anything within 15 m" check would raise **false conflicts** on the main corridor: the
-   M1 runs *over* the Logan River bridges (3.6 m clearance for the local road underneath) and over
+   M1 runs _over_ the Logan River bridges (3.6 m clearance for the local road underneath) and over
    Main Street (3.8 m). The corrected rule excludes them with evidence.
 5. A real route with a height conflict exists: a **car-profile** route on the local Pacific Highway at
    Loganholme passes under the Logan River bridges (3.6 m). The **truck** profile avoids it and goes
@@ -42,25 +42,25 @@ pnpm test             # 22 tests: schema, determinism, rules, reference cases
 
 ## 1. Sources checked
 
-| Source | Access | Licence / attribution | Used in Phase 0 |
-|---|---|---|---|
-| TMR *Structure clearances*, MapServer layers 21–24 | ArcGIS REST query, `f=geojson`, `outSR=4326` | CC BY 3.0 AU. © State of Queensland (Transport and Main Roads) | Primary source |
-| Queensland open data portal (CKAN) and QSpatial metadata record | `package_show`, XML metadata | metadata | Licence, dates, purpose |
-| OpenStreetMap via Overpass | One-off queries: ways within 60 m of each structure, all bridges in the demo area (6,735 ways), tag counts | ODbL 1.0. © OpenStreetMap contributors | Relation evidence, comparison |
-| Valhalla public server (`valhalla1.openstreetmap.de`) | 11 `/route` requests, ≥ 1.5 s apart | Routes derived from OSM (ODbL) | Routes to match |
-| Brisbane City Council *Road height restrictions* | Opendatasoft export API | CC BY 4.0. © Brisbane City Council 2021 | Point 8 |
+| Source                                                          | Access                                                                                                     | Licence / attribution                                          | Used in Phase 0               |
+| --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ----------------------------- |
+| TMR _Structure clearances_, MapServer layers 21–24              | ArcGIS REST query, `f=geojson`, `outSR=4326`                                                               | CC BY 3.0 AU. © State of Queensland (Transport and Main Roads) | Primary source                |
+| Queensland open data portal (CKAN) and QSpatial metadata record | `package_show`, XML metadata                                                                               | metadata                                                       | Licence, dates, purpose       |
+| OpenStreetMap via Overpass                                      | One-off queries: ways within 60 m of each structure, all bridges in the demo area (6,735 ways), tag counts | ODbL 1.0. © OpenStreetMap contributors                         | Relation evidence, comparison |
+| Valhalla public server (`valhalla1.openstreetmap.de`)           | 11 `/route` requests, ≥ 1.5 s apart                                                                        | Routes derived from OSM (ODbL)                                 | Routes to match               |
+| Brisbane City Council _Road height restrictions_                | Opendatasoft export API                                                                                    | CC BY 4.0. © Brisbane City Council 2021                        | Point 8                       |
 
 ## 2. Records, fields, nulls, dates and duplicates (task 2)
 
 Demo area: longitude 152.90 to 153.60, latitude -28.20 to -27.30.
 
-| Layer | Content | Whole service | In demo area | Downloaded | Zod valid |
-|---|---|---:|---:|---:|---:|
-| 21 | clearance < 4.6 m | 45 | 29 | 29 | 29 |
-| 22 | 4.6 m ≤ clearance < 5.4 m | 266 | 166 | 166 | 166 |
-| 23 | clearance ≥ 5.4 m | 329 | 145 | 145 | 145 |
-| 24 | no clearance data | 39 | 29 | 29 | 29 |
-| | **Total** | 679 | **369** | 369 | 369 |
+| Layer | Content                   | Whole service | In demo area | Downloaded | Zod valid |
+| ----- | ------------------------- | ------------: | -----------: | ---------: | --------: |
+| 21    | clearance < 4.6 m         |            45 |           29 |         29 |        29 |
+| 22    | 4.6 m ≤ clearance < 5.4 m |           266 |          166 |        166 |       166 |
+| 23    | clearance ≥ 5.4 m         |           329 |          145 |        145 |       145 |
+| 24    | no clearance data         |            39 |           29 |         29 |        29 |
+|       | **Total**                 |           679 |      **369** |        369 |       369 |
 
 The zone counts come from `returnCountOnly=true` with the same envelope. Each layer fits in one
 page (limit 2,000), but the fetch script already pages with `resultOffset` and fails if the total
@@ -84,11 +84,11 @@ accepts every record; unknown fields or wrong types are reported with the `objec
 
 **Nulls.**
 
-| Field | L21 | L22 | L23 | L24 |
-|---|---:|---:|---:|---:|
-| `vertical_clearance_m` | 0 | 0 | 0 | 29 |
-| `on_roads` | 0 | 6 | 31 | 0 |
-| `over_roads` | 23 | 78 | 35 | 13 |
+| Field                  | L21 | L22 | L23 | L24 |
+| ---------------------- | --: | --: | --: | --: |
+| `vertical_clearance_m` |   0 |   0 |   0 |  29 |
+| `on_roads`             |   0 |   6 |  31 |   0 |
+| `over_roads`           |  23 |  78 |  35 |  13 |
 
 **Dates.**
 
@@ -113,27 +113,27 @@ create two candidates, which Phase 3 must merge into one finding per pass.
 **The line follows the upper road (the deck).** For each structure line the script compares the
 OSM ways within 60 m: those running parallel to it (axis within 25°) and those crossing it.
 
-| Line follows (≤ 3 m, parallel) | Crossed by a road | Records |
-|---|---|---:|
-| an OSM `bridge=*` way | yes | 268 |
-| an OSM `bridge=*` way | no (river/creek bridges) | 40 |
-| a non-bridge OSM road | yes | 24 |
-| a non-bridge OSM road | no | 3 |
-| nothing within 3 m | yes | 33 |
-| nothing | no | 1 |
+| Line follows (≤ 3 m, parallel) | Crossed by a road        | Records |
+| ------------------------------ | ------------------------ | ------: |
+| an OSM `bridge=*` way          | yes                      |     268 |
+| an OSM `bridge=*` way          | no (river/creek bridges) |      40 |
+| a non-bridge OSM road          | yes                      |      24 |
+| a non-bridge OSM road          | no                       |       3 |
+| nothing within 3 m             | yes                      |      33 |
+| nothing                        | no                       |       1 |
 
 Typical examples (see `data/phase0/output/structure-semantics.txt`):
 
 - **Logan River (Southbound)**, objectid 61, 3.6 m: the line lies 1.3 m from the M1 bridge way
-  (`bridge=yes`, `layer=1`, way 156923187). It is crossed by the local *Pacific Highway*
+  (`bridge=yes`, `layer=1`, way 156923187). It is crossed by the local _Pacific Highway_
   (tertiary, way 156923204), which OSM tags `maxheight=3.6`. So the 3.6 m is for the local road
   under the M1, not for the M1.
 - **Elysium Road**, objectid 7, 5.3 m: the line follows the Elysium Road bridge (way 122652465).
   The Pacific Motorway crosses underneath (OSM `maxheight=5.5`).
 - **Paradise Road Underpass (Northbound)**, objectid 232, 4.5 m: the line follows the M1 bridge.
   Paradise Road crosses underneath with OSM `maxheight=4.5`.
-- The "non-bridge" cases are mostly OSM modelling the *lower* road as a tunnel instead of the
-  upper one as a bridge. For example, *Gateway Over Sth East Bwy Underpass* (objectid 260): the
+- The "non-bridge" cases are mostly OSM modelling the _lower_ road as a tunnel instead of the
+  upper one as a bridge. For example, _Gateway Over Sth East Bwy Underpass_ (objectid 260): the
   Gateway Motorway is not tagged as a bridge, and the South East Busway under it is
   `tunnel=yes, layer=-1`.
 
@@ -142,11 +142,11 @@ structure and `over_roads` is the state-controlled road underneath. But:
 
 - `over_roads` is null in 149 of 369 records (40 %), usually when the road underneath is a local
   road, a river or a path.
-- In some records both fields name the same road. *Elysium Road* has
+- In some records both fields name the same road. _Elysium Road_ has
   `on_roads = over_roads = PACIFIC HIGHWAY (PACIFIC MOTORWAY)`, yet Elysium Road is the deck and the
   motorway is underneath.
-- *Pacific Hwy/Gold Coast Hwy Underpass* (objectid 31) has `on_roads = PACIFIC HIGHWAY (PACIFIC
-  MOTORWAY)`, but the line follows the Gold Coast Highway bridge and a motorway link passes under it.
+- _Pacific Hwy/Gold Coast Hwy Underpass_ (objectid 31) has `on_roads = PACIFIC HIGHWAY (PACIFIC
+MOTORWAY)`, but the line follows the Gold Coast Highway bridge and a motorway link passes under it.
 - The names also differ from routing names: TMR uses `PACIFIC HIGHWAY (PACIFIC MOTORWAY)`, while
   Valhalla returns `M1 / Pacific Motorway`.
 
@@ -168,7 +168,7 @@ is excluded.
   in 102**, OSM higher in 148 (mostly +0.1 to +0.2 m), OSM lower in 18 (up to −1.1 m), and 88 pairs
   have `maxheight=default`. OSM mappers usually copy the signs, so a systematic 0.1–0.2 m gap is
   consistent with TMR publishing a more conservative value. That is an inference, not a fact.
-- The Brisbane City Council dataset is explicitly *signed* clearance, but only one of its 20 points
+- The Brisbane City Council dataset is explicitly _signed_ clearance, but only one of its 20 points
   is near a TMR line (section 8), so it cannot settle the question.
 
 **Consequence for the product:** call the value "published clearance (TMR)", never "measured" or
@@ -180,20 +180,20 @@ the status, as the plan says.
 These were reviewed against OSM geometry and tags (the bridge, tunnel and layer tags of every way
 within 60 m), not against aerial imagery. Each one has an OSM link so it can be checked on the map.
 
-| # | objectid | Structure | Clearance | What the data shows | Relation for a route… |
-|---|---:|---|---:|---|---|
-| 1 | 61 | Logan River (Southbound) | 3.6 | Line on the M1 SB deck; local Pacific Hwy underneath (OSM 3.6) | on the local road: **under**; on the M1: **over** |
-| 2 | 416 | Logan River (Northbound) | 3.6 | Line on the M1 NB deck (way 156923189) | on the M1 NB: **over** |
-| 3 | 7 | Elysium Road | 5.3 | Line on the Elysium Rd bridge; M1 underneath (OSM 5.5) | on the M1: **under** |
-| 4 | 232 | Paradise Road Underpass (NB) | 4.5 | Line on the M1 deck; Paradise Rd underneath (OSM 4.5) | on Paradise Rd: **under** |
-| 5 | 98 | Main Street Overpass (Pacific Mwy N B) | 3.8 | Line on the M1 deck; Main Street underneath | on the M1: **over** |
-| 6 | 165 | Turbot Street Off Ramp (D) (W/B) | 4.3 | 205 m, 8-vertex line over a multi-level junction. North Quay underneath (OSM 4.3); the Riverside Expressway (bridge, layer 1) also crosses it | North Quay: **under**; Riverside Expressway: **ambiguous** |
-| 7 | 260 | Gateway Over Sth East Bwy Underpass | 4.6 | Gateway carriageway not tagged bridge; busway underneath tagged tunnel | on the Gateway: **over** (tunnel evidence) |
-| 8 | 491 | Millaroo Drive Overpass (Pacific Mwy N B) | 5.8 | Line on a ramp deck 13.7 m from the M1 main carriageway | on the M1: **adjacent** |
-| 9 | 9 | Pacific Fair Flyover | 5.3 | 219 m, 7-vertex line through a junction; crossed by several roads at several levels | most routes: **ambiguous** |
-| 10 | 201 | Old Northern Road Roundabout Overpass | null (L24) | Line on the overpass; road "40" underneath | underneath: **under**, no value |
-| 11 | 164 | Coombabah Creek | 4.1 | Bridge over a creek; no road crosses within 60 m | any road route: **over** |
-| 12 | 446 | Br402 – Sandgate Rd & East-West Arterial | 4.4 | Airport Link tunnel (OSM `maxheight=4.6`) and ramps pass underneath | in Airport Link: **under** |
+| #   | objectid | Structure                                 |  Clearance | What the data shows                                                                                                                           | Relation for a route…                                      |
+| --- | -------: | ----------------------------------------- | ---------: | --------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| 1   |       61 | Logan River (Southbound)                  |        3.6 | Line on the M1 SB deck; local Pacific Hwy underneath (OSM 3.6)                                                                                | on the local road: **under**; on the M1: **over**          |
+| 2   |      416 | Logan River (Northbound)                  |        3.6 | Line on the M1 NB deck (way 156923189)                                                                                                        | on the M1 NB: **over**                                     |
+| 3   |        7 | Elysium Road                              |        5.3 | Line on the Elysium Rd bridge; M1 underneath (OSM 5.5)                                                                                        | on the M1: **under**                                       |
+| 4   |      232 | Paradise Road Underpass (NB)              |        4.5 | Line on the M1 deck; Paradise Rd underneath (OSM 4.5)                                                                                         | on Paradise Rd: **under**                                  |
+| 5   |       98 | Main Street Overpass (Pacific Mwy N B)    |        3.8 | Line on the M1 deck; Main Street underneath                                                                                                   | on the M1: **over**                                        |
+| 6   |      165 | Turbot Street Off Ramp (D) (W/B)          |        4.3 | 205 m, 8-vertex line over a multi-level junction. North Quay underneath (OSM 4.3); the Riverside Expressway (bridge, layer 1) also crosses it | North Quay: **under**; Riverside Expressway: **ambiguous** |
+| 7   |      260 | Gateway Over Sth East Bwy Underpass       |        4.6 | Gateway carriageway not tagged bridge; busway underneath tagged tunnel                                                                        | on the Gateway: **over** (tunnel evidence)                 |
+| 8   |      491 | Millaroo Drive Overpass (Pacific Mwy N B) |        5.8 | Line on a ramp deck 13.7 m from the M1 main carriageway                                                                                       | on the M1: **adjacent**                                    |
+| 9   |        9 | Pacific Fair Flyover                      |        5.3 | 219 m, 7-vertex line through a junction; crossed by several roads at several levels                                                           | most routes: **ambiguous**                                 |
+| 10  |      201 | Old Northern Road Roundabout Overpass     | null (L24) | Line on the overpass; road "40" underneath                                                                                                    | underneath: **under**, no value                            |
+| 11  |      164 | Coombabah Creek                           |        4.1 | Bridge over a creek; no road crosses within 60 m                                                                                              | any road route: **over**                                   |
+| 12  |      446 | Br402 – Sandgate Rd & East-West Arterial  |        4.4 | Airport Link tunnel (OSM `maxheight=4.6`) and ramps pass underneath                                                                           | in Airport Link: **under**                                 |
 
 ## 6. Route matching with Valhalla (task 6)
 
@@ -209,35 +209,35 @@ such as latitude −276).
 4.3 × 2.5 × 26 m, 60 t. Truck and car profiles returned the same 86.1 km route (M1 → Gateway → Port
 of Brisbane Motorway).
 
-| Result (vehicle 4.3 m) | Count |
-|---|---:|
-| TMR candidates within 15 m | 54 |
-| `under` → `no_known_conflict` | 34 |
-| `over` → excluded | 14 |
-| `adjacent` → excluded | 3 |
-| `ambiguous` → `review` | 3 |
+| Result (vehicle 4.3 m)                         |                        Count |
+| ---------------------------------------------- | ---------------------------: |
+| TMR candidates within 15 m                     |                           54 |
+| `under` → `no_known_conflict`                  |                           34 |
+| `over` → excluded                              |                           14 |
+| `adjacent` → excluded                          |                            3 |
+| `ambiguous` → `review`                         |                            3 |
 | OSM bridge with no official record → `no_data` | 5 (4 `under`, 1 `ambiguous`) |
-| `conflict` | 0 |
+| `conflict`                                     |                            0 |
 
 The OSM-only row comes from the rule added after Phase 0 review (section 9, step 8). The other rows
 are TMR candidates within 15 m (54 in total).
 
 A naive "anything within 15 m" check on the same route would report Logan River (NB, 2 lines,
 3.6 m) and Main Street (3.8 m) as **conflicts**, and Smith Street Rail Flyover as `no_data`. The
-route drives *over* all of them.
+route drives _over_ all of them.
 
 **Short probe routes** (endpoints placed 300 m beyond a specific OSM way, or with a Valhalla
 `through` point on it):
 
-| Route | Profile | Result |
-|---|---|---|
-| `logan-pachwy-auto` | car | 2 × `conflict` under Logan River (3.6 m), 2.6 km |
-| `logan-pachwy-truck` | truck | Detours over the M1 (5.7 km): Logan River is `over`, 0 conflicts. Valhalla respects OSM `maxheight` |
-| `witton-auto` | car | 2 × `conflict` under Witton Road Underpass (4.1 m and 4.2 m) |
-| `gchwy-underpass-auto` | car | 2 × `conflict` at 4.3 m (margin 0) |
-| `airportlink-auto` | car | 2 × `review` under Br402 (4.4 m, margin 100 mm) |
-| `paradise-truck` | truck | 2 × `no_known_conflict` at 4.5 m (margin exactly 200 mm) |
-| `oldnorthern-truck`, `darra-warrender-truck` | truck | `no_data` under layer 24 structures |
+| Route                                        | Profile | Result                                                                                              |
+| -------------------------------------------- | ------- | --------------------------------------------------------------------------------------------------- |
+| `logan-pachwy-auto`                          | car     | 2 × `conflict` under Logan River (3.6 m), 2.6 km                                                    |
+| `logan-pachwy-truck`                         | truck   | Detours over the M1 (5.7 km): Logan River is `over`, 0 conflicts. Valhalla respects OSM `maxheight` |
+| `witton-auto`                                | car     | 2 × `conflict` under Witton Road Underpass (4.1 m and 4.2 m)                                        |
+| `gchwy-underpass-auto`                       | car     | 2 × `conflict` at 4.3 m (margin 0)                                                                  |
+| `airportlink-auto`                           | car     | 2 × `review` under Br402 (4.4 m, margin 100 mm)                                                     |
+| `paradise-truck`                             | truck   | 2 × `no_known_conflict` at 4.5 m (margin exactly 200 mm)                                            |
+| `oldnorthern-truck`, `darra-warrender-truck` | truck   | `no_data` under layer 24 structures                                                                 |
 
 The truck profile avoided Airport Link and the Gold Coast Hwy underpass even though OSM allows
 4.6 m there. The cause was not investigated; the car profile was used for those probes.
@@ -264,20 +264,20 @@ Vehicle height 4.3 m, review margin 200 mm. Full data and OSM links:
 `data/phase0/output/reference-cases-map.geojson` (opens in any GeoJSON viewer; structures are
 coloured by expected status).
 
-| ID | Type | Route | Structure (objectid) | Coordinates | Expected | Reason |
-|---|---|---|---|---|---|---|
-| RC01 | conflict | logan-pachwy-auto | Logan River (Southbound) (61) | 153.195055, -27.695782 | under → `conflict` | 3.6 m vs 4.3 m, margin −700 mm |
-| RC02 | conflict at exact limit | gchwy-underpass-auto | Pacific Hwy/Gold Coast Hwy Underpass (31) | 153.332819, -27.925744 | under → `conflict` | margin 0 mm |
-| RC03 | small margin | airportlink-auto | Br402 Sandgate Rd / EW Arterial (446) | see JSON | under → `review` | margin 100 mm; OSM says 4.6, TMR 4.4 |
-| RC04 | exact review margin | paradise-truck | Paradise Road Underpass (NB) (232) | see JSON | under → `no_known_conflict` | margin exactly 200 mm |
-| RC05 | no conflict | gc-port-truck | Bryants Road (107) | see JSON | under → `no_known_conflict` | 5.7 m; OSM 5.3, still 1000 mm margin |
-| RC06 | no data | oldnorthern-truck | Old Northern Road Roundabout Overpass (201) | see JSON | under → `no_data` | layer 24 |
-| RC07 | no data | darra-warrender-truck | Darra Rail (Southbound) C301 (591) | see JSON | under → `no_data` | layer 24; OSM says 9.1 but there is no official value |
-| RC08 | over | gc-port-truck | Logan River (Northbound) (416) | see JSON | over → excluded | on the deck; OSM bridge way 156923189 |
-| RC09 | over (tunnel evidence) | gc-port-truck | Gateway Over Sth East Bwy Underpass (260) | see JSON | over → excluded | busway underneath is an OSM tunnel |
-| RC10 | adjacent | gc-port-truck | Millaroo Drive Overpass (Pacific Mwy N B) (491) | see JSON | adjacent → excluded | parallel ramp deck 13.7 m away, never crossed |
-| RC11 | ambiguous | gc-port-truck | Helensvale Road Overpass (Pacific Mwy N B) (321) | see JSON | ambiguous → `review` | follows the line, but the OSM deck is 4.4 m away (tolerance 4 m) |
-| RC12 | no official record | gc-port-truck | Meadowlands Road bridge (OSM way 17157443) | 153.124975, -27.493308 | under → `no_data` | OSM bridge over the Gateway Motorway; nearest TMR line 1.1 km away |
+| ID   | Type                    | Route                 | Structure (objectid)                             | Coordinates            | Expected                    | Reason                                                             |
+| ---- | ----------------------- | --------------------- | ------------------------------------------------ | ---------------------- | --------------------------- | ------------------------------------------------------------------ |
+| RC01 | conflict                | logan-pachwy-auto     | Logan River (Southbound) (61)                    | 153.195055, -27.695782 | under → `conflict`          | 3.6 m vs 4.3 m, margin −700 mm                                     |
+| RC02 | conflict at exact limit | gchwy-underpass-auto  | Pacific Hwy/Gold Coast Hwy Underpass (31)        | 153.332819, -27.925744 | under → `conflict`          | margin 0 mm                                                        |
+| RC03 | small margin            | airportlink-auto      | Br402 Sandgate Rd / EW Arterial (446)            | see JSON               | under → `review`            | margin 100 mm; OSM says 4.6, TMR 4.4                               |
+| RC04 | exact review margin     | paradise-truck        | Paradise Road Underpass (NB) (232)               | see JSON               | under → `no_known_conflict` | margin exactly 200 mm                                              |
+| RC05 | no conflict             | gc-port-truck         | Bryants Road (107)                               | see JSON               | under → `no_known_conflict` | 5.7 m; OSM 5.3, still 1000 mm margin                               |
+| RC06 | no data                 | oldnorthern-truck     | Old Northern Road Roundabout Overpass (201)      | see JSON               | under → `no_data`           | layer 24                                                           |
+| RC07 | no data                 | darra-warrender-truck | Darra Rail (Southbound) C301 (591)               | see JSON               | under → `no_data`           | layer 24; OSM says 9.1 but there is no official value              |
+| RC08 | over                    | gc-port-truck         | Logan River (Northbound) (416)                   | see JSON               | over → excluded             | on the deck; OSM bridge way 156923189                              |
+| RC09 | over (tunnel evidence)  | gc-port-truck         | Gateway Over Sth East Bwy Underpass (260)        | see JSON               | over → excluded             | busway underneath is an OSM tunnel                                 |
+| RC10 | adjacent                | gc-port-truck         | Millaroo Drive Overpass (Pacific Mwy N B) (491)  | see JSON               | adjacent → excluded         | parallel ramp deck 13.7 m away, never crossed                      |
+| RC11 | ambiguous               | gc-port-truck         | Helensvale Road Overpass (Pacific Mwy N B) (321) | see JSON               | ambiguous → `review`        | follows the line, but the OSM deck is 4.4 m away (tolerance 4 m)   |
+| RC12 | no official record      | gc-port-truck         | Meadowlands Road bridge (OSM way 17157443)       | 153.124975, -27.493308 | under → `no_data`           | OSM bridge over the Gateway Motorway; nearest TMR line 1.1 km away |
 
 All case types exist in real data, so no synthetic case is needed. `reference-cases.test.ts`
 checks all 12 cases. The expected values were set by reading the OSM context of each structure
@@ -290,15 +290,15 @@ checks all 12 cases. The expected values were set by reading the OSM context of 
   `https://data.brisbane.qld.gov.au/api/explore/v2.1/catalog/datasets/road-restrictions/exports/geojson`.
   Licence CC BY 4.0, attribution "© Brisbane City Council 2021".
 - Only **20 records**, all **points** (no line), all `validation_date = 2020-10-08`.
-- Values are *signed* clearances (`signed_clearance_min`, 3.2–4.6 m). `signed_clearance_max` uses
+- Values are _signed_ clearances (`signed_clearance_min`, 3.2–4.6 m). `signed_clearance_max` uses
   the sentinels **−9999 / 9999** and must never be read as a value.
 - 19 of 20 points are more than 290 m from any TMR line, so this dataset adds information rather
   than repeating TMR. The one overlap is "South-East Arterial Road under Victoria Bridge" (signed
-  4.4 m), 0.4 m from TMR *Elizabeth Street Off Ramp (F)* (4.7 m). They may be different lanes or
+  4.4 m), 0.4 m from TMR _Elizabeth Street Off Ramp (F)_ (4.7 m). They may be different lanes or
   structures.
 - A point gives no deck direction, so the section 9 rule cannot tell `under` from `over`. Without
   matching by the description ("X under Y") every BCC hit would be `ambiguous` → `review`.
-- There is also a *Road height restrictions — Queensland Rail* dataset on the same portal (106
+- There is also a _Road height restrictions — Queensland Rail_ dataset on the same portal (106
   records, CC BY 4.0, signed rail-bridge clearances). It is out of scope and logged in
   `docs/ideas.md`.
 
@@ -316,6 +316,7 @@ The Phase 0 data **corrects** the initial approach. The rule, implemented in
    - an OSM way crossing the line is `tunnel=*` or `layer≤-1`.
 
    If the route runs along the line but OSM confirms neither → **`ambiguous`**.
+
 3. **`under`:** the route crosses the structure line at ≥ 30°, and no OSM `bridge`/`layer≥1` way
    runs along the route at the crossing. If the route is elevated there → **`ambiguous`** (it could
    pass above or below).
@@ -347,7 +348,7 @@ The height rule (plan section 5.3) is unchanged and runs after the relation. Onl
 - **Data model:** also store all OSM bridges in the demo area (6,735 ways) for step 8.
 - **New finding type:** OSM bridge with no official record → `no_data` (step 8). Without it, gaps
   such as Meadowlands Road stay invisible.
-- **Known limit:** a road running *along and beneath* a viaduct would look like `over`. No such
+- **Known limit:** a road running _along and beneath_ a viaduct would look like `over`. No such
   case appears in the demo area sample, but it cannot be ruled out in general.
 - **Tuning:** 3 of 54 candidates on the main route are `review` because the relation is ambiguous
   (e.g. RC11 misses the 4 m deck tolerance by 0.4 m). Measure this in Phase 3 and never tune it
