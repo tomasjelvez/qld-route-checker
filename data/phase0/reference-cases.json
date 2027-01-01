@@ -24,7 +24,8 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.695782&mlon=153.195055#map=19/-27.695782/153.195055"
     },
-    "approvedBy": null
+    "approvedBy": null,
+    "reviewNote": "Marked incorrect in review on 2027-01-01; details pending."
   },
   {
     "id": "RC02",
@@ -51,7 +52,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.925744&mlon=153.332819#map=19/-27.925744/153.332819"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC03",
@@ -78,7 +79,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.410933&mlon=153.059309#map=19/-27.410933/153.059309"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC04",
@@ -105,7 +106,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.637967&mlon=153.137994#map=19/-27.637967/153.137994"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC05",
@@ -132,7 +133,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.664227&mlon=153.172807#map=19/-27.664227/153.172807"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC06",
@@ -159,7 +160,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.385889&mlon=152.984596#map=19/-27.385889/152.984596"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC07",
@@ -186,7 +187,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.569929&mlon=152.944306#map=19/-27.569929/152.944306"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC08",
@@ -213,7 +214,8 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.697073&mlon=153.195313#map=19/-27.697073/153.195313"
     },
-    "approvedBy": null
+    "approvedBy": null,
+    "reviewNote": "Reviewer unsure on 2027-01-01; same location as RC01, pending."
   },
   {
     "id": "RC09",
@@ -240,7 +242,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.580554&mlon=153.10353#map=19/-27.580554/153.10353"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC10",
@@ -267,7 +269,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.93002&mlon=153.332338#map=19/-27.93002/153.332338"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC11",
@@ -294,7 +296,7 @@
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.907609&mlon=153.317223#map=19/-27.907609/153.317223"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   },
   {
     "id": "RC12",
@@ -318,10 +320,10 @@
       "relation": "under",
       "status": "no_data"
     },
-    "reason": "OSM maps Meadowlands Road (way 17157443, bridge, layer 1) crossing over the Gateway Motorway at 78\u00b0; the nearest TMR structure line is 1.1 km away, so there is no official clearance for it.",
+    "reason": "OSM maps Meadowlands Road (way 17157443, bridge, layer 1) crossing over the Gateway Motorway at 78°; the nearest TMR structure line is 1.1 km away, so there is no official clearance for it.",
     "reviewLinks": {
       "osm": "https://www.openstreetmap.org/?mlat=-27.493308&mlon=153.124975#map=19/-27.493308/153.124975"
     },
-    "approvedBy": null
+    "approvedBy": "Tomás Jélvez, 2027-01-01, map and Street View review"
   }
 ]

@@ -6,6 +6,8 @@ Each entry gives the decision, the reason and where the evidence is. Newest firs
 
 ### D13. OpenStreetMap values can make a result worse, never better
 
+_Approved by the project owner on 2027-01-01._
+
 - Each height finding starts from the official status. A structure with no official record, or
   with no usable official value, starts at `no_data`.
 - OSM values are then applied, and the worst status wins.
